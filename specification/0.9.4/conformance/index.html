@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBS 0.9.4 · Open Beauty Standard</title>
+<meta name="description" content="The Open Beauty Standard (OBS) is an open taxonomy and ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
+<link rel="canonical" href="https://openbeautystandard.org/specification/0.9.4/conformance/">
+
+<meta property="og:title" content="OBS 0.9.4">
+<meta property="og:description" content="An open taxonomy and ontology for beauty services.">
+<meta property="og:url" content="https://openbeautystandard.org/specification/0.9.4/conformance/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/static/obs.css?v=9013bfda">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" aria-hidden="true"><span>Beta</span></div>
+<header class="top">
+  <div class="top-row">
+    <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.4: public draft for comment">v0.9.4 <span>beta</span></a>
+    <nav aria-label="Sections" class="tabs">
+      <a href="/">Documentation</a><a href="/specification/" aria-current="page">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
+    </nav>
+    <a class="cta-top" href="/implement/">Implement OBS</a>
+    <a class="gh" href="https://github.com/openbeautystandard">GitHub</a>
+    <details class="menu">
+      <summary aria-label="Menu">Menu</summary>
+      <nav aria-label="All pages, small screens" class="menu-panel">
+        <p class="menu-group">Get started</p><a href="/">Introduction</a><a href="/implement/">Implement OBS</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><a href="/integrations/">Integrations</a><p class="menu-group">Specification</p><a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/codes/chart/">Code chart (printable)</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/about/">About</a><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+        <p class="menu-group">Elsewhere</p><a href="https://github.com/openbeautystandard">GitHub</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<div class="shell has-toc">
+  <aside class="side" aria-label="All pages">
+    
+    <p class="side-title">Get started</p>
+    <a href="/">Introduction</a><a href="/implement/">Implement OBS</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><a href="/integrations/">Integrations</a>
+    
+    <p class="side-title">Specification</p>
+    <a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a>
+    
+    <p class="side-title">Vocabulary</p>
+    <a href="/codes/">Codes</a><a href="/codes/chart/">Code chart (printable)</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
+    
+    <p class="side-title">Developers</p>
+    <a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a>
+    
+    <p class="side-title">Releases</p>
+    <a href="/releases/">Releases</a><a href="/changelog/">Changelog</a>
+    
+    <p class="side-title">Community</p>
+    <a href="/about/">About</a><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+    
+  </aside>
+  <main id="main" class="content">
+  
+<article class="doc">
+<p class="kicker">OBS 0.9.4 · frozen release</p>
+<blockquote>
+<p><strong>OBS 0.9.4, a frozen release</strong> (2026-11-30). This page never changes. The latest is at <a href="/specification/">/specification/</a>; every release is listed on <a href="/releases/">Releases</a>.</p>
+</blockquote>
+<h1 id="obs-conformance-09-public-draft">OBS Conformance 0.9, public draft</h1>
+<p><strong>Status: public draft for comment (0.9), 30 November 2026.</strong> A <strong>self-check, not a gate</strong>: the runner
+(<code>conformance/run.py</code>, invented fixtures) tells an implementation what it supports and where it differs from
+OBS, so it can say so plainly. Supporting level 1 alone, attaching codes to services, is already useful. There
+is no certification and no "OBS certified" mark; a future mark would need a published policy and trademark
+clearance first.</p>
+<h2 id="what-it-reports">What it reports</h2>
+<p>Four levels, each building on the one below; implement as far as is useful. Identifiers: <code>obs-0.9-l1</code> ... <code>obs-0.9-l4</code>. Levels apply per
+module: an implementation of OBS Core and the Aesthetics extension declares both
+(<code>{"obs_core": "0.9.0", "extensions": {"aesthetics": "0.1.0"}}</code>) and passes each one's tests at the level it
+claims. A platform that doesn't declare an extension is never tested on its codes.</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Name</th>
+<th>An implementation MUST</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Identification</td>
+<td>use only active codes from the registry release it names, as strings; give concept addresses as <code>/concepts/{code}</code>; treat parent and child by the registry's relationships</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Structured services</td>
+<td>Level 1, and: exchange offerings valid against <code>offering.schema.json</code>; state only OBS facet values; leave a facet it doesn't know out (unstated), never guessed; keep provider extensions namespaced, unique per namespace and under an active code</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Evidence and pricing</td>
+<td>Level 2, and: give every offering its evidence (source, date, business or named professional); give every price its currency and basis; give a price group only where the comparison rule (spec 7) allows one, and the right one; give an unclassified or out-of-scope line no code and no price group</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Agent interoperability</td>
+<td>Level 3, and: accept search requests and return responses valid against the schemas, with the matching of the agent specification (exact, descendant, uncertain, not returned), errors and versions; the MCP binding where claimed</td>
+</tr>
+</tbody>
+</table>
+<p>SHOULD: state a facet only for a concept that has it (spec 6); the runner reports these as warnings.</p>
+<p>The levels are cumulative but light for first-party data: a booking platform publishing its own services
+meets Level 3's evidence with one entry per offering (<code>source_type: provider_api</code>, <code>scope: business</code>, the
+date), not REVELLE-style evidence gathering. Provider extensions are never required at any level: a
+provider's own ids (<code>provider_id</code>, <code>offering_id</code>) are enough.</p>
+<p><strong>Readers (optional).</strong> An implementation that reads menu text passes the classification fixtures
+(<code>fixtures/classification.yaml</code>, <code>run.py --reader</code>): the readings must agree, by whatever method. One that
+maps its services by hand doesn't need a reader at all.</p>
+<h2 id="the-tests-runpy">The tests (<code>run.py</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Level</th>
+<th>Passes when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>L1-registry</code></td>
+<td>1</td>
+<td>the registry follows section 3.1 and no released code has changed or gone</td>
+</tr>
+<tr>
+<td><code>L1-rejects-*</code></td>
+<td>1</td>
+<td>the registry check rejects: a duplicate code, <code>00</code>, <code>1.4</code>, <code>001</code>, a fourth level, a number, a released code reassigned or dropped</td>
+</tr>
+<tr>
+<td><code>L1-code-active</code>, <code>L1-concept-uri</code></td>
+<td>1</td>
+<td>every code in the offerings is active; every address matches its code</td>
+</tr>
+<tr>
+<td><code>L2-schema</code>, <code>L2-extension-base</code>, <code>L2-extension-unique</code></td>
+<td>2</td>
+<td>offerings valid; extensions under an active code; one offering per (namespace, code, local code)</td>
+</tr>
+<tr>
+<td><code>L3-abstain</code>, <code>L3-price-group</code>, <code>L3-evidence</code></td>
+<td>3</td>
+<td>abstentions carry no code or group; every price group is the rule's; a professional's claim names the professional</td>
+</tr>
+<tr>
+<td><code>L*-rejects-*</code></td>
+<td>1-3</td>
+<td>each check rejects its negative fixture (a code not in the registry, a wrong address, a facet value OBS doesn't have, an extension without an https namespace or with three digits, two offerings on one extension, no evidence, a package with a price group, a price without a basis, an unclassified line with a code)</td>
+</tr>
+<tr>
+<td><code>R-*</code></td>
+<td>with <code>--reader</code></td>
+<td>each classification fixture read as expected: Brazilian Blowout is smoothing, never a wax; Chin under Waxing is a chin wax; a combination is two concepts; an unknown line is unknown</td>
+</tr>
+<tr>
+<td><code>L4-search-*</code></td>
+<td>4</td>
+<td>each case in <code>fixtures/search.yaml</code> gives the expected offerings with their relation (and fit), the expected notes, or, for a request with no usable code, an error; tolerance cases check that unknown codes, versions, facets and fields are answered, not refused</td>
+</tr>
+<tr>
+<td><code>L4-mcp-binding</code></td>
+<td>4 (<code>--mcp</code>)</td>
+<td>the tool definitions are valid and a response validates against <code>obs_search_services</code>' output schema</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a-compatibility-statement">A compatibility statement</h2>
+<p>An implementation that passes publishes its report (<code>run.py --report</code>) with: the implementation and its
+version, the profile, the OBS and registry release tested, the date, and the scope (which data, which
+endpoint). It may then say, for example, "Self-tested against OBS 0.9 Level 3, registry 0.9.0, on
+2026-12-15." It must not say "certified" or imply REVELLE's or anyone's endorsement.</p>
+<h2 id="continuous-integration">Continuous integration</h2>
+<p><code>scripts/codes.py check</code> runs on every change: no released code may change meaning or disappear. The
+conformance run with the reference implementation runs too; a change that breaks a fixture is a change in
+behaviour and goes in the release notes.</p>
+</article>
+
+  </main>
+  
+  <nav class="toc" aria-label="On this page">
+    <p class="side-title">On this page</p>
+    <a href="#what-it-reports" class="lvl-2">What it reports</a><a href="#the-tests-runpy" class="lvl-2">The tests (run.py)</a><a href="#a-compatibility-statement" class="lvl-2">A compatibility statement</a><a href="#continuous-integration" class="lvl-2">Continuous integration</a>
+  </nav>
+  
+</div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">OBS <span>Open Beauty Standard</span></p>
+      <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
+      <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
+      <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
+      <p class="quiet small">OBS 0.9.4 · public draft for comment · ontology c3cb62b3a4dc · built from 9013bfda</p>
+    </div>
+    <nav aria-label="Footer" class="foot-links">
+      <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
+      <a href="/about/">About</a><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/privacy/">Privacy</a><a href="https://github.com/openbeautystandard">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script src="/static/nav.js?v=9013bfda"></script>
+
+</body>
+</html>

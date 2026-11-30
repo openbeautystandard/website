@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Changelog · Open Beauty Standard</title>
-<meta name="description" content="The Open Beauty Standard (OBS) is an open ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
+<meta name="description" content="The Open Beauty Standard (OBS) is an open taxonomy and ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
 <link rel="canonical" href="https://openbeautystandard.org/changelog/">
 
 <meta property="og:title" content="Changelog">
-<meta property="og:description" content="An open ontology for describing, discovering and comparing beauty services.">
+<meta property="og:description" content="An open taxonomy and ontology for beauty services.">
 <meta property="og:url" content="https://openbeautystandard.org/changelog/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=25199498">
+<link rel="stylesheet" href="/static/obs.css?v=9013bfda">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.3: public draft for comment">v0.9.3 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.4: public draft for comment">v0.9.4 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -63,6 +63,10 @@
 <article class="doc">
 
 <h1 id="changelog">Changelog</h1>
+<h2 id="094-2026-11-30">0.9.4 (2026-11-30)</h2>
+<p>OBS as a taxonomy and an ontology. <code>obs.ttl</code> and <code>obs.jsonld</code> now declare themselves as an OWL ontology (<code>https://openbeautystandard.org/ns</code>, with its version, licence and specification) and define every OBS term with a label, a meaning, a domain and a range: <code>obs:mayInclude</code> (what a service may include) and <code>obs:hasFacet</code> (the facets that mean something for a service) as object properties, <code>obs:default</code>, <code>obs:notWith</code>, <code>obs:doneBy</code>, <code>obs:readFromMenus</code>, <code>obs:key</code>, <code>obs:level</code> and the <code>obs:Code</code> datatype, so Protégé, reasoners and SPARQL know what they mean. No codes, concepts or words changed.</p>
+<p>Codes: frozen, compared with 0.9.3.
+Ontology <code>c3cb62b3a4dc</code>. Specification: <a href="/specification/0.9.4/">/specification/0.9.4/</a>; downloads: <a href="/downloads/0.9.4/">/downloads/0.9.4/</a>.</p>
 <h2 id="093-2026-11-30">0.9.3 (2026-11-30)</h2>
 <p>All of beauty: barbering, permanent makeup, massage and spa, piercing, teeth and image consulting have codes, and only what isn't beauty is outside OBS (OBS-30, decided). Barbering is hair (fades, clipper cuts, line-ups, designs, beards, shaves); OBS Wellness (20 Massage &amp; bodywork, 21 Spa &amp; thermal), OBS Permanent Makeup &amp; Piercing (30, 31) and OBS Beauty-Adjacent (35 Smile, 36 Image &amp; color consulting) are draft extensions; future categories start at 40.</p>
 <p>Also new: hair loss &amp; restoration, polish change, paraffin, press-on nails, tanning bed and strip lashes; the area facet's <code>neck</code> and <code>multiple</code> (two areas or more, never compared with one area). The reference reader: a word outside OBS inside a service's own name ("Tattoo Removal") no longer puts a line out; what a line includes in brackets isn't its service; short words ("Tint", "Wax") are read beside the line's own services.</p>
@@ -112,7 +116,7 @@ Ontology <code>d5836a549d02</code>. Specification: <a href="/specification/0.9.1
   
   <nav class="toc" aria-label="On this page">
     <p class="side-title">On this page</p>
-    <a href="#093-2026-11-30" class="lvl-2">0.9.3 (2026-11-30)</a><a href="#092-2026-11-30" class="lvl-2">0.9.2 (2026-11-30)</a><a href="#091-2026-11-30" class="lvl-2">0.9.1 (2026-11-30)</a><a href="#090-30-november-2026" class="lvl-2">0.9.0 (30 November 2026)</a>
+    <a href="#094-2026-11-30" class="lvl-2">0.9.4 (2026-11-30)</a><a href="#093-2026-11-30" class="lvl-2">0.9.3 (2026-11-30)</a><a href="#092-2026-11-30" class="lvl-2">0.9.2 (2026-11-30)</a><a href="#091-2026-11-30" class="lvl-2">0.9.1 (2026-11-30)</a><a href="#090-30-november-2026" class="lvl-2">0.9.0 (30 November 2026)</a>
   </nav>
   
 </div>
@@ -123,7 +127,7 @@ Ontology <code>d5836a549d02</code>. Specification: <a href="/specification/0.9.1
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.3 · public draft for comment · ontology c3cb62b3a4dc · built from 25199498</p>
+      <p class="quiet small">OBS 0.9.4 · public draft for comment · ontology c3cb62b3a4dc · built from 9013bfda</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -131,7 +135,7 @@ Ontology <code>d5836a549d02</code>. Specification: <a href="/specification/0.9.1
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=25199498"></script>
+<script src="/static/nav.js?v=9013bfda"></script>
 
 </body>
 </html>

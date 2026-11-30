@@ -1,0 +1,118 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.01.07",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "fade"
+   },
+   {
+    "@language": "en",
+    "@value": "fades"
+   },
+   {
+    "@language": "en",
+    "@value": "skin fade"
+   },
+   {
+    "@language": "en",
+    "@value": "bald fade"
+   },
+   {
+    "@language": "en",
+    "@value": "zero fade"
+   },
+   {
+    "@language": "en",
+    "@value": "low fade"
+   },
+   {
+    "@language": "en",
+    "@value": "mid fade"
+   },
+   {
+    "@language": "en",
+    "@value": "high fade"
+   },
+   {
+    "@language": "en",
+    "@value": "drop fade"
+   },
+   {
+    "@language": "en",
+    "@value": "burst fade"
+   },
+   {
+    "@language": "en",
+    "@value": "temple fade"
+   },
+   {
+    "@language": "en",
+    "@value": "shadow fade"
+   },
+   {
+    "@language": "en",
+    "@value": "taper"
+   },
+   {
+    "@language": "en",
+    "@value": "tapers"
+   },
+   {
+    "@language": "en",
+    "@value": "taper fade"
+   },
+   {
+    "@language": "en",
+    "@value": "low taper"
+   },
+   {
+    "@language": "en",
+    "@value": "tapered cut"
+   },
+   {
+    "@language": "en",
+    "@value": "tapered neckline"
+   },
+   {
+    "@language": "en",
+    "@value": "fade haircut"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.01.07"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Fade & taper"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.cut.fade"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

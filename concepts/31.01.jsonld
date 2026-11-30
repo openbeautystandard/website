@@ -1,0 +1,90 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/31.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "ear piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "ear piercings"
+   },
+   {
+    "@language": "en",
+    "@value": "lobe piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "earlobe piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "helix"
+   },
+   {
+    "@language": "en",
+    "@value": "helix piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "cartilage piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "tragus"
+   },
+   {
+    "@language": "en",
+    "@value": "conch"
+   },
+   {
+    "@language": "en",
+    "@value": "daith"
+   },
+   {
+    "@language": "en",
+    "@value": "industrial piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "ears pierced"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/31"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "31.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Ear piercing"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "piercing.ear"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

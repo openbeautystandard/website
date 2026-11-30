@@ -20,10 +20,8 @@
     - cut
     - trim
     - cut and style
-    - clipper cut
     - neck trim
     - layers
-    - shape up
     - cutting
     - haircutting
     - hair cutting
@@ -96,7 +94,12 @@
       - gents cut
       - gentleman's cut
       - men's detail
-      - fade
+      - barber cut
+      - barber haircut
+      - barber
+      - barbering
+      - gentlemen's cut
+      - men's clipper cut
     - key: hair.cut.kids
       label: Kids' cut
       slug: kids-cuts
@@ -107,6 +110,73 @@
       - kids haircut
       - children's haircut
       - child cut
+    - key: hair.cut.fade
+      label: Fade & taper
+      slug: fades
+      words:
+      - fade
+      - fades
+      - skin fade
+      - bald fade
+      - zero fade
+      - low fade
+      - mid fade
+      - high fade
+      - drop fade
+      - burst fade
+      - temple fade
+      - shadow fade
+      - taper
+      - tapers
+      - taper fade
+      - low taper
+      - tapered cut
+      - tapered neckline
+      - fade haircut
+    - key: hair.cut.clipper
+      label: Clipper cut & buzz
+      slug: clipper-cuts
+      words:
+      - clipper cut
+      - clipper cutting
+      - clipper work
+      - clipper only
+      - buzz cut
+      - buzz
+      - crew cut
+      - flat top
+      - high and tight
+      - all one length clipper
+      - induction cut
+    - key: hair.cut.lineup
+      label: Line-up & edge-up
+      slug: line-ups
+      words:
+      - line up
+      - line-up
+      - lineup
+      - line ups
+      - line-ups
+      - edge up
+      - edge-up
+      - shape up
+      - shape-up
+      - hairline cleanup
+      - neck cleanup
+    - key: hair.cut.design
+      label: Hair designs & parts
+      slug: hair-designs
+      words:
+      - hair design
+      - hair designs
+      - hard part
+      - razor part
+      - design part
+      - part design
+      - shaved design
+      - freestyle design
+      - line design
+      - hair tattoo
   - key: hair.styling
     label: Blowout & styling
     slug: blowouts
@@ -511,6 +581,7 @@
       words:
       - deep conditioning
       - conditioning treatment
+      - hair botox
       - hair mask
       - moisture treatment
       - protein treatment
@@ -535,6 +606,24 @@
       - scalp detox
       - scalp care
       - scalp care & head spa
+    - key: hair.treatment.hair_loss
+      label: Hair loss & restoration
+      slug: hair-loss
+      words:
+      - hair loss
+      - hair loss treatment
+      - thinning hair
+      - hair thinning
+      - hair restoration
+      - hair regrowth
+      - hair growth treatment
+      - prp hair
+      - prp hair restoration
+      - prp for hair
+      - scalp prp
+      - laser hair growth
+      - low level laser therapy
+      - alopecia treatment
   - key: hair.extensions
     label: Extensions & wigs
     slug: extensions
@@ -764,6 +853,79 @@
       - silk press
       - press and curl
       - silk out
+  - key: hair.beard
+    label: Beard trim & shaping
+    slug: beard-trims
+    words:
+    - beard
+    - beards
+    - beard trim
+    - beard trimming
+    - beard shaping
+    - beard shape up
+    - beard sculpt
+    - beard sculpting
+    - beard lineup
+    - beard line up
+    - beard grooming
+    - mustache trim
+    - moustache trim
+    - goatee
+    - goatee trim
+    - facial hair
+    - beard maintenance
+    facets:
+    - audience
+    children:
+    - key: hair.beard.color
+      label: Beard color
+      slug: beard-color
+      words:
+      - beard color
+      - beard dye
+      - beard coloring
+      - beard blending
+      - beard tint
+      - mustache color
+  - key: hair.shave
+    label: Shave
+    slug: shaves
+    words:
+    - shave
+    - shaves
+    - shaving
+    - wet shave
+    - razor shave
+    - traditional shave
+    - royal shave
+    - classic shave
+    - hot lather shave
+    - hot lather
+    facets:
+    - audience
+    children:
+    - key: hair.shave.face
+      label: Hot towel shave
+      slug: hot-towel-shaves
+      words:
+      - hot towel shave
+      - straight razor shave
+      - straight razor
+      - face shave
+      - facial shave
+      - beard shave
+      - hot towel straight razor shave
+      - cut throat shave
+    - key: hair.shave.head
+      label: Head shave
+      slug: head-shaves
+      words:
+      - head shave
+      - head shaving
+      - bald head shave
+      - scalp shave
+      - bald shave
+      - straight razor head shave
 - key: nails
   label: Nails
   slug: nails
@@ -805,7 +967,6 @@
       label: Classic manicure
       slug: classic-manicure
       words:
-      - polish change
       - regular polish
       - basic manicure
       - regular manicure
@@ -824,7 +985,6 @@
       - gel color
       - gel manicure
       - shellac
-      - gel polish change
       - gel polish manicure
       - shellac manicure
     - key: nails.manicure.russian
@@ -858,7 +1018,6 @@
     - callus treatment
     - callus removal
     - callus care
-    - paraffin treatment
     - sugar scrub
     - sea salt scrub
     - sea salt soak
@@ -967,6 +1126,18 @@
       - dip powder nails
       - sns nails
       - dip manicure
+    - key: nails.enhancements.press_on
+      label: Press-on nails
+      slug: press-on-nails
+      words:
+      - press-on
+      - press on
+      - press-ons
+      - press ons
+      - press on nails
+      - press-on nails
+      - custom press-ons
+      - custom press on nails
     - key: nails.enhancements.hard_gel
       label: Hard gel & polygel
       slug: hard-gel
@@ -980,6 +1151,32 @@
       - hard gel extensions
       - hard gel overlay
       - hard gel & polygel
+  - key: nails.polish
+    label: Polish change
+    slug: polish-change
+    words:
+    - polish change
+    - polish only
+    - change of polish
+    - gel polish change
+    - gel change
+    - regular polish change
+    - color change hands
+    - color change toes
+    - polish change hands
+    - polish change toes
+  - key: nails.paraffin
+    label: Paraffin treatment
+    slug: paraffin
+    words:
+    - paraffin
+    - paraffin wax
+    - paraffin dip
+    - paraffin wax dip
+    - paraffin treatment
+    - paraffin hand treatment
+    - paraffin bath
+    - hot paraffin
   - key: nails.art
     label: Nail art
     slug: nail-art
@@ -1238,6 +1435,10 @@
     - laser hair removal
     - lhr
     - laser hair reduction
+    - laser hair
+    - ipl hair removal
+    - ipl hair reduction
+    - diode laser hair
   - key: hair_removal.electrolysis
     label: Electrolysis
     slug: electrolysis
@@ -1260,6 +1461,8 @@
   - esthetics
   - skin
   - skin & body
+  - skin health
+  - skin care
   children:
   - key: skin.facial
     label: Facial
@@ -1275,7 +1478,11 @@
     - oxygen facial
     - mini facial
     - gua sha
-    - lymphatic drainage
+    - hot stone facial
+    - lymphatic drainage facial
+    - lymphatic facial
+    - cryo facial
+    - cryofacial
     - enzyme exfoliation
     - enzyme treatment
     - exfoliation
@@ -1409,6 +1616,12 @@
     words:
     - peel
     - chemical peel
+    - prx
+    - prx-t33
+    - prx t33
+    - prxt33
+    - prx treatment
+    - biorepeel
     - vi peel
     - glycolic peel
     - lactic peel
@@ -1482,6 +1695,8 @@
     slug: skin-tightening
     words:
     - skin tightening
+    - skintyte
+    - skin tyte
     - radiofrequency
     - radio frequency
     - rf skin
@@ -1505,11 +1720,34 @@
     - radiofrequency facial
     - rf skin tightening
     - tightening facial
+  - key: skin.uv_tanning
+    label: Tanning bed
+    slug: tanning-beds
+    words:
+    - tanning bed
+    - tanning beds
+    - uv tanning
+    - sunbed
+    - sun bed
+    - sunbeds
+    - stand up tanning
+    - stand-up tanning
+    - lay down bed
+    - tanning booth
+    - level 1 bed
+    - level 2 bed
+    - level 3 bed
+    - unlimited tanning
+    - high pressure bed
   - key: skin.laser
     label: Laser & light
     slug: laser-light
     words:
     - ipl
+    - acne laser
+    - acne spot laser
+    - laser acne treatment
+    - acne scar laser
     - photofacial
     - photo facial
     - bbl
@@ -1674,6 +1912,20 @@
     - wedding day makeup
     facets:
     - visit
+  - key: makeup.strip_lashes
+    label: Strip lashes
+    slug: strip-lashes
+    words:
+    - strip lashes
+    - strip lash
+    - strip lash application
+    - false lashes
+    - false eyelashes
+    - falsies
+    - lash strip
+    - mink strip
+    - lash strip application
+    - faux lashes
   - key: makeup.lesson
     label: Makeup lesson
     slug: makeup-lessons
@@ -1775,6 +2027,10 @@
     - gummy smile
     - chin dimpling
     - masseter
+    - masseter botox
+    - tmj tox
+    - tmj botox
+    - jaw botox
     - jaw slimming
     - trap tox
     - traptox
@@ -1912,6 +2168,8 @@
     - skin boosters
     - prp injections
     - prp facial
+    - prp under eye
+    - under eye prp
     - skin boosters & prp
   - key: injectables.kybella
     label: Kybella
@@ -1926,3 +2184,429 @@
     words:
     - pdo threads
     - thread lift
+- key: massage
+  label: Massage & bodywork
+  slug: massage
+  trades:
+  - massage
+  kinds:
+  - massage
+  - spa
+  words:
+  - massage
+  - massages
+  - bodywork
+  - body work
+  - custom massage
+  - massage therapy
+  - therapeutic massage
+  - couples massage
+  facets:
+  - level
+  children:
+  - key: massage.relaxation
+    label: Swedish & relaxation
+    slug: swedish-massage
+    words:
+    - swedish
+    - swedish massage
+    - relaxation massage
+    - relaxing massage
+    - aromatherapy massage
+    - gentle massage
+    - classic massage
+  - key: massage.deep_tissue
+    label: Deep tissue & sports
+    slug: deep-tissue-massage
+    words:
+    - deep tissue
+    - deep tissue massage
+    - sports massage
+    - sport massage
+    - therapeutic deep tissue
+    - neuromuscular massage
+    - trigger point
+    - trigger point therapy
+    - myofascial
+    - myofascial release
+    - stretching
+    - assisted stretching
+  - key: massage.hot_stone
+    label: Hot stone
+    slug: hot-stone-massage
+    words:
+    - hot stone
+    - hot stones
+    - hot stone massage
+    - hot stone therapy
+    - warm stone massage
+    - basalt stone
+  - key: massage.prenatal
+    label: Prenatal massage
+    slug: prenatal-massage
+    words:
+    - prenatal massage
+    - pregnancy massage
+    - maternity massage
+    - postnatal massage
+    - postpartum massage
+  - key: massage.lymphatic
+    label: Lymphatic drainage
+    slug: lymphatic-drainage
+    words:
+    - lymphatic drainage
+    - manual lymphatic drainage
+    - lymphatic massage
+    - lymphatic drainage massage
+    - lymphatic
+    - mld
+    - brazilian lymphatic drainage
+    - post-op lymphatic
+  - key: massage.reflexology
+    label: Reflexology
+    slug: reflexology
+    words:
+    - reflexology
+    - foot reflexology
+    - hand reflexology
+  - key: massage.eastern
+    label: Thai, shiatsu & traditional
+    slug: thai-massage
+    words:
+    - thai massage
+    - shiatsu
+    - tui na
+    - lomi lomi
+    - ashiatsu
+    - balinese massage
+    - ayurvedic massage
+    - abhyanga
+    - craniosacral
+  - key: massage.cupping
+    label: Cupping
+    slug: cupping
+    words:
+    - cupping
+    - cupping therapy
+    - cupping massage
+    - gua sha massage
+- key: spa
+  label: Spa & thermal
+  slug: spa
+  trades:
+  - massage
+  - esthetician
+  kinds:
+  - spa
+  words:
+  - spa day
+  - spa package
+  - spa access
+  - day pass
+  - thermal circuit
+  children:
+  - key: spa.sauna
+    label: Sauna & steam
+    slug: sauna
+    words:
+    - sauna
+    - infrared sauna
+    - ir sauna
+    - steam room
+    - steam bath
+    - hammam
+    - banya
+  - key: spa.hydro
+    label: Hydrotherapy
+    slug: hydrotherapy
+    words:
+    - hydrotherapy
+    - vichy shower
+    - hydrotherapy tub
+    - soaking tub
+    - thermal bath
+    - mineral bath
+    - hot spring
+    - cold plunge
+    - contrast therapy
+  - key: spa.float
+    label: Float therapy
+    slug: float-therapy
+    words:
+    - float therapy
+    - float tank
+    - float session
+    - sensory deprivation
+    - floatation
+    - flotation
+  - key: spa.salt
+    label: Salt room
+    slug: salt-room
+    words:
+    - salt room
+    - salt cave
+    - halotherapy
+    - salt therapy
+  - key: spa.cryo
+    label: Cryotherapy & compression
+    slug: cryotherapy
+    words:
+    - cryotherapy
+    - whole body cryotherapy
+    - cryo chamber
+    - cryo
+    - local cryotherapy
+    - compression therapy
+    - normatec
+    - compression boots
+- key: pmu
+  label: Permanent makeup
+  slug: permanent-makeup
+  trades:
+  - pmu
+  kinds:
+  - pmu
+  words:
+  - permanent makeup
+  - permanent make-up
+  - permanent cosmetics
+  - pmu
+  - cosmetic tattooing
+  - cosmetic tattoo
+  - micropigmentation
+  facets:
+  - visit
+  children:
+  - key: pmu.brows
+    label: Permanent brows
+    slug: permanent-brows
+    words:
+    - brow tattoo
+    - eyebrow tattoo
+    - permanent brows
+    - permanent eyebrows
+    - semi-permanent brows
+    - cosmetic brow tattoo
+    children:
+    - key: pmu.brows.microblading
+      label: Microblading
+      slug: microblading
+      words:
+      - microblading
+      - micro blading
+      - micro-blading
+      - hair strokes
+      - hairstroke brows
+    - key: pmu.brows.powder
+      label: Powder & ombré brows
+      slug: powder-brows
+      words:
+      - powder brows
+      - powder brow
+      - ombre brows
+      - ombre brow
+      - ombré brows
+      - microshading
+      - micro shading
+      - nano shading
+      - shaded brows
+    - key: pmu.brows.combo
+      label: Combo brows
+      slug: combo-brows
+      words:
+      - combo brows
+      - combination brows
+      - hybrid brows
+      - blade and shade
+      - microblading and shading
+    - key: pmu.brows.nano
+      label: Nano brows
+      slug: nano-brows
+      words:
+      - nano brows
+      - nano hairstrokes
+      - nano strokes
+      - machine hair strokes
+  - key: pmu.lips
+    label: Lip blush
+    slug: lip-blush
+    words:
+    - lip blush
+    - lip blushing
+    - lip tattoo
+    - permanent lip color
+    - lip liner tattoo
+    - permanent lip liner
+    - lip neutralization
+    - full lip color
+  - key: pmu.eyeliner
+    label: Permanent eyeliner
+    slug: permanent-eyeliner
+    words:
+    - permanent eyeliner
+    - eyeliner tattoo
+    - lash line enhancement
+    - lash enhancement tattoo
+    - tattooed eyeliner
+  - key: pmu.scalp
+    label: Scalp micropigmentation
+    slug: scalp-micropigmentation
+    words:
+    - scalp micropigmentation
+    - smp
+    - hair tattoo density
+    - scalp tattoo
+  - key: pmu.freckles
+    label: Freckles & beauty marks
+    slug: faux-freckles
+    words:
+    - faux freckles
+    - freckle tattoo
+    - freckle pmu
+    - beauty mark tattoo
+    - cosmetic freckles
+  - key: pmu.paramedical
+    label: Paramedical tattooing
+    slug: paramedical-tattooing
+    words:
+    - paramedical tattoo
+    - paramedical tattooing
+    - areola
+    - areola restoration
+    - areola tattoo
+    - scar camouflage
+    - stretch mark camouflage
+    - camouflage tattoo
+    - skin camouflage
+    - vitiligo camouflage
+  - key: pmu.removal
+    label: Tattoo & PMU removal
+    slug: tattoo-removal
+    words:
+    - tattoo removal
+    - laser tattoo removal
+    - saline tattoo removal
+    - saline removal
+    - pmu removal
+    - microblading removal
+    - tattoo lightening
+    - brow tattoo removal
+    - tattoo fading
+- key: piercing
+  label: Piercing & jewelry
+  slug: piercing
+  trades:
+  - piercing
+  kinds:
+  - piercing
+  words:
+  - piercing
+  - piercings
+  - body piercing
+  children:
+  - key: piercing.ear
+    label: Ear piercing
+    slug: ear-piercing
+    words:
+    - ear piercing
+    - ear piercings
+    - lobe piercing
+    - earlobe piercing
+    - helix
+    - helix piercing
+    - cartilage piercing
+    - tragus
+    - conch
+    - daith
+    - industrial piercing
+    - ears pierced
+  - key: piercing.body
+    label: Body piercing
+    slug: body-piercing
+    words:
+    - nose piercing
+    - nostril piercing
+    - septum
+    - septum piercing
+    - navel piercing
+    - belly button piercing
+    - eyebrow piercing
+    - lip piercing
+    - tongue piercing
+    - dermal piercing
+  - key: piercing.jewelry
+    label: Permanent jewelry
+    slug: permanent-jewelry
+    words:
+    - permanent jewelry
+    - permanent bracelet
+    - permanent necklace
+    - permanent anklet
+    - welded jewelry
+    - welded bracelet
+    - forever bracelet
+- key: teeth
+  label: Smile
+  slug: smile
+  trades:
+  - teeth
+  kinds:
+  - teeth
+  words:
+  - cosmetic teeth
+  children:
+  - key: teeth.whitening
+    label: Teeth whitening
+    slug: teeth-whitening
+    words:
+    - teeth whitening
+    - tooth whitening
+    - smile whitening
+    - whitening session
+    - laser teeth whitening
+    - led teeth whitening
+  - key: teeth.gems
+    label: Tooth gems
+    slug: tooth-gems
+    words:
+    - tooth gem
+    - tooth gems
+    - teeth gems
+    - tooth jewelry
+    - tooth jewel
+    - tooth bling
+- key: image
+  label: Image & color consulting
+  slug: image-consulting
+  trades:
+  - image
+  kinds:
+  - image
+  words:
+  - image consultant
+  - image consulting
+  - image consultation
+  - style consultation
+  children:
+  - key: image.color_analysis
+    label: Color analysis
+    slug: color-analysis
+    words:
+    - color analysis
+    - colour analysis
+    - seasonal color analysis
+    - personal color analysis
+    - color season
+    - draping session
+    - color draping
+  - key: image.styling
+    label: Personal styling
+    slug: personal-styling
+    words:
+    - personal styling
+    - personal stylist
+    - wardrobe styling
+    - wardrobe consultation
+    - closet edit
+    - closet audit
+    - personal shopping

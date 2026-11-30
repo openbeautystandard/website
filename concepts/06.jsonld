@@ -24,6 +24,14 @@
    {
     "@language": "en",
     "@value": "skin & body"
+   },
+   {
+    "@language": "en",
+    "@value": "skin health"
+   },
+   {
+    "@language": "en",
+    "@value": "skin care"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#inScheme": [
@@ -46,6 +54,9 @@
    },
    {
     "@id": "https://openbeautystandard.org/concepts/06.05"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.09"
    },
    {
     "@id": "https://openbeautystandard.org/concepts/06.06"

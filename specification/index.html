@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/specification/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=d54c7bc0">
+<link rel="stylesheet" href="/static/obs.css?v=25199498">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.2: public draft for comment">v0.9.2 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.3: public draft for comment">v0.9.3 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/" aria-current="page">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -61,7 +61,7 @@
   <main id="main" class="content">
   
 <article class="doc">
-<p class="kicker">OBS 0.9.2 · draft</p>
+<p class="kicker">OBS 0.9.3 · draft</p>
 <h1 id="open-beauty-standard-obs-core-09-public-draft-for-comment">Open Beauty Standard (OBS) Core 0.9, public draft for comment</h1>
 <p><strong>Status: 0.9, a public draft for comment (beta); not approved.</strong> 30 November 2026. The path: 0.9
 (this draft, for comment), 0.9.1 (external feedback taken in), 1.0 (stable vocabulary, codes, schemas and
@@ -104,11 +104,21 @@ comparison, the search contract) and adds its own concepts, facets and tests.</p
 </tr>
 <tr>
 <td><code>20</code>-<code>29</code></td>
-<td><strong>OBS Wellness</strong> (future extension)</td>
-<td>reserved</td>
+<td><strong>OBS Wellness</strong> (draft extension): <code>20</code> Massage &amp; bodywork, <code>21</code> Spa &amp; thermal</td>
+<td>defined, draft</td>
 </tr>
 <tr>
-<td><code>30</code>-<code>89</code></td>
+<td><code>30</code>-<code>34</code></td>
+<td><strong>OBS Permanent Makeup &amp; Piercing</strong> (draft extension): <code>30</code> Permanent makeup (and tattoo removal), <code>31</code> Piercing &amp; jewelry</td>
+<td>defined, draft</td>
+</tr>
+<tr>
+<td><code>35</code>-<code>39</code></td>
+<td><strong>OBS Beauty-Adjacent</strong> (draft extension): <code>35</code> Smile (teeth whitening, tooth gems), <code>36</code> Image &amp; color consulting</td>
+<td>defined, draft</td>
+</tr>
+<tr>
+<td><code>40</code>-<code>89</code></td>
 <td>future industry categories</td>
 <td>reserved</td>
 </tr>
@@ -119,7 +129,7 @@ comparison, the search contract) and adds its own concepts, facets and tests.</p
 </tr>
 <tr>
 <td></td>
-<td>surgery and unrelated medical treatments</td>
+<td>surgery, medicine, dentistry, mental health, fitness and other services that aren't beauty</td>
 <td>outside OBS</td>
 </tr>
 </tbody>
@@ -127,10 +137,13 @@ comparison, the search contract) and adds its own concepts, facets and tests.</p
 <p>These allocations are proposed, not final (issue OBS-30). A service both a salon and a med spa offer keeps
 its Core code whoever provides it: a facial is <code>06.01</code> and laser hair removal is under <code>05</code> in either
 place. Men's, women's, kids' and seniors' services within a defined category are fully in scope (a men's cut
-is a haircut for men). Barbering, massage and permanent makeup aren't defined yet; massage belongs to the
-Wellness range, and where barbering and permanent makeup go is open (OBS-30). A line in an undefined domain
-SHOULD be recorded as <code>reserved_domain</code>, not as unclassified, so it can be read again when the domain is
-defined. The reference reader can't yet tell those apart (OBS-25).</p>
+is a haircut for men). <strong>Barbering is hair</strong>: fades and tapers, clipper cuts, line-ups and designs are
+haircut techniques (<code>01.01.07</code>-<code>01.01.10</code>), and beards (<code>01.11</code>) and shaves (<code>01.12</code>) are Hair services.
+OBS covers all of beauty; which parts of it a business, a platform or a directory shows is its own decision,
+never the standard's (principle 12). Only what isn't beauty is outside OBS: a line that is says so with
+<code>out_of_scope</code>, unless the word is part of a service's own name ("Tattoo Removal", "Teeth Whitening"). A
+line in a domain a future module will define SHOULD be recorded as <code>reserved_domain</code>, not as unclassified,
+so it can be read again when the domain is defined. The reference reader can't yet tell those apart (OBS-25).</p>
 <p>A hair salon's platform never needs to implement Aesthetics; a med spa's can implement Core and Aesthetics.</p>
 <p>Injectables (OBS Aesthetics) are classified as menu services. Classifying a line as an injectable says nothing about the
 provider's licensure, the treatment's safety or anyone's clinical suitability, and an implementation MUST NOT
@@ -392,7 +405,7 @@ expertise term as a judgement of quality.</p>
 </tr>
 <tr>
 <td><code>area</code></td>
-<td>unstated, brows, lip, chin, face, underarms, arms, legs, bikini, brazilian, back, chest, body</td>
+<td>unstated, brows, lip, chin, face, neck, underarms, arms, legs, bikini, brazilian, back, chest, body, multiple (two areas or more: never compared with one area; "Lip or Chin" is one)</td>
 <td>unstated</td>
 </tr>
 <tr>
@@ -594,7 +607,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.2 · public draft for comment · ontology d5836a549d02 · built from d54c7bc0</p>
+      <p class="quiet small">OBS 0.9.3 · public draft for comment · ontology c3cb62b3a4dc · built from 25199498</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -602,7 +615,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=d54c7bc0"></script>
+<script src="/static/nav.js?v=25199498"></script>
 
 </body>
 </html>

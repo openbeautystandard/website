@@ -156,9 +156,12 @@ class Taxonomy:
         return self.by_was.get((kind, name), ())
 
     # -- finding words --
-    def scope_out(self, text: str) -> bool:
-        toks = tokens(text)
-        return any(toks[i:i + n] in self._scope for n in range(1, MAX_WORDS + 1) for i in range(len(toks)))
+    def scope_out(self, text: str, covered: Iterable[tuple[int, int]] = ()) -> bool:
+        """A word outside OBS (surgery, medicine...) in the text, other than inside a service's own phrase
+        (`covered`: token spans): "Tattoo Removal" and "Lymphatic Drainage Massage" are services."""
+        toks, spans = tokens(text), list(covered)
+        return any(toks[i:i + n] in self._scope and not any(s <= i and i + n <= e for s, e in spans)
+                   for n in range(1, MAX_WORDS + 1) for i in range(len(toks)))
 
     def find(self, text: str, which: str = 'services') -> list[Match]:
         """Every phrase of the files in a text, as (keys, start, end), longest first and not overlapping."""
@@ -303,6 +306,7 @@ class LineClass:
     def comparable(self) -> bool:
         """One visit's price for one service, for anyone or women, by a set price: can be compared."""
         return (self.service is not None and self.line == 'service' and not self.out_of_scope
+                and self.area != 'multiple'
                 and self.basis in COMPARABLE_BASIS and self.audience in ('any', 'women')
                 and self.level in COMPARABLE_LEVEL and self.client != 'new')
 
@@ -348,6 +352,24 @@ def _without_included(tax: Taxonomy, keys: list[str]) -> list[str]:
     return [b for b in keys if not any(a != b and includes(a, b) for a in keys)]
 
 
+_INCLUDED = re.compile(r'\((?:includes?|incudes|including|incl\.?|comes with)\b[^)]*\)', re.I)
+
+
+def _read_in(tax: Taxonomy, words: str, cat: str, section: Optional[str] = None) -> list[str]:
+    """Words read inside one category: with its name before them ("Tint" in Brows: brow tint), else beside
+    the section's. Only a phrase that takes in one of the words counts, never the name's alone ("Lashes")."""
+    said = tokens(words)
+    for before, after in ((tax.terms[cat].label, ''), ('', section or ''), (section or '', '')):
+        pre = tokens(before)
+        toks = pre + said + tokens(after)
+        lo, hi = len(pre), len(pre) + len(said)
+        keys = [k for m in _find(toks, tax._service_words) if m.end > lo and m.start < hi
+                for k in m.keys if tax.terms[k].category == cat and k != cat]
+        if keys:
+            return _deepest(tax, keys)
+    return []
+
+
 def _services(tax: Taxonomy, text: str) -> tuple[list[str], list[Match]]:
     toks = tokens(text)
     matches = _find(toks, tax._service_words)
@@ -378,14 +400,21 @@ def classify_line(name: str, section: Optional[str] = None, description: Optiona
     tax = tax or taxonomy()
     out = LineClass()
     text = str(name or '')
-    if tax.scope_out(text) or (section and tax.scope_out(section) and not _services(tax, text)[0]):
+    alone = _INCLUDED.sub(' ', text)           # "InfraGlow Facial (includes dermaplane)" is a facial
+    if alone != text and _services(tax, alone)[0]:
+        text = alone
+    service_keys, service_matches = _services(tax, text)
+    service_spans = [(m.start, m.end) for m in service_matches]
+    # Outside OBS (spec 1: surgery, medicine...), never a market's choice: REVELLE's is app/models/scope.py's
+    if tax.scope_out(text, service_spans) or (
+            section and not service_keys
+            and tax.scope_out(section, [(m.start, m.end) for m in _services(tax, section)[1]])):
         out.out_of_scope = True
 
     # Facets, from the name (a section can say a kind of line: "Add-ons", "Packages", "Kids")
     toks = tokens(text)
     facet_hits = _find(toks, tax._facet_words)
-    service_keys, service_matches = _services(tax, text)
-    service_spans = [(m.start, m.end) for m in service_matches]
+    last_area = 0
     for m in facet_hits:
         inside = any(s <= m.start and m.end <= e for s, e in service_spans)
         for fv in m.keys:
@@ -400,6 +429,12 @@ def classify_line(name: str, section: Optional[str] = None, description: Optiona
             if current == tax.facets[f].default:
                 setattr(out, f, v)
                 out.evidence.append(f'{f}:{m.words}')
+            elif (f == 'area' and v != current and 'multiple' in tax.facets['area'].values
+                  and 'or' not in toks[last_area:m.start]):
+                out.area = 'multiple'             # "Face + Neck", "Bikini & Underarm": never one area's price
+                out.evidence.append(f'{f}:{m.words}')   # ("Lip or Chin" is one area, the client's choice)
+            if f == 'area':
+                last_area = m.end
     if section:
         for m in _find(tokens(section), tax._facet_words):
             for fv in m.keys:
@@ -423,16 +458,34 @@ def classify_line(name: str, section: Optional[str] = None, description: Optiona
     # A single word that needs context ("Tint", "Fill", "Classic"), against a section that says otherwise
     weak = bool(service_keys) and all(m.size == 1 and m.words in tax.context_words for m in service_matches)
 
+    if service_keys and not weak:
+        # A word that needs context read beside the line's own services ("Brow Wax with Tint": a brow tint)
+        # (a category's own word, "Hair" in "Ear Hair Waxing", says no category; a word read nowhere else stays)
+        strong_cats = {tax.terms[k].category for m in service_matches
+                       if not (m.size == 1 and m.words in tax.context_words) for k in m.keys
+                       if tax.terms[k].kind != 'category'}
+        for m in service_matches:
+            off = [k for k in m.keys if m.size == 1 and m.words in tax.context_words
+                   and tax.terms[k].category not in strong_cats]
+            again = [k for cat in strong_cats for k in _read_in(tax, m.words, cat)] if off else []
+            if again:
+                service_keys = [k for k in service_keys if k not in off] + again
+        # ...and one no phrase took, right after "with", "and" or "+" ("Brow Wax with Tint", "Wax & Tint")
+        taken = {i for m in service_matches for i in range(m.start, m.end)}
+        for i, t in enumerate(toks):
+            if t in tax.context_words and i not in taken and i and toks[i - 1] in ('with', 'and', 'plus'):
+                for cat in strong_cats:
+                    service_keys += _read_in(tax, t, cat)
     if service_keys and section_keys and weak:
         # "Tint" under Brows is a brow tint, "Fill" under Lashes a lash fill: the word read inside the
-        # section's category, else the section's own service ("Classic" under Pedicures)
+        # section's category (the line's own, when it names one: "Brow ... Wax + Tint" under Brow + Lash),
+        # else the section's own service ("Classic" under Pedicures). Several such words are read one by one.
+        cats = ({tax.terms[k].category for k in service_keys} & section_cats) or section_cats
+        weak_words = list(dict.fromkeys(t for t in toks if t in tax.context_words))
         service_keys = []
-        for cat in section_cats:
-            for said in (f'{tax.terms[cat].label} {text}', f'{text} {section}', f'{section} {text}'):
-                again = [k for k in _services(tax, said)[0] if tax.terms[k].category == cat and k != cat]
-                if again:
-                    service_keys += again
-                    break
+        for cat in cats:
+            each = [k for w in weak_words for k in _read_in(tax, w, cat)] if len(weak_words) > 1 else []
+            service_keys += each or _read_in(tax, text, cat, section)
     elif service_keys and context and len(_category_of(tax, service_keys)) > 1:
         in_context = [k for k in service_keys if tax.terms[k].category in context]
         service_keys = in_context or service_keys

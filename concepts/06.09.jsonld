@@ -1,0 +1,102 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.09",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "tanning bed"
+   },
+   {
+    "@language": "en",
+    "@value": "tanning beds"
+   },
+   {
+    "@language": "en",
+    "@value": "uv tanning"
+   },
+   {
+    "@language": "en",
+    "@value": "sunbed"
+   },
+   {
+    "@language": "en",
+    "@value": "sun bed"
+   },
+   {
+    "@language": "en",
+    "@value": "sunbeds"
+   },
+   {
+    "@language": "en",
+    "@value": "stand up tanning"
+   },
+   {
+    "@language": "en",
+    "@value": "stand-up tanning"
+   },
+   {
+    "@language": "en",
+    "@value": "lay down bed"
+   },
+   {
+    "@language": "en",
+    "@value": "tanning booth"
+   },
+   {
+    "@language": "en",
+    "@value": "level 1 bed"
+   },
+   {
+    "@language": "en",
+    "@value": "level 2 bed"
+   },
+   {
+    "@language": "en",
+    "@value": "level 3 bed"
+   },
+   {
+    "@language": "en",
+    "@value": "unlimited tanning"
+   },
+   {
+    "@language": "en",
+    "@value": "high pressure bed"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.09"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Tanning bed"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.uv_tanning"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

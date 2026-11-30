@@ -1,0 +1,1538 @@
+[
+ {
+  "code": "01",
+  "key": "hair",
+  "label": "Hair",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/01"
+ },
+ {
+  "code": "01.01",
+  "key": "hair.cut",
+  "label": "Haircut",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.01"
+ },
+ {
+  "code": "01.01.01",
+  "key": "hair.cut.precision",
+  "label": "Precision cut",
+  "level": "technique",
+  "parent": "01.01",
+  "uri": "https://openbeautystandard.org/concepts/01.01.01"
+ },
+ {
+  "code": "01.01.02",
+  "key": "hair.cut.curly",
+  "label": "Curly cut",
+  "level": "technique",
+  "parent": "01.01",
+  "uri": "https://openbeautystandard.org/concepts/01.01.02"
+ },
+ {
+  "code": "01.01.03",
+  "key": "hair.cut.bob",
+  "label": "Bob & pixie",
+  "level": "technique",
+  "parent": "01.01",
+  "uri": "https://openbeautystandard.org/concepts/01.01.03"
+ },
+ {
+  "code": "01.01.04",
+  "key": "hair.cut.bangs",
+  "label": "Bang trim",
+  "level": "technique",
+  "parent": "01.01",
+  "uri": "https://openbeautystandard.org/concepts/01.01.04"
+ },
+ {
+  "code": "01.01.05",
+  "key": "hair.cut.men",
+  "label": "Men's cut",
+  "level": "technique",
+  "parent": "01.01",
+  "uri": "https://openbeautystandard.org/concepts/01.01.05"
+ },
+ {
+  "code": "01.01.06",
+  "key": "hair.cut.kids",
+  "label": "Kids' cut",
+  "level": "technique",
+  "parent": "01.01",
+  "uri": "https://openbeautystandard.org/concepts/01.01.06"
+ },
+ {
+  "code": "01.01.07",
+  "key": "hair.cut.fade",
+  "label": "Fade & taper",
+  "level": "technique",
+  "parent": "01.01",
+  "uri": "https://openbeautystandard.org/concepts/01.01.07"
+ },
+ {
+  "code": "01.01.08",
+  "key": "hair.cut.clipper",
+  "label": "Clipper cut & buzz",
+  "level": "technique",
+  "parent": "01.01",
+  "uri": "https://openbeautystandard.org/concepts/01.01.08"
+ },
+ {
+  "code": "01.01.09",
+  "key": "hair.cut.lineup",
+  "label": "Line-up & edge-up",
+  "level": "technique",
+  "parent": "01.01",
+  "uri": "https://openbeautystandard.org/concepts/01.01.09"
+ },
+ {
+  "code": "01.01.10",
+  "key": "hair.cut.design",
+  "label": "Hair designs & parts",
+  "level": "technique",
+  "parent": "01.01",
+  "uri": "https://openbeautystandard.org/concepts/01.01.10"
+ },
+ {
+  "code": "01.02",
+  "key": "hair.styling",
+  "label": "Blowout & styling",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.02"
+ },
+ {
+  "code": "01.02.01",
+  "key": "hair.styling.updo",
+  "label": "Updo",
+  "level": "technique",
+  "parent": "01.02",
+  "uri": "https://openbeautystandard.org/concepts/01.02.01"
+ },
+ {
+  "code": "01.02.02",
+  "key": "hair.styling.curls",
+  "label": "Waves & curls",
+  "level": "technique",
+  "parent": "01.02",
+  "uri": "https://openbeautystandard.org/concepts/01.02.02"
+ },
+ {
+  "code": "01.03",
+  "key": "hair.bridal",
+  "label": "Bridal hair",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.03"
+ },
+ {
+  "code": "01.04",
+  "key": "hair.color",
+  "label": "Hair color",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.04"
+ },
+ {
+  "code": "01.04.01",
+  "key": "hair.color.all_over",
+  "label": "All-over color",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.01"
+ },
+ {
+  "code": "01.04.02",
+  "key": "hair.color.roots",
+  "label": "Root touch-up",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.02"
+ },
+ {
+  "code": "01.04.03",
+  "key": "hair.color.root_smudge",
+  "label": "Root smudge & shadow root",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.03"
+ },
+ {
+  "code": "01.04.04",
+  "key": "hair.color.highlights",
+  "label": "Highlights",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.04"
+ },
+ {
+  "code": "01.04.05",
+  "key": "hair.color.lowlights",
+  "label": "Lowlights",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.05"
+ },
+ {
+  "code": "01.04.06",
+  "key": "hair.color.balayage",
+  "label": "Balayage",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.06"
+ },
+ {
+  "code": "01.04.07",
+  "key": "hair.color.lived_in",
+  "label": "Lived-in color",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.07"
+ },
+ {
+  "code": "01.04.08",
+  "key": "hair.color.dimensional",
+  "label": "Dimensional color",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.08"
+ },
+ {
+  "code": "01.04.09",
+  "key": "hair.color.blonding",
+  "label": "Blonding",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.09"
+ },
+ {
+  "code": "01.04.10",
+  "key": "hair.color.gray",
+  "label": "Gray coverage & blending",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.10"
+ },
+ {
+  "code": "01.04.11",
+  "key": "hair.color.vivid",
+  "label": "Vivid color",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.11"
+ },
+ {
+  "code": "01.04.12",
+  "key": "hair.color.correction",
+  "label": "Color correction",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.12"
+ },
+ {
+  "code": "01.04.13",
+  "key": "hair.color.gloss",
+  "label": "Gloss & toner",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.13"
+ },
+ {
+  "code": "01.04.14",
+  "key": "hair.color.clean",
+  "label": "Clean color",
+  "level": "technique",
+  "parent": "01.04",
+  "uri": "https://openbeautystandard.org/concepts/01.04.14"
+ },
+ {
+  "code": "01.05",
+  "key": "hair.texture",
+  "label": "Smoothing, perms & relaxers",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.05"
+ },
+ {
+  "code": "01.05.01",
+  "key": "hair.texture.keratin",
+  "label": "Keratin & smoothing",
+  "level": "technique",
+  "parent": "01.05",
+  "uri": "https://openbeautystandard.org/concepts/01.05.01"
+ },
+ {
+  "code": "01.05.02",
+  "key": "hair.texture.japanese",
+  "label": "Japanese straightening",
+  "level": "technique",
+  "parent": "01.05",
+  "uri": "https://openbeautystandard.org/concepts/01.05.02"
+ },
+ {
+  "code": "01.05.03",
+  "key": "hair.texture.relaxer",
+  "label": "Relaxer",
+  "level": "technique",
+  "parent": "01.05",
+  "uri": "https://openbeautystandard.org/concepts/01.05.03"
+ },
+ {
+  "code": "01.05.04",
+  "key": "hair.texture.perm",
+  "label": "Perm",
+  "level": "technique",
+  "parent": "01.05",
+  "uri": "https://openbeautystandard.org/concepts/01.05.04"
+ },
+ {
+  "code": "01.06",
+  "key": "hair.treatment",
+  "label": "Hair treatments",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.06"
+ },
+ {
+  "code": "01.06.01",
+  "key": "hair.treatment.conditioning",
+  "label": "Deep conditioning",
+  "level": "technique",
+  "parent": "01.06",
+  "uri": "https://openbeautystandard.org/concepts/01.06.01"
+ },
+ {
+  "code": "01.06.02",
+  "key": "hair.treatment.bond_repair",
+  "label": "Bond repair",
+  "level": "technique",
+  "parent": "01.06",
+  "uri": "https://openbeautystandard.org/concepts/01.06.02"
+ },
+ {
+  "code": "01.06.03",
+  "key": "hair.treatment.scalp",
+  "label": "Scalp care & head spa",
+  "level": "technique",
+  "parent": "01.06",
+  "uri": "https://openbeautystandard.org/concepts/01.06.03"
+ },
+ {
+  "code": "01.06.04",
+  "key": "hair.treatment.hair_loss",
+  "label": "Hair loss & restoration",
+  "level": "technique",
+  "parent": "01.06",
+  "uri": "https://openbeautystandard.org/concepts/01.06.04"
+ },
+ {
+  "code": "01.07",
+  "key": "hair.extensions",
+  "label": "Extensions & wigs",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.07"
+ },
+ {
+  "code": "01.07.01",
+  "key": "hair.extensions.tape_in",
+  "label": "Tape-in",
+  "level": "technique",
+  "parent": "01.07",
+  "uri": "https://openbeautystandard.org/concepts/01.07.01"
+ },
+ {
+  "code": "01.07.02",
+  "key": "hair.extensions.hand_tied",
+  "label": "Hand-tied & beaded rows",
+  "level": "technique",
+  "parent": "01.07",
+  "uri": "https://openbeautystandard.org/concepts/01.07.02"
+ },
+ {
+  "code": "01.07.03",
+  "key": "hair.extensions.k_tip",
+  "label": "K-tip & fusion",
+  "level": "technique",
+  "parent": "01.07",
+  "uri": "https://openbeautystandard.org/concepts/01.07.03"
+ },
+ {
+  "code": "01.07.04",
+  "key": "hair.extensions.i_tip",
+  "label": "I-tip",
+  "level": "technique",
+  "parent": "01.07",
+  "uri": "https://openbeautystandard.org/concepts/01.07.04"
+ },
+ {
+  "code": "01.07.05",
+  "key": "hair.extensions.sew_in",
+  "label": "Sew-in & weave",
+  "level": "technique",
+  "parent": "01.07",
+  "uri": "https://openbeautystandard.org/concepts/01.07.05"
+ },
+ {
+  "code": "01.07.06",
+  "key": "hair.extensions.wigs",
+  "label": "Wigs & toppers",
+  "level": "technique",
+  "parent": "01.07",
+  "uri": "https://openbeautystandard.org/concepts/01.07.06"
+ },
+ {
+  "code": "01.07.07",
+  "key": "hair.extensions.clip_in",
+  "label": "Clip-ins",
+  "level": "technique",
+  "parent": "01.07",
+  "uri": "https://openbeautystandard.org/concepts/01.07.07"
+ },
+ {
+  "code": "01.08",
+  "key": "hair.braids",
+  "label": "Braids",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.08"
+ },
+ {
+  "code": "01.08.01",
+  "key": "hair.braids.knotless",
+  "label": "Knotless",
+  "level": "technique",
+  "parent": "01.08",
+  "uri": "https://openbeautystandard.org/concepts/01.08.01"
+ },
+ {
+  "code": "01.08.02",
+  "key": "hair.braids.box",
+  "label": "Box braids",
+  "level": "technique",
+  "parent": "01.08",
+  "uri": "https://openbeautystandard.org/concepts/01.08.02"
+ },
+ {
+  "code": "01.08.03",
+  "key": "hair.braids.cornrows",
+  "label": "Stitch braids & cornrows",
+  "level": "technique",
+  "parent": "01.08",
+  "uri": "https://openbeautystandard.org/concepts/01.08.03"
+ },
+ {
+  "code": "01.08.04",
+  "key": "hair.braids.styles",
+  "label": "Fulani",
+  "level": "technique",
+  "parent": "01.08",
+  "uri": "https://openbeautystandard.org/concepts/01.08.04"
+ },
+ {
+  "code": "01.08.05",
+  "key": "hair.braids.twists",
+  "label": "Twists & crochet",
+  "level": "technique",
+  "parent": "01.08",
+  "uri": "https://openbeautystandard.org/concepts/01.08.05"
+ },
+ {
+  "code": "01.09",
+  "key": "hair.locs",
+  "label": "Locs",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.09"
+ },
+ {
+  "code": "01.10",
+  "key": "hair.natural",
+  "label": "Natural hair care",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.10"
+ },
+ {
+  "code": "01.10.01",
+  "key": "hair.natural.silk_press",
+  "label": "Silk press",
+  "level": "technique",
+  "parent": "01.10",
+  "uri": "https://openbeautystandard.org/concepts/01.10.01"
+ },
+ {
+  "code": "01.11",
+  "key": "hair.beard",
+  "label": "Beard trim & shaping",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.11"
+ },
+ {
+  "code": "01.11.01",
+  "key": "hair.beard.color",
+  "label": "Beard color",
+  "level": "technique",
+  "parent": "01.11",
+  "uri": "https://openbeautystandard.org/concepts/01.11.01"
+ },
+ {
+  "code": "01.12",
+  "key": "hair.shave",
+  "label": "Shave",
+  "level": "service",
+  "parent": "01",
+  "uri": "https://openbeautystandard.org/concepts/01.12"
+ },
+ {
+  "code": "01.12.01",
+  "key": "hair.shave.face",
+  "label": "Hot towel shave",
+  "level": "technique",
+  "parent": "01.12",
+  "uri": "https://openbeautystandard.org/concepts/01.12.01"
+ },
+ {
+  "code": "01.12.02",
+  "key": "hair.shave.head",
+  "label": "Head shave",
+  "level": "technique",
+  "parent": "01.12",
+  "uri": "https://openbeautystandard.org/concepts/01.12.02"
+ },
+ {
+  "code": "02",
+  "key": "nails",
+  "label": "Nails",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/02"
+ },
+ {
+  "code": "02.01",
+  "key": "nails.manicure",
+  "label": "Manicure",
+  "level": "service",
+  "parent": "02",
+  "uri": "https://openbeautystandard.org/concepts/02.01"
+ },
+ {
+  "code": "02.01.01",
+  "key": "nails.manicure.classic",
+  "label": "Classic manicure",
+  "level": "technique",
+  "parent": "02.01",
+  "uri": "https://openbeautystandard.org/concepts/02.01.01"
+ },
+ {
+  "code": "02.01.02",
+  "key": "nails.manicure.gel",
+  "label": "Gel manicure",
+  "level": "technique",
+  "parent": "02.01",
+  "uri": "https://openbeautystandard.org/concepts/02.01.02"
+ },
+ {
+  "code": "02.01.03",
+  "key": "nails.manicure.russian",
+  "label": "Russian manicure",
+  "level": "technique",
+  "parent": "02.01",
+  "uri": "https://openbeautystandard.org/concepts/02.01.03"
+ },
+ {
+  "code": "02.01.04",
+  "key": "nails.manicure.structured",
+  "label": "Structured & builder gel",
+  "level": "technique",
+  "parent": "02.01",
+  "uri": "https://openbeautystandard.org/concepts/02.01.04"
+ },
+ {
+  "code": "02.02",
+  "key": "nails.pedicure",
+  "label": "Pedicure",
+  "level": "service",
+  "parent": "02",
+  "uri": "https://openbeautystandard.org/concepts/02.02"
+ },
+ {
+  "code": "02.02.01",
+  "key": "nails.pedicure.classic",
+  "label": "Classic pedicure",
+  "level": "technique",
+  "parent": "02.02",
+  "uri": "https://openbeautystandard.org/concepts/02.02.01"
+ },
+ {
+  "code": "02.02.02",
+  "key": "nails.pedicure.gel",
+  "label": "Gel pedicure",
+  "level": "technique",
+  "parent": "02.02",
+  "uri": "https://openbeautystandard.org/concepts/02.02.02"
+ },
+ {
+  "code": "02.02.03",
+  "key": "nails.pedicure.spa",
+  "label": "Spa pedicure",
+  "level": "technique",
+  "parent": "02.02",
+  "uri": "https://openbeautystandard.org/concepts/02.02.03"
+ },
+ {
+  "code": "02.03",
+  "key": "nails.enhancements",
+  "label": "Nail extensions",
+  "level": "service",
+  "parent": "02",
+  "uri": "https://openbeautystandard.org/concepts/02.03"
+ },
+ {
+  "code": "02.03.01",
+  "key": "nails.enhancements.acrylic",
+  "label": "Acrylic",
+  "level": "technique",
+  "parent": "02.03",
+  "uri": "https://openbeautystandard.org/concepts/02.03.01"
+ },
+ {
+  "code": "02.03.02",
+  "key": "nails.enhancements.gel_x",
+  "label": "Gel-X",
+  "level": "technique",
+  "parent": "02.03",
+  "uri": "https://openbeautystandard.org/concepts/02.03.02"
+ },
+ {
+  "code": "02.03.03",
+  "key": "nails.enhancements.dip",
+  "label": "Dip powder",
+  "level": "technique",
+  "parent": "02.03",
+  "uri": "https://openbeautystandard.org/concepts/02.03.03"
+ },
+ {
+  "code": "02.03.05",
+  "key": "nails.enhancements.press_on",
+  "label": "Press-on nails",
+  "level": "technique",
+  "parent": "02.03",
+  "uri": "https://openbeautystandard.org/concepts/02.03.05"
+ },
+ {
+  "code": "02.03.04",
+  "key": "nails.enhancements.hard_gel",
+  "label": "Hard gel & polygel",
+  "level": "technique",
+  "parent": "02.03",
+  "uri": "https://openbeautystandard.org/concepts/02.03.04"
+ },
+ {
+  "code": "02.05",
+  "key": "nails.polish",
+  "label": "Polish change",
+  "level": "service",
+  "parent": "02",
+  "uri": "https://openbeautystandard.org/concepts/02.05"
+ },
+ {
+  "code": "02.06",
+  "key": "nails.paraffin",
+  "label": "Paraffin treatment",
+  "level": "service",
+  "parent": "02",
+  "uri": "https://openbeautystandard.org/concepts/02.06"
+ },
+ {
+  "code": "02.04",
+  "key": "nails.art",
+  "label": "Nail art",
+  "level": "service",
+  "parent": "02",
+  "uri": "https://openbeautystandard.org/concepts/02.04"
+ },
+ {
+  "code": "03",
+  "key": "lashes",
+  "label": "Lashes",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/03"
+ },
+ {
+  "code": "03.01",
+  "key": "lashes.extensions",
+  "label": "Lash extensions",
+  "level": "service",
+  "parent": "03",
+  "uri": "https://openbeautystandard.org/concepts/03.01"
+ },
+ {
+  "code": "03.01.01",
+  "key": "lashes.extensions.classic",
+  "label": "Classic",
+  "level": "technique",
+  "parent": "03.01",
+  "uri": "https://openbeautystandard.org/concepts/03.01.01"
+ },
+ {
+  "code": "03.01.02",
+  "key": "lashes.extensions.hybrid",
+  "label": "Hybrid",
+  "level": "technique",
+  "parent": "03.01",
+  "uri": "https://openbeautystandard.org/concepts/03.01.02"
+ },
+ {
+  "code": "03.01.03",
+  "key": "lashes.extensions.volume",
+  "label": "Volume",
+  "level": "technique",
+  "parent": "03.01",
+  "uri": "https://openbeautystandard.org/concepts/03.01.03"
+ },
+ {
+  "code": "03.01.04",
+  "key": "lashes.extensions.mega_volume",
+  "label": "Mega volume",
+  "level": "technique",
+  "parent": "03.01",
+  "uri": "https://openbeautystandard.org/concepts/03.01.04"
+ },
+ {
+  "code": "03.02",
+  "key": "lashes.lift",
+  "label": "Lash lift",
+  "level": "service",
+  "parent": "03",
+  "uri": "https://openbeautystandard.org/concepts/03.02"
+ },
+ {
+  "code": "03.03",
+  "key": "lashes.tint",
+  "label": "Lash tint",
+  "level": "service",
+  "parent": "03",
+  "uri": "https://openbeautystandard.org/concepts/03.03"
+ },
+ {
+  "code": "04",
+  "key": "brows",
+  "label": "Brows",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/04"
+ },
+ {
+  "code": "04.01",
+  "key": "brows.shaping",
+  "label": "Brow shaping",
+  "level": "service",
+  "parent": "04",
+  "uri": "https://openbeautystandard.org/concepts/04.01"
+ },
+ {
+  "code": "04.01.01",
+  "key": "brows.shaping.wax",
+  "label": "Brow wax",
+  "level": "technique",
+  "parent": "04.01",
+  "uri": "https://openbeautystandard.org/concepts/04.01.01"
+ },
+ {
+  "code": "04.01.02",
+  "key": "brows.shaping.thread",
+  "label": "Brow threading",
+  "level": "technique",
+  "parent": "04.01",
+  "uri": "https://openbeautystandard.org/concepts/04.01.02"
+ },
+ {
+  "code": "04.02",
+  "key": "brows.tint",
+  "label": "Brow tint & henna",
+  "level": "service",
+  "parent": "04",
+  "uri": "https://openbeautystandard.org/concepts/04.02"
+ },
+ {
+  "code": "04.03",
+  "key": "brows.lamination",
+  "label": "Brow lamination",
+  "level": "service",
+  "parent": "04",
+  "uri": "https://openbeautystandard.org/concepts/04.03"
+ },
+ {
+  "code": "05",
+  "key": "hair_removal",
+  "label": "Hair removal",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/05"
+ },
+ {
+  "code": "05.01",
+  "key": "hair_removal.wax",
+  "label": "Waxing",
+  "level": "service",
+  "parent": "05",
+  "uri": "https://openbeautystandard.org/concepts/05.01"
+ },
+ {
+  "code": "05.02",
+  "key": "hair_removal.sugar",
+  "label": "Sugaring",
+  "level": "service",
+  "parent": "05",
+  "uri": "https://openbeautystandard.org/concepts/05.02"
+ },
+ {
+  "code": "05.03",
+  "key": "hair_removal.thread",
+  "label": "Threading",
+  "level": "service",
+  "parent": "05",
+  "uri": "https://openbeautystandard.org/concepts/05.03"
+ },
+ {
+  "code": "05.04",
+  "key": "hair_removal.laser",
+  "label": "Laser hair removal",
+  "level": "service",
+  "parent": "05",
+  "uri": "https://openbeautystandard.org/concepts/05.04"
+ },
+ {
+  "code": "05.05",
+  "key": "hair_removal.electrolysis",
+  "label": "Electrolysis",
+  "level": "service",
+  "parent": "05",
+  "uri": "https://openbeautystandard.org/concepts/05.05"
+ },
+ {
+  "code": "06",
+  "key": "skin",
+  "label": "Skin & body",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/06"
+ },
+ {
+  "code": "06.01",
+  "key": "skin.facial",
+  "label": "Facial",
+  "level": "service",
+  "parent": "06",
+  "uri": "https://openbeautystandard.org/concepts/06.01"
+ },
+ {
+  "code": "06.01.01",
+  "key": "skin.facial.hydrafacial",
+  "label": "HydraFacial",
+  "level": "technique",
+  "parent": "06.01",
+  "uri": "https://openbeautystandard.org/concepts/06.01.01"
+ },
+ {
+  "code": "06.01.02",
+  "key": "skin.facial.acne",
+  "label": "Acne facial",
+  "level": "technique",
+  "parent": "06.01",
+  "uri": "https://openbeautystandard.org/concepts/06.01.02"
+ },
+ {
+  "code": "06.01.03",
+  "key": "skin.facial.anti_aging",
+  "label": "Anti-aging facial",
+  "level": "technique",
+  "parent": "06.01",
+  "uri": "https://openbeautystandard.org/concepts/06.01.03"
+ },
+ {
+  "code": "06.01.04",
+  "key": "skin.facial.brightening",
+  "label": "Brightening facial",
+  "level": "technique",
+  "parent": "06.01",
+  "uri": "https://openbeautystandard.org/concepts/06.01.04"
+ },
+ {
+  "code": "06.01.05",
+  "key": "skin.facial.back",
+  "label": "Back facial",
+  "level": "technique",
+  "parent": "06.01",
+  "uri": "https://openbeautystandard.org/concepts/06.01.05"
+ },
+ {
+  "code": "06.01.06",
+  "key": "skin.facial.dermaplaning",
+  "label": "Dermaplaning",
+  "level": "technique",
+  "parent": "06.01",
+  "uri": "https://openbeautystandard.org/concepts/06.01.06"
+ },
+ {
+  "code": "06.01.07",
+  "key": "skin.facial.microderm",
+  "label": "Microdermabrasion",
+  "level": "technique",
+  "parent": "06.01",
+  "uri": "https://openbeautystandard.org/concepts/06.01.07"
+ },
+ {
+  "code": "06.01.08",
+  "key": "skin.facial.extractions",
+  "label": "Extractions",
+  "level": "technique",
+  "parent": "06.01",
+  "uri": "https://openbeautystandard.org/concepts/06.01.08"
+ },
+ {
+  "code": "06.02",
+  "key": "skin.peel",
+  "label": "Chemical peel",
+  "level": "service",
+  "parent": "06",
+  "uri": "https://openbeautystandard.org/concepts/06.02"
+ },
+ {
+  "code": "06.03",
+  "key": "skin.microneedling",
+  "label": "Microneedling",
+  "level": "service",
+  "parent": "06",
+  "uri": "https://openbeautystandard.org/concepts/06.03"
+ },
+ {
+  "code": "06.04",
+  "key": "skin.devices",
+  "label": "LED, microcurrent & high frequency",
+  "level": "service",
+  "parent": "06",
+  "uri": "https://openbeautystandard.org/concepts/06.04"
+ },
+ {
+  "code": "06.05",
+  "key": "skin.tightening",
+  "label": "Skin tightening",
+  "level": "service",
+  "parent": "06",
+  "uri": "https://openbeautystandard.org/concepts/06.05"
+ },
+ {
+  "code": "06.09",
+  "key": "skin.uv_tanning",
+  "label": "Tanning bed",
+  "level": "service",
+  "parent": "06",
+  "uri": "https://openbeautystandard.org/concepts/06.09"
+ },
+ {
+  "code": "06.06",
+  "key": "skin.laser",
+  "label": "Laser & light",
+  "level": "service",
+  "parent": "06",
+  "uri": "https://openbeautystandard.org/concepts/06.06"
+ },
+ {
+  "code": "06.07",
+  "key": "skin.body",
+  "label": "Body treatments & contouring",
+  "level": "service",
+  "parent": "06",
+  "uri": "https://openbeautystandard.org/concepts/06.07"
+ },
+ {
+  "code": "06.08",
+  "key": "skin.tanning",
+  "label": "Spray tan",
+  "level": "service",
+  "parent": "06",
+  "uri": "https://openbeautystandard.org/concepts/06.08"
+ },
+ {
+  "code": "07",
+  "key": "makeup",
+  "label": "Makeup",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/07"
+ },
+ {
+  "code": "07.01",
+  "key": "makeup.application",
+  "label": "Makeup application",
+  "level": "service",
+  "parent": "07",
+  "uri": "https://openbeautystandard.org/concepts/07.01"
+ },
+ {
+  "code": "07.01.01",
+  "key": "makeup.application.airbrush",
+  "label": "Airbrush makeup",
+  "level": "technique",
+  "parent": "07.01",
+  "uri": "https://openbeautystandard.org/concepts/07.01.01"
+ },
+ {
+  "code": "07.01.02",
+  "key": "makeup.application.hd",
+  "label": "HD & camera-ready",
+  "level": "technique",
+  "parent": "07.01",
+  "uri": "https://openbeautystandard.org/concepts/07.01.02"
+ },
+ {
+  "code": "07.01.03",
+  "key": "makeup.application.sfx",
+  "label": "Special effects",
+  "level": "technique",
+  "parent": "07.01",
+  "uri": "https://openbeautystandard.org/concepts/07.01.03"
+ },
+ {
+  "code": "07.01.04",
+  "key": "makeup.application.corrective",
+  "label": "Corrective & camouflage",
+  "level": "technique",
+  "parent": "07.01",
+  "uri": "https://openbeautystandard.org/concepts/07.01.04"
+ },
+ {
+  "code": "07.02",
+  "key": "makeup.bridal",
+  "label": "Bridal makeup",
+  "level": "service",
+  "parent": "07",
+  "uri": "https://openbeautystandard.org/concepts/07.02"
+ },
+ {
+  "code": "07.05",
+  "key": "makeup.strip_lashes",
+  "label": "Strip lashes",
+  "level": "service",
+  "parent": "07",
+  "uri": "https://openbeautystandard.org/concepts/07.05"
+ },
+ {
+  "code": "07.03",
+  "key": "makeup.lesson",
+  "label": "Makeup lesson",
+  "level": "service",
+  "parent": "07",
+  "uri": "https://openbeautystandard.org/concepts/07.03"
+ },
+ {
+  "code": "07.04",
+  "key": "makeup.look",
+  "label": "Makeup look",
+  "level": "service",
+  "parent": "07",
+  "uri": "https://openbeautystandard.org/concepts/07.04"
+ },
+ {
+  "code": "07.04.01",
+  "key": "makeup.look.natural",
+  "label": "Natural",
+  "level": "technique",
+  "parent": "07.04",
+  "uri": "https://openbeautystandard.org/concepts/07.04.01"
+ },
+ {
+  "code": "07.04.02",
+  "key": "makeup.look.soft_glam",
+  "label": "Soft glam",
+  "level": "technique",
+  "parent": "07.04",
+  "uri": "https://openbeautystandard.org/concepts/07.04.02"
+ },
+ {
+  "code": "07.04.03",
+  "key": "makeup.look.full_glam",
+  "label": "Full glam",
+  "level": "technique",
+  "parent": "07.04",
+  "uri": "https://openbeautystandard.org/concepts/07.04.03"
+ },
+ {
+  "code": "07.04.04",
+  "key": "makeup.look.dewy",
+  "label": "Dewy & glowy",
+  "level": "technique",
+  "parent": "07.04",
+  "uri": "https://openbeautystandard.org/concepts/07.04.04"
+ },
+ {
+  "code": "07.04.05",
+  "key": "makeup.look.matte",
+  "label": "Matte",
+  "level": "technique",
+  "parent": "07.04",
+  "uri": "https://openbeautystandard.org/concepts/07.04.05"
+ },
+ {
+  "code": "07.04.06",
+  "key": "makeup.look.bold",
+  "label": "Bold & creative",
+  "level": "technique",
+  "parent": "07.04",
+  "uri": "https://openbeautystandard.org/concepts/07.04.06"
+ },
+ {
+  "code": "08",
+  "key": "injectables",
+  "label": "Injectables",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/08"
+ },
+ {
+  "code": "08.01",
+  "key": "injectables.neuromodulator",
+  "label": "Botox & wrinkle relaxers",
+  "level": "service",
+  "parent": "08",
+  "uri": "https://openbeautystandard.org/concepts/08.01"
+ },
+ {
+  "code": "08.01.01",
+  "key": "injectables.neuromodulator.dysport",
+  "label": "Dysport",
+  "level": "technique",
+  "parent": "08.01",
+  "uri": "https://openbeautystandard.org/concepts/08.01.01"
+ },
+ {
+  "code": "08.01.02",
+  "key": "injectables.neuromodulator.xeomin",
+  "label": "Xeomin",
+  "level": "technique",
+  "parent": "08.01",
+  "uri": "https://openbeautystandard.org/concepts/08.01.02"
+ },
+ {
+  "code": "08.01.03",
+  "key": "injectables.neuromodulator.jeuveau",
+  "label": "Jeuveau",
+  "level": "technique",
+  "parent": "08.01",
+  "uri": "https://openbeautystandard.org/concepts/08.01.03"
+ },
+ {
+  "code": "08.01.04",
+  "key": "injectables.neuromodulator.daxxify",
+  "label": "Daxxify",
+  "level": "technique",
+  "parent": "08.01",
+  "uri": "https://openbeautystandard.org/concepts/08.01.04"
+ },
+ {
+  "code": "08.01.05",
+  "key": "injectables.neuromodulator.lip_flip",
+  "label": "Lip flip",
+  "level": "technique",
+  "parent": "08.01",
+  "uri": "https://openbeautystandard.org/concepts/08.01.05"
+ },
+ {
+  "code": "08.02",
+  "key": "injectables.filler",
+  "label": "Fillers",
+  "level": "service",
+  "parent": "08",
+  "uri": "https://openbeautystandard.org/concepts/08.02"
+ },
+ {
+  "code": "08.02.01",
+  "key": "injectables.filler.lips",
+  "label": "Lip filler",
+  "level": "technique",
+  "parent": "08.02",
+  "uri": "https://openbeautystandard.org/concepts/08.02.01"
+ },
+ {
+  "code": "08.02.02",
+  "key": "injectables.filler.cheeks",
+  "label": "Cheek filler",
+  "level": "technique",
+  "parent": "08.02",
+  "uri": "https://openbeautystandard.org/concepts/08.02.02"
+ },
+ {
+  "code": "08.02.03",
+  "key": "injectables.filler.chin",
+  "label": "Chin filler",
+  "level": "technique",
+  "parent": "08.02",
+  "uri": "https://openbeautystandard.org/concepts/08.02.03"
+ },
+ {
+  "code": "08.02.04",
+  "key": "injectables.filler.jawline",
+  "label": "Jawline filler",
+  "level": "technique",
+  "parent": "08.02",
+  "uri": "https://openbeautystandard.org/concepts/08.02.04"
+ },
+ {
+  "code": "08.02.05",
+  "key": "injectables.filler.under_eye",
+  "label": "Under-eye filler",
+  "level": "technique",
+  "parent": "08.02",
+  "uri": "https://openbeautystandard.org/concepts/08.02.05"
+ },
+ {
+  "code": "08.03",
+  "key": "injectables.biostimulator",
+  "label": "Biostimulators",
+  "level": "service",
+  "parent": "08",
+  "uri": "https://openbeautystandard.org/concepts/08.03"
+ },
+ {
+  "code": "08.03.01",
+  "key": "injectables.biostimulator.sculptra",
+  "label": "Sculptra",
+  "level": "technique",
+  "parent": "08.03",
+  "uri": "https://openbeautystandard.org/concepts/08.03.01"
+ },
+ {
+  "code": "08.03.02",
+  "key": "injectables.biostimulator.radiesse",
+  "label": "Radiesse",
+  "level": "technique",
+  "parent": "08.03",
+  "uri": "https://openbeautystandard.org/concepts/08.03.02"
+ },
+ {
+  "code": "08.04",
+  "key": "injectables.skin_booster",
+  "label": "Skin boosters & PRP",
+  "level": "service",
+  "parent": "08",
+  "uri": "https://openbeautystandard.org/concepts/08.04"
+ },
+ {
+  "code": "08.05",
+  "key": "injectables.kybella",
+  "label": "Kybella",
+  "level": "service",
+  "parent": "08",
+  "uri": "https://openbeautystandard.org/concepts/08.05"
+ },
+ {
+  "code": "08.06",
+  "key": "injectables.threads",
+  "label": "Thread lift",
+  "level": "service",
+  "parent": "08",
+  "uri": "https://openbeautystandard.org/concepts/08.06"
+ },
+ {
+  "code": "20",
+  "key": "massage",
+  "label": "Massage & bodywork",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/20"
+ },
+ {
+  "code": "20.01",
+  "key": "massage.relaxation",
+  "label": "Swedish & relaxation",
+  "level": "service",
+  "parent": "20",
+  "uri": "https://openbeautystandard.org/concepts/20.01"
+ },
+ {
+  "code": "20.02",
+  "key": "massage.deep_tissue",
+  "label": "Deep tissue & sports",
+  "level": "service",
+  "parent": "20",
+  "uri": "https://openbeautystandard.org/concepts/20.02"
+ },
+ {
+  "code": "20.03",
+  "key": "massage.hot_stone",
+  "label": "Hot stone",
+  "level": "service",
+  "parent": "20",
+  "uri": "https://openbeautystandard.org/concepts/20.03"
+ },
+ {
+  "code": "20.04",
+  "key": "massage.prenatal",
+  "label": "Prenatal massage",
+  "level": "service",
+  "parent": "20",
+  "uri": "https://openbeautystandard.org/concepts/20.04"
+ },
+ {
+  "code": "20.05",
+  "key": "massage.lymphatic",
+  "label": "Lymphatic drainage",
+  "level": "service",
+  "parent": "20",
+  "uri": "https://openbeautystandard.org/concepts/20.05"
+ },
+ {
+  "code": "20.06",
+  "key": "massage.reflexology",
+  "label": "Reflexology",
+  "level": "service",
+  "parent": "20",
+  "uri": "https://openbeautystandard.org/concepts/20.06"
+ },
+ {
+  "code": "20.07",
+  "key": "massage.eastern",
+  "label": "Thai, shiatsu & traditional",
+  "level": "service",
+  "parent": "20",
+  "uri": "https://openbeautystandard.org/concepts/20.07"
+ },
+ {
+  "code": "20.08",
+  "key": "massage.cupping",
+  "label": "Cupping",
+  "level": "service",
+  "parent": "20",
+  "uri": "https://openbeautystandard.org/concepts/20.08"
+ },
+ {
+  "code": "21",
+  "key": "spa",
+  "label": "Spa & thermal",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/21"
+ },
+ {
+  "code": "21.01",
+  "key": "spa.sauna",
+  "label": "Sauna & steam",
+  "level": "service",
+  "parent": "21",
+  "uri": "https://openbeautystandard.org/concepts/21.01"
+ },
+ {
+  "code": "21.02",
+  "key": "spa.hydro",
+  "label": "Hydrotherapy",
+  "level": "service",
+  "parent": "21",
+  "uri": "https://openbeautystandard.org/concepts/21.02"
+ },
+ {
+  "code": "21.03",
+  "key": "spa.float",
+  "label": "Float therapy",
+  "level": "service",
+  "parent": "21",
+  "uri": "https://openbeautystandard.org/concepts/21.03"
+ },
+ {
+  "code": "21.04",
+  "key": "spa.salt",
+  "label": "Salt room",
+  "level": "service",
+  "parent": "21",
+  "uri": "https://openbeautystandard.org/concepts/21.04"
+ },
+ {
+  "code": "21.05",
+  "key": "spa.cryo",
+  "label": "Cryotherapy & compression",
+  "level": "service",
+  "parent": "21",
+  "uri": "https://openbeautystandard.org/concepts/21.05"
+ },
+ {
+  "code": "30",
+  "key": "pmu",
+  "label": "Permanent makeup",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/30"
+ },
+ {
+  "code": "30.01",
+  "key": "pmu.brows",
+  "label": "Permanent brows",
+  "level": "service",
+  "parent": "30",
+  "uri": "https://openbeautystandard.org/concepts/30.01"
+ },
+ {
+  "code": "30.01.01",
+  "key": "pmu.brows.microblading",
+  "label": "Microblading",
+  "level": "technique",
+  "parent": "30.01",
+  "uri": "https://openbeautystandard.org/concepts/30.01.01"
+ },
+ {
+  "code": "30.01.02",
+  "key": "pmu.brows.powder",
+  "label": "Powder & ombré brows",
+  "level": "technique",
+  "parent": "30.01",
+  "uri": "https://openbeautystandard.org/concepts/30.01.02"
+ },
+ {
+  "code": "30.01.03",
+  "key": "pmu.brows.combo",
+  "label": "Combo brows",
+  "level": "technique",
+  "parent": "30.01",
+  "uri": "https://openbeautystandard.org/concepts/30.01.03"
+ },
+ {
+  "code": "30.01.04",
+  "key": "pmu.brows.nano",
+  "label": "Nano brows",
+  "level": "technique",
+  "parent": "30.01",
+  "uri": "https://openbeautystandard.org/concepts/30.01.04"
+ },
+ {
+  "code": "30.02",
+  "key": "pmu.lips",
+  "label": "Lip blush",
+  "level": "service",
+  "parent": "30",
+  "uri": "https://openbeautystandard.org/concepts/30.02"
+ },
+ {
+  "code": "30.03",
+  "key": "pmu.eyeliner",
+  "label": "Permanent eyeliner",
+  "level": "service",
+  "parent": "30",
+  "uri": "https://openbeautystandard.org/concepts/30.03"
+ },
+ {
+  "code": "30.04",
+  "key": "pmu.scalp",
+  "label": "Scalp micropigmentation",
+  "level": "service",
+  "parent": "30",
+  "uri": "https://openbeautystandard.org/concepts/30.04"
+ },
+ {
+  "code": "30.05",
+  "key": "pmu.freckles",
+  "label": "Freckles & beauty marks",
+  "level": "service",
+  "parent": "30",
+  "uri": "https://openbeautystandard.org/concepts/30.05"
+ },
+ {
+  "code": "30.06",
+  "key": "pmu.paramedical",
+  "label": "Paramedical tattooing",
+  "level": "service",
+  "parent": "30",
+  "uri": "https://openbeautystandard.org/concepts/30.06"
+ },
+ {
+  "code": "30.07",
+  "key": "pmu.removal",
+  "label": "Tattoo & PMU removal",
+  "level": "service",
+  "parent": "30",
+  "uri": "https://openbeautystandard.org/concepts/30.07"
+ },
+ {
+  "code": "31",
+  "key": "piercing",
+  "label": "Piercing & jewelry",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/31"
+ },
+ {
+  "code": "31.01",
+  "key": "piercing.ear",
+  "label": "Ear piercing",
+  "level": "service",
+  "parent": "31",
+  "uri": "https://openbeautystandard.org/concepts/31.01"
+ },
+ {
+  "code": "31.02",
+  "key": "piercing.body",
+  "label": "Body piercing",
+  "level": "service",
+  "parent": "31",
+  "uri": "https://openbeautystandard.org/concepts/31.02"
+ },
+ {
+  "code": "31.03",
+  "key": "piercing.jewelry",
+  "label": "Permanent jewelry",
+  "level": "service",
+  "parent": "31",
+  "uri": "https://openbeautystandard.org/concepts/31.03"
+ },
+ {
+  "code": "35",
+  "key": "teeth",
+  "label": "Smile",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/35"
+ },
+ {
+  "code": "35.01",
+  "key": "teeth.whitening",
+  "label": "Teeth whitening",
+  "level": "service",
+  "parent": "35",
+  "uri": "https://openbeautystandard.org/concepts/35.01"
+ },
+ {
+  "code": "35.02",
+  "key": "teeth.gems",
+  "label": "Tooth gems",
+  "level": "service",
+  "parent": "35",
+  "uri": "https://openbeautystandard.org/concepts/35.02"
+ },
+ {
+  "code": "36",
+  "key": "image",
+  "label": "Image & color consulting",
+  "level": "category",
+  "parent": null,
+  "uri": "https://openbeautystandard.org/concepts/36"
+ },
+ {
+  "code": "36.01",
+  "key": "image.color_analysis",
+  "label": "Color analysis",
+  "level": "service",
+  "parent": "36",
+  "uri": "https://openbeautystandard.org/concepts/36.01"
+ },
+ {
+  "code": "36.02",
+  "key": "image.styling",
+  "label": "Personal styling",
+  "level": "service",
+  "parent": "36",
+  "uri": "https://openbeautystandard.org/concepts/36.02"
+ }
+]

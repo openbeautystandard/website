@@ -1,0 +1,62 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/30.01.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "microblading"
+   },
+   {
+    "@language": "en",
+    "@value": "micro blading"
+   },
+   {
+    "@language": "en",
+    "@value": "micro-blading"
+   },
+   {
+    "@language": "en",
+    "@value": "hair strokes"
+   },
+   {
+    "@language": "en",
+    "@value": "hairstroke brows"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/30.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "30.01.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Microblading"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "pmu.brows.microblading"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

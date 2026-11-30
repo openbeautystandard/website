@@ -1,0 +1,70 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/21.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "sauna"
+   },
+   {
+    "@language": "en",
+    "@value": "infrared sauna"
+   },
+   {
+    "@language": "en",
+    "@value": "ir sauna"
+   },
+   {
+    "@language": "en",
+    "@value": "steam room"
+   },
+   {
+    "@language": "en",
+    "@value": "steam bath"
+   },
+   {
+    "@language": "en",
+    "@value": "hammam"
+   },
+   {
+    "@language": "en",
+    "@value": "banya"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/21"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "21.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Sauna & steam"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "spa.sauna"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

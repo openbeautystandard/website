@@ -1,0 +1,62 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/30.03",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "permanent eyeliner"
+   },
+   {
+    "@language": "en",
+    "@value": "eyeliner tattoo"
+   },
+   {
+    "@language": "en",
+    "@value": "lash line enhancement"
+   },
+   {
+    "@language": "en",
+    "@value": "lash enhancement tattoo"
+   },
+   {
+    "@language": "en",
+    "@value": "tattooed eyeliner"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/30"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "30.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Permanent eyeliner"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "pmu.eyeliner"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

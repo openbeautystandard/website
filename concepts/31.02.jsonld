@@ -1,0 +1,82 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/31.02",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "nose piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "nostril piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "septum"
+   },
+   {
+    "@language": "en",
+    "@value": "septum piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "navel piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "belly button piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "eyebrow piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "lip piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "tongue piercing"
+   },
+   {
+    "@language": "en",
+    "@value": "dermal piercing"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/31"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "31.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Body piercing"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "piercing.body"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

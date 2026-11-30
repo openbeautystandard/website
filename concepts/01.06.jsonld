@@ -149,6 +149,9 @@
    },
    {
     "@id": "https://openbeautystandard.org/concepts/01.06.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.06.04"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#notation": [

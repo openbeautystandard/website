@@ -1,0 +1,74 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/21.05",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "cryotherapy"
+   },
+   {
+    "@language": "en",
+    "@value": "whole body cryotherapy"
+   },
+   {
+    "@language": "en",
+    "@value": "cryo chamber"
+   },
+   {
+    "@language": "en",
+    "@value": "cryo"
+   },
+   {
+    "@language": "en",
+    "@value": "local cryotherapy"
+   },
+   {
+    "@language": "en",
+    "@value": "compression therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "normatec"
+   },
+   {
+    "@language": "en",
+    "@value": "compression boots"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/21"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "21.05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Cryotherapy & compression"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "spa.cryo"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

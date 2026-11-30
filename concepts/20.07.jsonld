@@ -1,0 +1,78 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/20.07",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "thai massage"
+   },
+   {
+    "@language": "en",
+    "@value": "shiatsu"
+   },
+   {
+    "@language": "en",
+    "@value": "tui na"
+   },
+   {
+    "@language": "en",
+    "@value": "lomi lomi"
+   },
+   {
+    "@language": "en",
+    "@value": "ashiatsu"
+   },
+   {
+    "@language": "en",
+    "@value": "balinese massage"
+   },
+   {
+    "@language": "en",
+    "@value": "ayurvedic massage"
+   },
+   {
+    "@language": "en",
+    "@value": "abhyanga"
+   },
+   {
+    "@language": "en",
+    "@value": "craniosacral"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/20"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "20.07"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Thai, shiatsu & traditional"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "massage.eastern"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

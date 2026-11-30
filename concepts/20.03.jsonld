@@ -1,0 +1,66 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/20.03",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "hot stone"
+   },
+   {
+    "@language": "en",
+    "@value": "hot stones"
+   },
+   {
+    "@language": "en",
+    "@value": "hot stone massage"
+   },
+   {
+    "@language": "en",
+    "@value": "hot stone therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "warm stone massage"
+   },
+   {
+    "@language": "en",
+    "@value": "basalt stone"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/20"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "20.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Hot stone"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "massage.hot_stone"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

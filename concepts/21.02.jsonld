@@ -1,0 +1,78 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/21.02",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "hydrotherapy"
+   },
+   {
+    "@language": "en",
+    "@value": "vichy shower"
+   },
+   {
+    "@language": "en",
+    "@value": "hydrotherapy tub"
+   },
+   {
+    "@language": "en",
+    "@value": "soaking tub"
+   },
+   {
+    "@language": "en",
+    "@value": "thermal bath"
+   },
+   {
+    "@language": "en",
+    "@value": "mineral bath"
+   },
+   {
+    "@language": "en",
+    "@value": "hot spring"
+   },
+   {
+    "@language": "en",
+    "@value": "cold plunge"
+   },
+   {
+    "@language": "en",
+    "@value": "contrast therapy"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/21"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "21.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Hydrotherapy"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "spa.hydro"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

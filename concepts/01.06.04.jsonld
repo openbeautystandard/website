@@ -1,0 +1,98 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.06.04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "hair loss"
+   },
+   {
+    "@language": "en",
+    "@value": "hair loss treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "thinning hair"
+   },
+   {
+    "@language": "en",
+    "@value": "hair thinning"
+   },
+   {
+    "@language": "en",
+    "@value": "hair restoration"
+   },
+   {
+    "@language": "en",
+    "@value": "hair regrowth"
+   },
+   {
+    "@language": "en",
+    "@value": "hair growth treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "prp hair"
+   },
+   {
+    "@language": "en",
+    "@value": "prp hair restoration"
+   },
+   {
+    "@language": "en",
+    "@value": "prp for hair"
+   },
+   {
+    "@language": "en",
+    "@value": "scalp prp"
+   },
+   {
+    "@language": "en",
+    "@value": "laser hair growth"
+   },
+   {
+    "@language": "en",
+    "@value": "low level laser therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "alopecia treatment"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.06.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Hair loss & restoration"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.treatment.hair_loss"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

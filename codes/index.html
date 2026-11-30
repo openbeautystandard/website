@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/codes/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=d54c7bc0">
+<link rel="stylesheet" href="/static/obs.css?v=25199498">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.2: public draft for comment">v0.9.2 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.3: public draft for comment">v0.9.3 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/" aria-current="page">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -65,7 +65,7 @@
 <h2>Modules</h2>
 <table>
   <thead><tr><th scope="col">Top-level codes</th><th scope="col">Module</th><th scope="col">Status</th></tr></thead>
-  <tbody><tr><td><code>01-07</code></td><td>OBS Core</td><td>core</td></tr><tr><td><code>08-19</code></td><td><a href="/specification/aesthetics/">OBS Aesthetics</a></td><td>official extension</td></tr><tr><td><code>20-29</code></td><td>OBS Wellness</td><td>reserved</td></tr><tr><td><code>30-89</code></td><td>Future industry categories</td><td>reserved</td></tr><tr><td><code>90-99</code></td><td>Special-purpose use</td><td>reserved</td></tr></tbody>
+  <tbody><tr><td><code>01-07</code></td><td>OBS Core</td><td>core</td></tr><tr><td><code>08-19</code></td><td><a href="/specification/aesthetics/">OBS Aesthetics</a></td><td>official extension</td></tr><tr><td><code>20-29</code></td><td>OBS Wellness</td><td>draft extension</td></tr><tr><td><code>30-34</code></td><td>OBS Permanent Makeup &amp; Piercing</td><td>draft extension</td></tr><tr><td><code>35-39</code></td><td>OBS Beauty-Adjacent</td><td>draft extension</td></tr><tr><td><code>40-89</code></td><td>Future industry categories</td><td>reserved</td></tr><tr><td><code>90-99</code></td><td>Special-purpose use</td><td>reserved</td></tr></tbody>
 </table>
 <p class="quiet">Proposed allocations. A service a salon and a med spa both offer keeps its Core code. A platform declares the modules it implements: <code>{"obs_core": "0.9.0", "extensions": {"aesthetics": "0.1.0"}}</code>.</p>
 <h2>Every code</h2>
@@ -73,7 +73,7 @@
   <label for="q">Look up a code, a key or a name</label>
   <input id="q" type="search" placeholder="01.04.06, balayage, hair.color…" autocomplete="off">
   <label for="cat">Category</label>
-  <select id="cat"><option value="">All</option><option value="hair">01 Hair</option><option value="nails">02 Nails</option><option value="lashes">03 Lashes</option><option value="brows">04 Brows</option><option value="hair_removal">05 Hair removal</option><option value="skin">06 Skin &amp; body</option><option value="makeup">07 Makeup</option><option value="injectables">08 Injectables</option></select>
+  <select id="cat"><option value="">All</option><option value="hair">01 Hair</option><option value="nails">02 Nails</option><option value="lashes">03 Lashes</option><option value="brows">04 Brows</option><option value="hair_removal">05 Hair removal</option><option value="skin">06 Skin &amp; body</option><option value="makeup">07 Makeup</option><option value="injectables">08 Injectables</option><option value="massage">20 Massage &amp; bodywork</option><option value="spa">21 Spa &amp; thermal</option><option value="pmu">30 Permanent makeup</option><option value="piercing">31 Piercing &amp; jewelry</option><option value="teeth">35 Smile</option><option value="image">36 Image &amp; color consulting</option></select>
   <p id="count" class="quiet" aria-live="polite"></p>
 </form>
 <div class="scroll">
@@ -88,6 +88,10 @@
   <tr class="term level-technique" id="01.01.04" data-cat="hair" data-find="01.01.04 hair.cut.bangs bang trim"><td><code>01.01.04</code></td><td><a href="/concepts/01.01.04/">Bang trim</a></td><td>technique</td><td><code>hair.cut.bangs</code></td><td>active</td></tr>
   <tr class="term level-technique" id="01.01.05" data-cat="hair" data-find="01.01.05 hair.cut.men men&#39;s cut"><td><code>01.01.05</code></td><td><a href="/concepts/01.01.05/">Men&#39;s cut</a></td><td>technique</td><td><code>hair.cut.men</code></td><td>active</td></tr>
   <tr class="term level-technique" id="01.01.06" data-cat="hair" data-find="01.01.06 hair.cut.kids kids&#39; cut"><td><code>01.01.06</code></td><td><a href="/concepts/01.01.06/">Kids&#39; cut</a></td><td>technique</td><td><code>hair.cut.kids</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="01.01.07" data-cat="hair" data-find="01.01.07 hair.cut.fade fade &amp; taper"><td><code>01.01.07</code></td><td><a href="/concepts/01.01.07/">Fade &amp; taper</a></td><td>technique</td><td><code>hair.cut.fade</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="01.01.08" data-cat="hair" data-find="01.01.08 hair.cut.clipper clipper cut &amp; buzz"><td><code>01.01.08</code></td><td><a href="/concepts/01.01.08/">Clipper cut &amp; buzz</a></td><td>technique</td><td><code>hair.cut.clipper</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="01.01.09" data-cat="hair" data-find="01.01.09 hair.cut.lineup line-up &amp; edge-up"><td><code>01.01.09</code></td><td><a href="/concepts/01.01.09/">Line-up &amp; edge-up</a></td><td>technique</td><td><code>hair.cut.lineup</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="01.01.10" data-cat="hair" data-find="01.01.10 hair.cut.design hair designs &amp; parts"><td><code>01.01.10</code></td><td><a href="/concepts/01.01.10/">Hair designs &amp; parts</a></td><td>technique</td><td><code>hair.cut.design</code></td><td>active</td></tr>
   <tr class="term level-service" id="01.02" data-cat="hair" data-find="01.02 hair.styling blowout &amp; styling"><td><code>01.02</code></td><td><a href="/concepts/01.02/">Blowout &amp; styling</a></td><td>service</td><td><code>hair.styling</code></td><td>active</td></tr>
   <tr class="term level-technique" id="01.02.01" data-cat="hair" data-find="01.02.01 hair.styling.updo updo"><td><code>01.02.01</code></td><td><a href="/concepts/01.02.01/">Updo</a></td><td>technique</td><td><code>hair.styling.updo</code></td><td>active</td></tr>
   <tr class="term level-technique" id="01.02.02" data-cat="hair" data-find="01.02.02 hair.styling.curls waves &amp; curls"><td><code>01.02.02</code></td><td><a href="/concepts/01.02.02/">Waves &amp; curls</a></td><td>technique</td><td><code>hair.styling.curls</code></td><td>active</td></tr>
@@ -116,6 +120,7 @@
   <tr class="term level-technique" id="01.06.01" data-cat="hair" data-find="01.06.01 hair.treatment.conditioning deep conditioning"><td><code>01.06.01</code></td><td><a href="/concepts/01.06.01/">Deep conditioning</a></td><td>technique</td><td><code>hair.treatment.conditioning</code></td><td>active</td></tr>
   <tr class="term level-technique" id="01.06.02" data-cat="hair" data-find="01.06.02 hair.treatment.bond_repair bond repair"><td><code>01.06.02</code></td><td><a href="/concepts/01.06.02/">Bond repair</a></td><td>technique</td><td><code>hair.treatment.bond_repair</code></td><td>active</td></tr>
   <tr class="term level-technique" id="01.06.03" data-cat="hair" data-find="01.06.03 hair.treatment.scalp scalp care &amp; head spa"><td><code>01.06.03</code></td><td><a href="/concepts/01.06.03/">Scalp care &amp; head spa</a></td><td>technique</td><td><code>hair.treatment.scalp</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="01.06.04" data-cat="hair" data-find="01.06.04 hair.treatment.hair_loss hair loss &amp; restoration"><td><code>01.06.04</code></td><td><a href="/concepts/01.06.04/">Hair loss &amp; restoration</a></td><td>technique</td><td><code>hair.treatment.hair_loss</code></td><td>active</td></tr>
   <tr class="term level-service" id="01.07" data-cat="hair" data-find="01.07 hair.extensions extensions &amp; wigs"><td><code>01.07</code></td><td><a href="/concepts/01.07/">Extensions &amp; wigs</a></td><td>service</td><td><code>hair.extensions</code></td><td>active</td></tr>
   <tr class="term level-technique" id="01.07.01" data-cat="hair" data-find="01.07.01 hair.extensions.tape_in tape-in"><td><code>01.07.01</code></td><td><a href="/concepts/01.07.01/">Tape-in</a></td><td>technique</td><td><code>hair.extensions.tape_in</code></td><td>active</td></tr>
   <tr class="term level-technique" id="01.07.02" data-cat="hair" data-find="01.07.02 hair.extensions.hand_tied hand-tied &amp; beaded rows"><td><code>01.07.02</code></td><td><a href="/concepts/01.07.02/">Hand-tied &amp; beaded rows</a></td><td>technique</td><td><code>hair.extensions.hand_tied</code></td><td>active</td></tr>
@@ -133,6 +138,11 @@
   <tr class="term level-service" id="01.09" data-cat="hair" data-find="01.09 hair.locs locs"><td><code>01.09</code></td><td><a href="/concepts/01.09/">Locs</a></td><td>service</td><td><code>hair.locs</code></td><td>active</td></tr>
   <tr class="term level-service" id="01.10" data-cat="hair" data-find="01.10 hair.natural natural hair care"><td><code>01.10</code></td><td><a href="/concepts/01.10/">Natural hair care</a></td><td>service</td><td><code>hair.natural</code></td><td>active</td></tr>
   <tr class="term level-technique" id="01.10.01" data-cat="hair" data-find="01.10.01 hair.natural.silk_press silk press"><td><code>01.10.01</code></td><td><a href="/concepts/01.10.01/">Silk press</a></td><td>technique</td><td><code>hair.natural.silk_press</code></td><td>active</td></tr>
+  <tr class="term level-service" id="01.11" data-cat="hair" data-find="01.11 hair.beard beard trim &amp; shaping"><td><code>01.11</code></td><td><a href="/concepts/01.11/">Beard trim &amp; shaping</a></td><td>service</td><td><code>hair.beard</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="01.11.01" data-cat="hair" data-find="01.11.01 hair.beard.color beard color"><td><code>01.11.01</code></td><td><a href="/concepts/01.11.01/">Beard color</a></td><td>technique</td><td><code>hair.beard.color</code></td><td>active</td></tr>
+  <tr class="term level-service" id="01.12" data-cat="hair" data-find="01.12 hair.shave shave"><td><code>01.12</code></td><td><a href="/concepts/01.12/">Shave</a></td><td>service</td><td><code>hair.shave</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="01.12.01" data-cat="hair" data-find="01.12.01 hair.shave.face hot towel shave"><td><code>01.12.01</code></td><td><a href="/concepts/01.12.01/">Hot towel shave</a></td><td>technique</td><td><code>hair.shave.face</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="01.12.02" data-cat="hair" data-find="01.12.02 hair.shave.head head shave"><td><code>01.12.02</code></td><td><a href="/concepts/01.12.02/">Head shave</a></td><td>technique</td><td><code>hair.shave.head</code></td><td>active</td></tr>
   <tr class="term level-category" id="02" data-cat="nails" data-find="02 nails nails"><td><code>02</code></td><td><a href="/concepts/02/">Nails</a></td><td>category</td><td><code>nails</code></td><td>active</td></tr>
   <tr class="term level-service" id="02.01" data-cat="nails" data-find="02.01 nails.manicure manicure"><td><code>02.01</code></td><td><a href="/concepts/02.01/">Manicure</a></td><td>service</td><td><code>nails.manicure</code></td><td>active</td></tr>
   <tr class="term level-technique" id="02.01.01" data-cat="nails" data-find="02.01.01 nails.manicure.classic classic manicure"><td><code>02.01.01</code></td><td><a href="/concepts/02.01.01/">Classic manicure</a></td><td>technique</td><td><code>nails.manicure.classic</code></td><td>active</td></tr>
@@ -147,7 +157,10 @@
   <tr class="term level-technique" id="02.03.01" data-cat="nails" data-find="02.03.01 nails.enhancements.acrylic acrylic"><td><code>02.03.01</code></td><td><a href="/concepts/02.03.01/">Acrylic</a></td><td>technique</td><td><code>nails.enhancements.acrylic</code></td><td>active</td></tr>
   <tr class="term level-technique" id="02.03.02" data-cat="nails" data-find="02.03.02 nails.enhancements.gel_x gel-x"><td><code>02.03.02</code></td><td><a href="/concepts/02.03.02/">Gel-X</a></td><td>technique</td><td><code>nails.enhancements.gel_x</code></td><td>active</td></tr>
   <tr class="term level-technique" id="02.03.03" data-cat="nails" data-find="02.03.03 nails.enhancements.dip dip powder"><td><code>02.03.03</code></td><td><a href="/concepts/02.03.03/">Dip powder</a></td><td>technique</td><td><code>nails.enhancements.dip</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="02.03.05" data-cat="nails" data-find="02.03.05 nails.enhancements.press_on press-on nails"><td><code>02.03.05</code></td><td><a href="/concepts/02.03.05/">Press-on nails</a></td><td>technique</td><td><code>nails.enhancements.press_on</code></td><td>active</td></tr>
   <tr class="term level-technique" id="02.03.04" data-cat="nails" data-find="02.03.04 nails.enhancements.hard_gel hard gel &amp; polygel"><td><code>02.03.04</code></td><td><a href="/concepts/02.03.04/">Hard gel &amp; polygel</a></td><td>technique</td><td><code>nails.enhancements.hard_gel</code></td><td>active</td></tr>
+  <tr class="term level-service" id="02.05" data-cat="nails" data-find="02.05 nails.polish polish change"><td><code>02.05</code></td><td><a href="/concepts/02.05/">Polish change</a></td><td>service</td><td><code>nails.polish</code></td><td>active</td></tr>
+  <tr class="term level-service" id="02.06" data-cat="nails" data-find="02.06 nails.paraffin paraffin treatment"><td><code>02.06</code></td><td><a href="/concepts/02.06/">Paraffin treatment</a></td><td>service</td><td><code>nails.paraffin</code></td><td>active</td></tr>
   <tr class="term level-service" id="02.04" data-cat="nails" data-find="02.04 nails.art nail art"><td><code>02.04</code></td><td><a href="/concepts/02.04/">Nail art</a></td><td>service</td><td><code>nails.art</code></td><td>active</td></tr>
   <tr class="term level-category" id="03" data-cat="lashes" data-find="03 lashes lashes"><td><code>03</code></td><td><a href="/concepts/03/">Lashes</a></td><td>category</td><td><code>lashes</code></td><td>active</td></tr>
   <tr class="term level-service" id="03.01" data-cat="lashes" data-find="03.01 lashes.extensions lash extensions"><td><code>03.01</code></td><td><a href="/concepts/03.01/">Lash extensions</a></td><td>service</td><td><code>lashes.extensions</code></td><td>active</td></tr>
@@ -183,6 +196,7 @@
   <tr class="term level-service" id="06.03" data-cat="skin" data-find="06.03 skin.microneedling microneedling"><td><code>06.03</code></td><td><a href="/concepts/06.03/">Microneedling</a></td><td>service</td><td><code>skin.microneedling</code></td><td>active</td></tr>
   <tr class="term level-service" id="06.04" data-cat="skin" data-find="06.04 skin.devices led, microcurrent &amp; high frequency"><td><code>06.04</code></td><td><a href="/concepts/06.04/">LED, microcurrent &amp; high frequency</a></td><td>service</td><td><code>skin.devices</code></td><td>active</td></tr>
   <tr class="term level-service" id="06.05" data-cat="skin" data-find="06.05 skin.tightening skin tightening"><td><code>06.05</code></td><td><a href="/concepts/06.05/">Skin tightening</a></td><td>service</td><td><code>skin.tightening</code></td><td>active</td></tr>
+  <tr class="term level-service" id="06.09" data-cat="skin" data-find="06.09 skin.uv_tanning tanning bed"><td><code>06.09</code></td><td><a href="/concepts/06.09/">Tanning bed</a></td><td>service</td><td><code>skin.uv_tanning</code></td><td>active</td></tr>
   <tr class="term level-service" id="06.06" data-cat="skin" data-find="06.06 skin.laser laser &amp; light"><td><code>06.06</code></td><td><a href="/concepts/06.06/">Laser &amp; light</a></td><td>service</td><td><code>skin.laser</code></td><td>active</td></tr>
   <tr class="term level-service" id="06.07" data-cat="skin" data-find="06.07 skin.body body treatments &amp; contouring"><td><code>06.07</code></td><td><a href="/concepts/06.07/">Body treatments &amp; contouring</a></td><td>service</td><td><code>skin.body</code></td><td>active</td></tr>
   <tr class="term level-service" id="06.08" data-cat="skin" data-find="06.08 skin.tanning spray tan"><td><code>06.08</code></td><td><a href="/concepts/06.08/">Spray tan</a></td><td>service</td><td><code>skin.tanning</code></td><td>active</td></tr>
@@ -193,6 +207,7 @@
   <tr class="term level-technique" id="07.01.03" data-cat="makeup" data-find="07.01.03 makeup.application.sfx special effects"><td><code>07.01.03</code></td><td><a href="/concepts/07.01.03/">Special effects</a></td><td>technique</td><td><code>makeup.application.sfx</code></td><td>active</td></tr>
   <tr class="term level-technique" id="07.01.04" data-cat="makeup" data-find="07.01.04 makeup.application.corrective corrective &amp; camouflage"><td><code>07.01.04</code></td><td><a href="/concepts/07.01.04/">Corrective &amp; camouflage</a></td><td>technique</td><td><code>makeup.application.corrective</code></td><td>active</td></tr>
   <tr class="term level-service" id="07.02" data-cat="makeup" data-find="07.02 makeup.bridal bridal makeup"><td><code>07.02</code></td><td><a href="/concepts/07.02/">Bridal makeup</a></td><td>service</td><td><code>makeup.bridal</code></td><td>active</td></tr>
+  <tr class="term level-service" id="07.05" data-cat="makeup" data-find="07.05 makeup.strip_lashes strip lashes"><td><code>07.05</code></td><td><a href="/concepts/07.05/">Strip lashes</a></td><td>service</td><td><code>makeup.strip_lashes</code></td><td>active</td></tr>
   <tr class="term level-service" id="07.03" data-cat="makeup" data-find="07.03 makeup.lesson makeup lesson"><td><code>07.03</code></td><td><a href="/concepts/07.03/">Makeup lesson</a></td><td>service</td><td><code>makeup.lesson</code></td><td>active</td></tr>
   <tr class="term level-service" id="07.04" data-cat="makeup" data-find="07.04 makeup.look makeup look"><td><code>07.04</code></td><td><a href="/concepts/07.04/">Makeup look</a></td><td>service</td><td><code>makeup.look</code></td><td>active</td></tr>
   <tr class="term level-technique" id="07.04.01" data-cat="makeup" data-find="07.04.01 makeup.look.natural natural"><td><code>07.04.01</code></td><td><a href="/concepts/07.04.01/">Natural</a></td><td>technique</td><td><code>makeup.look.natural</code></td><td>active</td></tr>
@@ -220,6 +235,43 @@
   <tr class="term level-service" id="08.04" data-cat="injectables" data-find="08.04 injectables.skin_booster skin boosters &amp; prp"><td><code>08.04</code></td><td><a href="/concepts/08.04/">Skin boosters &amp; PRP</a></td><td>service</td><td><code>injectables.skin_booster</code></td><td>active</td></tr>
   <tr class="term level-service" id="08.05" data-cat="injectables" data-find="08.05 injectables.kybella kybella"><td><code>08.05</code></td><td><a href="/concepts/08.05/">Kybella</a></td><td>service</td><td><code>injectables.kybella</code></td><td>active</td></tr>
   <tr class="term level-service" id="08.06" data-cat="injectables" data-find="08.06 injectables.threads thread lift"><td><code>08.06</code></td><td><a href="/concepts/08.06/">Thread lift</a></td><td>service</td><td><code>injectables.threads</code></td><td>active</td></tr>
+  <tr class="term level-category" id="20" data-cat="massage" data-find="20 massage massage &amp; bodywork"><td><code>20</code></td><td><a href="/concepts/20/">Massage &amp; bodywork</a></td><td>category</td><td><code>massage</code></td><td>active</td></tr>
+  <tr class="term level-service" id="20.01" data-cat="massage" data-find="20.01 massage.relaxation swedish &amp; relaxation"><td><code>20.01</code></td><td><a href="/concepts/20.01/">Swedish &amp; relaxation</a></td><td>service</td><td><code>massage.relaxation</code></td><td>active</td></tr>
+  <tr class="term level-service" id="20.02" data-cat="massage" data-find="20.02 massage.deep_tissue deep tissue &amp; sports"><td><code>20.02</code></td><td><a href="/concepts/20.02/">Deep tissue &amp; sports</a></td><td>service</td><td><code>massage.deep_tissue</code></td><td>active</td></tr>
+  <tr class="term level-service" id="20.03" data-cat="massage" data-find="20.03 massage.hot_stone hot stone"><td><code>20.03</code></td><td><a href="/concepts/20.03/">Hot stone</a></td><td>service</td><td><code>massage.hot_stone</code></td><td>active</td></tr>
+  <tr class="term level-service" id="20.04" data-cat="massage" data-find="20.04 massage.prenatal prenatal massage"><td><code>20.04</code></td><td><a href="/concepts/20.04/">Prenatal massage</a></td><td>service</td><td><code>massage.prenatal</code></td><td>active</td></tr>
+  <tr class="term level-service" id="20.05" data-cat="massage" data-find="20.05 massage.lymphatic lymphatic drainage"><td><code>20.05</code></td><td><a href="/concepts/20.05/">Lymphatic drainage</a></td><td>service</td><td><code>massage.lymphatic</code></td><td>active</td></tr>
+  <tr class="term level-service" id="20.06" data-cat="massage" data-find="20.06 massage.reflexology reflexology"><td><code>20.06</code></td><td><a href="/concepts/20.06/">Reflexology</a></td><td>service</td><td><code>massage.reflexology</code></td><td>active</td></tr>
+  <tr class="term level-service" id="20.07" data-cat="massage" data-find="20.07 massage.eastern thai, shiatsu &amp; traditional"><td><code>20.07</code></td><td><a href="/concepts/20.07/">Thai, shiatsu &amp; traditional</a></td><td>service</td><td><code>massage.eastern</code></td><td>active</td></tr>
+  <tr class="term level-service" id="20.08" data-cat="massage" data-find="20.08 massage.cupping cupping"><td><code>20.08</code></td><td><a href="/concepts/20.08/">Cupping</a></td><td>service</td><td><code>massage.cupping</code></td><td>active</td></tr>
+  <tr class="term level-category" id="21" data-cat="spa" data-find="21 spa spa &amp; thermal"><td><code>21</code></td><td><a href="/concepts/21/">Spa &amp; thermal</a></td><td>category</td><td><code>spa</code></td><td>active</td></tr>
+  <tr class="term level-service" id="21.01" data-cat="spa" data-find="21.01 spa.sauna sauna &amp; steam"><td><code>21.01</code></td><td><a href="/concepts/21.01/">Sauna &amp; steam</a></td><td>service</td><td><code>spa.sauna</code></td><td>active</td></tr>
+  <tr class="term level-service" id="21.02" data-cat="spa" data-find="21.02 spa.hydro hydrotherapy"><td><code>21.02</code></td><td><a href="/concepts/21.02/">Hydrotherapy</a></td><td>service</td><td><code>spa.hydro</code></td><td>active</td></tr>
+  <tr class="term level-service" id="21.03" data-cat="spa" data-find="21.03 spa.float float therapy"><td><code>21.03</code></td><td><a href="/concepts/21.03/">Float therapy</a></td><td>service</td><td><code>spa.float</code></td><td>active</td></tr>
+  <tr class="term level-service" id="21.04" data-cat="spa" data-find="21.04 spa.salt salt room"><td><code>21.04</code></td><td><a href="/concepts/21.04/">Salt room</a></td><td>service</td><td><code>spa.salt</code></td><td>active</td></tr>
+  <tr class="term level-service" id="21.05" data-cat="spa" data-find="21.05 spa.cryo cryotherapy &amp; compression"><td><code>21.05</code></td><td><a href="/concepts/21.05/">Cryotherapy &amp; compression</a></td><td>service</td><td><code>spa.cryo</code></td><td>active</td></tr>
+  <tr class="term level-category" id="30" data-cat="pmu" data-find="30 pmu permanent makeup"><td><code>30</code></td><td><a href="/concepts/30/">Permanent makeup</a></td><td>category</td><td><code>pmu</code></td><td>active</td></tr>
+  <tr class="term level-service" id="30.01" data-cat="pmu" data-find="30.01 pmu.brows permanent brows"><td><code>30.01</code></td><td><a href="/concepts/30.01/">Permanent brows</a></td><td>service</td><td><code>pmu.brows</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="30.01.01" data-cat="pmu" data-find="30.01.01 pmu.brows.microblading microblading"><td><code>30.01.01</code></td><td><a href="/concepts/30.01.01/">Microblading</a></td><td>technique</td><td><code>pmu.brows.microblading</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="30.01.02" data-cat="pmu" data-find="30.01.02 pmu.brows.powder powder &amp; ombré brows"><td><code>30.01.02</code></td><td><a href="/concepts/30.01.02/">Powder &amp; ombré brows</a></td><td>technique</td><td><code>pmu.brows.powder</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="30.01.03" data-cat="pmu" data-find="30.01.03 pmu.brows.combo combo brows"><td><code>30.01.03</code></td><td><a href="/concepts/30.01.03/">Combo brows</a></td><td>technique</td><td><code>pmu.brows.combo</code></td><td>active</td></tr>
+  <tr class="term level-technique" id="30.01.04" data-cat="pmu" data-find="30.01.04 pmu.brows.nano nano brows"><td><code>30.01.04</code></td><td><a href="/concepts/30.01.04/">Nano brows</a></td><td>technique</td><td><code>pmu.brows.nano</code></td><td>active</td></tr>
+  <tr class="term level-service" id="30.02" data-cat="pmu" data-find="30.02 pmu.lips lip blush"><td><code>30.02</code></td><td><a href="/concepts/30.02/">Lip blush</a></td><td>service</td><td><code>pmu.lips</code></td><td>active</td></tr>
+  <tr class="term level-service" id="30.03" data-cat="pmu" data-find="30.03 pmu.eyeliner permanent eyeliner"><td><code>30.03</code></td><td><a href="/concepts/30.03/">Permanent eyeliner</a></td><td>service</td><td><code>pmu.eyeliner</code></td><td>active</td></tr>
+  <tr class="term level-service" id="30.04" data-cat="pmu" data-find="30.04 pmu.scalp scalp micropigmentation"><td><code>30.04</code></td><td><a href="/concepts/30.04/">Scalp micropigmentation</a></td><td>service</td><td><code>pmu.scalp</code></td><td>active</td></tr>
+  <tr class="term level-service" id="30.05" data-cat="pmu" data-find="30.05 pmu.freckles freckles &amp; beauty marks"><td><code>30.05</code></td><td><a href="/concepts/30.05/">Freckles &amp; beauty marks</a></td><td>service</td><td><code>pmu.freckles</code></td><td>active</td></tr>
+  <tr class="term level-service" id="30.06" data-cat="pmu" data-find="30.06 pmu.paramedical paramedical tattooing"><td><code>30.06</code></td><td><a href="/concepts/30.06/">Paramedical tattooing</a></td><td>service</td><td><code>pmu.paramedical</code></td><td>active</td></tr>
+  <tr class="term level-service" id="30.07" data-cat="pmu" data-find="30.07 pmu.removal tattoo &amp; pmu removal"><td><code>30.07</code></td><td><a href="/concepts/30.07/">Tattoo &amp; PMU removal</a></td><td>service</td><td><code>pmu.removal</code></td><td>active</td></tr>
+  <tr class="term level-category" id="31" data-cat="piercing" data-find="31 piercing piercing &amp; jewelry"><td><code>31</code></td><td><a href="/concepts/31/">Piercing &amp; jewelry</a></td><td>category</td><td><code>piercing</code></td><td>active</td></tr>
+  <tr class="term level-service" id="31.01" data-cat="piercing" data-find="31.01 piercing.ear ear piercing"><td><code>31.01</code></td><td><a href="/concepts/31.01/">Ear piercing</a></td><td>service</td><td><code>piercing.ear</code></td><td>active</td></tr>
+  <tr class="term level-service" id="31.02" data-cat="piercing" data-find="31.02 piercing.body body piercing"><td><code>31.02</code></td><td><a href="/concepts/31.02/">Body piercing</a></td><td>service</td><td><code>piercing.body</code></td><td>active</td></tr>
+  <tr class="term level-service" id="31.03" data-cat="piercing" data-find="31.03 piercing.jewelry permanent jewelry"><td><code>31.03</code></td><td><a href="/concepts/31.03/">Permanent jewelry</a></td><td>service</td><td><code>piercing.jewelry</code></td><td>active</td></tr>
+  <tr class="term level-category" id="35" data-cat="teeth" data-find="35 teeth smile"><td><code>35</code></td><td><a href="/concepts/35/">Smile</a></td><td>category</td><td><code>teeth</code></td><td>active</td></tr>
+  <tr class="term level-service" id="35.01" data-cat="teeth" data-find="35.01 teeth.whitening teeth whitening"><td><code>35.01</code></td><td><a href="/concepts/35.01/">Teeth whitening</a></td><td>service</td><td><code>teeth.whitening</code></td><td>active</td></tr>
+  <tr class="term level-service" id="35.02" data-cat="teeth" data-find="35.02 teeth.gems tooth gems"><td><code>35.02</code></td><td><a href="/concepts/35.02/">Tooth gems</a></td><td>service</td><td><code>teeth.gems</code></td><td>active</td></tr>
+  <tr class="term level-category" id="36" data-cat="image" data-find="36 image image &amp; color consulting"><td><code>36</code></td><td><a href="/concepts/36/">Image &amp; color consulting</a></td><td>category</td><td><code>image</code></td><td>active</td></tr>
+  <tr class="term level-service" id="36.01" data-cat="image" data-find="36.01 image.color_analysis color analysis"><td><code>36.01</code></td><td><a href="/concepts/36.01/">Color analysis</a></td><td>service</td><td><code>image.color_analysis</code></td><td>active</td></tr>
+  <tr class="term level-service" id="36.02" data-cat="image" data-find="36.02 image.styling personal styling"><td><code>36.02</code></td><td><a href="/concepts/36.02/">Personal styling</a></td><td>service</td><td><code>image.styling</code></td><td>active</td></tr>
   
   
   </tbody>
@@ -228,11 +280,11 @@
 <h2>Rules</h2>
 <ul>
   <li><code>00</code> is reserved at every level; segments run <code>01</code>-<code>99</code>. A parent is its own shorter code.</li>
-  <li>A code is never changed, reused or removed. A retired code stays here as deprecated, with what replaced it. None is deprecated in 0.9.2.</li>
+  <li>A code is never changed, reused or removed. A retired code stays here as deprecated, with what replaced it. None is deprecated in 0.9.3.</li>
   <li>New concepts get the next number under their parent that was never used. What is under what comes from the registry, not from the digits.</li>
   <li>A provider names its own offerings with a namespaced extension under a code; that never adds a code here. <a href="/specification/#32-provider-extensions">Extensions</a>.</li>
 </ul>
-<p>Downloads: the <a href="/codes/chart/">one-page code chart</a> (<a href="/downloads/obs-codes-0.9.2.pdf">PDF</a>), and <a href="/downloads/">YAML, JSON and CSV</a> of this registry, with checksums.</p>
+<p>Downloads: the <a href="/codes/chart/">one-page code chart</a> (<a href="/downloads/obs-codes-0.9.3.pdf">PDF</a>), and <a href="/downloads/">YAML, JSON and CSV</a> of this registry, with checksums.</p>
 
   </main>
   
@@ -244,7 +296,7 @@
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.2 · public draft for comment · ontology d5836a549d02 · built from d54c7bc0</p>
+      <p class="quiet small">OBS 0.9.3 · public draft for comment · ontology c3cb62b3a4dc · built from 25199498</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -252,7 +304,7 @@
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=d54c7bc0"></script>
-<script src="/static/codes.js?v=d54c7bc0"></script>
+<script src="/static/nav.js?v=25199498"></script>
+<script src="/static/codes.js?v=25199498"></script>
 </body>
 </html>

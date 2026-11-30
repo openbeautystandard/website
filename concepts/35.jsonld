@@ -1,0 +1,59 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/35",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "cosmetic teeth"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/35.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/35.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "35"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Smile"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "https://openbeautystandard.org/ns#doneBy": [
+   {
+    "@value": "teeth"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "teeth"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "category"
+   }
+  ]
+ }
+]

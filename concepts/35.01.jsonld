@@ -1,0 +1,66 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/35.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "teeth whitening"
+   },
+   {
+    "@language": "en",
+    "@value": "tooth whitening"
+   },
+   {
+    "@language": "en",
+    "@value": "smile whitening"
+   },
+   {
+    "@language": "en",
+    "@value": "whitening session"
+   },
+   {
+    "@language": "en",
+    "@value": "laser teeth whitening"
+   },
+   {
+    "@language": "en",
+    "@value": "led teeth whitening"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/35"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "35.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Teeth whitening"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "teeth.whitening"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

@@ -68,7 +68,6 @@ line:
       words:
       - serum
       - serums
-      - towels
       - pads
       - kit
       - kits
@@ -136,7 +135,6 @@ visit:
       - move up
       - move-up
       - tighten
-      - tightening
     removal:
       label: Removal
       words:
@@ -386,10 +384,23 @@ area:
       - hairline
       - jawline
       - jaw
-      - neck
-      - face and neck
-      - face & neck
       - nostrils
+      - crow's feet
+      - crows feet
+      - under eye
+      - under-eye
+    neck:
+      label: Neck
+      words:
+      - neck
+      - front of neck
+      - back of neck
+      - nape
+      - front neck
+      - back neck
+      - decollete
+      - décolleté
+      - decolletage
     underarms:
       label: Underarms
       words:
@@ -448,6 +459,8 @@ area:
       words:
       - brazilian
       - brazillian
+      - bikini brazilian
+      - brazilian bikini
       - butt strip
       - buttocks
       - butt
@@ -473,6 +486,10 @@ area:
       - nipples
       - nipple
       - areola
+    multiple:
+      label: Two areas or more
+      about: Set by the reader when a line names two areas or more (Face + Neck, Bikini
+        & Underarm); never compared with one area.
     body:
       label: Full body
       words:

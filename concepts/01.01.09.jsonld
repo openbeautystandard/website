@@ -1,0 +1,86 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.01.09",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "line up"
+   },
+   {
+    "@language": "en",
+    "@value": "line-up"
+   },
+   {
+    "@language": "en",
+    "@value": "lineup"
+   },
+   {
+    "@language": "en",
+    "@value": "line ups"
+   },
+   {
+    "@language": "en",
+    "@value": "line-ups"
+   },
+   {
+    "@language": "en",
+    "@value": "edge up"
+   },
+   {
+    "@language": "en",
+    "@value": "edge-up"
+   },
+   {
+    "@language": "en",
+    "@value": "shape up"
+   },
+   {
+    "@language": "en",
+    "@value": "shape-up"
+   },
+   {
+    "@language": "en",
+    "@value": "hairline cleanup"
+   },
+   {
+    "@language": "en",
+    "@value": "neck cleanup"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.01.09"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Line-up & edge-up"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.cut.lineup"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/07.05",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "strip lashes"
+   },
+   {
+    "@language": "en",
+    "@value": "strip lash"
+   },
+   {
+    "@language": "en",
+    "@value": "strip lash application"
+   },
+   {
+    "@language": "en",
+    "@value": "false lashes"
+   },
+   {
+    "@language": "en",
+    "@value": "false eyelashes"
+   },
+   {
+    "@language": "en",
+    "@value": "falsies"
+   },
+   {
+    "@language": "en",
+    "@value": "lash strip"
+   },
+   {
+    "@language": "en",
+    "@value": "mink strip"
+   },
+   {
+    "@language": "en",
+    "@value": "lash strip application"
+   },
+   {
+    "@language": "en",
+    "@value": "faux lashes"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/07"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "07.05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Strip lashes"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "makeup.strip_lashes"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

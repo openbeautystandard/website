@@ -1,0 +1,62 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/30.01.03",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "combo brows"
+   },
+   {
+    "@language": "en",
+    "@value": "combination brows"
+   },
+   {
+    "@language": "en",
+    "@value": "hybrid brows"
+   },
+   {
+    "@language": "en",
+    "@value": "blade and shade"
+   },
+   {
+    "@language": "en",
+    "@value": "microblading and shading"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/30.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "30.01.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Combo brows"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "pmu.brows.combo"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/36",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "image consultant"
+   },
+   {
+    "@language": "en",
+    "@value": "image consulting"
+   },
+   {
+    "@language": "en",
+    "@value": "image consultation"
+   },
+   {
+    "@language": "en",
+    "@value": "style consultation"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/36.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/36.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "36"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Image & color consulting"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "https://openbeautystandard.org/ns#doneBy": [
+   {
+    "@value": "image"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "image"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "category"
+   }
+  ]
+ }
+]

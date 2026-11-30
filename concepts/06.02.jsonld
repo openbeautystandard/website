@@ -15,6 +15,30 @@
    },
    {
     "@language": "en",
+    "@value": "prx"
+   },
+   {
+    "@language": "en",
+    "@value": "prx-t33"
+   },
+   {
+    "@language": "en",
+    "@value": "prx t33"
+   },
+   {
+    "@language": "en",
+    "@value": "prxt33"
+   },
+   {
+    "@language": "en",
+    "@value": "prx treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "biorepeel"
+   },
+   {
+    "@language": "en",
     "@value": "vi peel"
    },
    {
@@ -40,10 +64,6 @@
    {
     "@language": "en",
     "@value": "enzyme peel"
-   },
-   {
-    "@language": "en",
-    "@value": "biorepeel"
    },
    {
     "@language": "en",

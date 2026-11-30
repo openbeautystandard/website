@@ -1,0 +1,5936 @@
+{
+ "obs": "0.9.3",
+ "ontology": "c3cb62b3a4dc",
+ "licence": "CC-BY-4.0",
+ "services": [
+  {
+   "key": "hair",
+   "label": "Hair",
+   "trades": [
+    "hair"
+   ],
+   "words": [
+    "hair"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "01",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut",
+   "label": "Haircut",
+   "words": [
+    "haircut",
+    "hair cut",
+    "cut",
+    "trim",
+    "cut and style",
+    "neck trim",
+    "layers",
+    "cutting",
+    "haircutting",
+    "hair cutting",
+    "clipper cutting",
+    "dry cutting",
+    "precision haircutting",
+    "shag",
+    "mullet",
+    "women's haircut",
+    "undercut",
+    "layering",
+    "texturizing",
+    "hair trimming",
+    "bang trimming",
+    "women's cuts",
+    "new client womens haircut"
+   ],
+   "facets": [
+    "audience",
+    "length",
+    "level",
+    "client"
+   ],
+   "includes": [
+    "hair.styling"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut.precision",
+   "label": "Precision cut",
+   "words": [
+    "precision cut",
+    "razor cut",
+    "razor cutting",
+    "precision cutting"
+   ],
+   "level": "technique",
+   "broader": "hair.cut",
+   "code": "01.01.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut.curly",
+   "label": "Curly cut",
+   "words": [
+    "curly cut",
+    "curl cut",
+    "devacut",
+    "deva cut",
+    "rezo",
+    "rezo cut",
+    "dry cut",
+    "ouidad",
+    "curl by curl"
+   ],
+   "level": "technique",
+   "broader": "hair.cut",
+   "code": "01.01.02",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut.bob",
+   "label": "Bob & pixie",
+   "words": [
+    "bob",
+    "lob",
+    "pixie",
+    "pixie cut",
+    "bobs and lobs",
+    "bob & pixie"
+   ],
+   "level": "technique",
+   "broader": "hair.cut",
+   "code": "01.01.03",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut.bangs",
+   "label": "Bang trim",
+   "words": [
+    "bang trim",
+    "bangs",
+    "fringe",
+    "bangs and fringe"
+   ],
+   "level": "technique",
+   "broader": "hair.cut",
+   "code": "01.01.04",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut.men",
+   "label": "Men's cut",
+   "words": [
+    "men's haircut",
+    "men's cut",
+    "gents cut",
+    "gentleman's cut",
+    "men's detail",
+    "barber cut",
+    "barber haircut",
+    "barber",
+    "barbering",
+    "gentlemen's cut",
+    "men's clipper cut"
+   ],
+   "level": "technique",
+   "broader": "hair.cut",
+   "code": "01.01.05",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut.kids",
+   "label": "Kids' cut",
+   "words": [
+    "kids cut",
+    "children's cut",
+    "child's haircut",
+    "kids haircut",
+    "children's haircut",
+    "child cut"
+   ],
+   "level": "technique",
+   "broader": "hair.cut",
+   "code": "01.01.06",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut.fade",
+   "label": "Fade & taper",
+   "words": [
+    "fade",
+    "fades",
+    "skin fade",
+    "bald fade",
+    "zero fade",
+    "low fade",
+    "mid fade",
+    "high fade",
+    "drop fade",
+    "burst fade",
+    "temple fade",
+    "shadow fade",
+    "taper",
+    "tapers",
+    "taper fade",
+    "low taper",
+    "tapered cut",
+    "tapered neckline",
+    "fade haircut"
+   ],
+   "level": "technique",
+   "broader": "hair.cut",
+   "code": "01.01.07",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut.clipper",
+   "label": "Clipper cut & buzz",
+   "words": [
+    "clipper cut",
+    "clipper cutting",
+    "clipper work",
+    "clipper only",
+    "buzz cut",
+    "buzz",
+    "crew cut",
+    "flat top",
+    "high and tight",
+    "all one length clipper",
+    "induction cut"
+   ],
+   "level": "technique",
+   "broader": "hair.cut",
+   "code": "01.01.08",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut.lineup",
+   "label": "Line-up & edge-up",
+   "words": [
+    "line up",
+    "line-up",
+    "lineup",
+    "line ups",
+    "line-ups",
+    "edge up",
+    "edge-up",
+    "shape up",
+    "shape-up",
+    "hairline cleanup",
+    "neck cleanup"
+   ],
+   "level": "technique",
+   "broader": "hair.cut",
+   "code": "01.01.09",
+   "module": "core"
+  },
+  {
+   "key": "hair.cut.design",
+   "label": "Hair designs & parts",
+   "words": [
+    "hair design",
+    "hair designs",
+    "hard part",
+    "razor part",
+    "design part",
+    "part design",
+    "shaved design",
+    "freestyle design",
+    "line design",
+    "hair tattoo"
+   ],
+   "level": "technique",
+   "broader": "hair.cut",
+   "code": "01.01.10",
+   "module": "core"
+  },
+  {
+   "key": "hair.styling",
+   "label": "Blowout & styling",
+   "words": [
+    "shampoo",
+    "shampoo and blow dry",
+    "shampoo blow dry",
+    "blowout",
+    "blow out",
+    "blow dry",
+    "blowdry",
+    "shampoo and style",
+    "wash and style",
+    "shampoo style",
+    "wash style",
+    "style",
+    "styling",
+    "flat iron",
+    "curling iron",
+    "hair styling",
+    "event hair",
+    "formal styling",
+    "special occasion hair",
+    "special occasion styling",
+    "event styling",
+    "roller set",
+    "rod set",
+    "ballet bun",
+    "sculpted bun",
+    "flat ironing",
+    "up dos",
+    "half up",
+    "upstyle",
+    "blow drying",
+    "wash and set",
+    "shampoo and set",
+    "diffusing",
+    "wash and press",
+    "vintage styles",
+    "blowout & styling"
+   ],
+   "not_with": [
+    "brazilian blowout",
+    "keratin",
+    "smoothing",
+    "express blowout treatment"
+   ],
+   "facets": [
+    "length",
+    "level"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.02",
+   "module": "core"
+  },
+  {
+   "key": "hair.styling.updo",
+   "label": "Updo",
+   "words": [
+    "updo",
+    "up-do",
+    "formal style",
+    "special occasion style",
+    "ponytail"
+   ],
+   "level": "technique",
+   "broader": "hair.styling",
+   "code": "01.02.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.styling.curls",
+   "label": "Waves & curls",
+   "words": [
+    "beach waves",
+    "curls",
+    "waves",
+    "hollywood waves",
+    "waves and curls"
+   ],
+   "level": "technique",
+   "broader": "hair.styling",
+   "code": "01.02.02",
+   "module": "core"
+  },
+  {
+   "key": "hair.bridal",
+   "label": "Bridal hair",
+   "words": [
+    "bridal",
+    "bride",
+    "bridesmaid",
+    "wedding hair",
+    "bridal party",
+    "bridal trial",
+    "bridal hair",
+    "wedding",
+    "bridal styling"
+   ],
+   "facets": [
+    "visit"
+   ],
+   "includes": [
+    "hair.styling"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.03",
+   "module": "core"
+  },
+  {
+   "key": "hair.color",
+   "label": "Hair color",
+   "words": [
+    "hair color",
+    "coloring",
+    "tint",
+    "dye",
+    "colorist",
+    "retouch",
+    "brunette",
+    "reds",
+    "red hair",
+    "redhead",
+    "rich reds",
+    "vibrant reds",
+    "custom reds",
+    "going darker",
+    "natural tones",
+    "unwanted tones",
+    "tone and shine"
+   ],
+   "not_with": [
+    "brow",
+    "lash",
+    "eyebrow",
+    "eyelash",
+    "nail",
+    "gel",
+    "polish",
+    "powder"
+   ],
+   "facets": [
+    "extent",
+    "length",
+    "level",
+    "client"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.04",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.all_over",
+   "label": "All-over color",
+   "words": [
+    "all over color",
+    "single process",
+    "single color",
+    "base color",
+    "global color",
+    "one process",
+    "permanent color",
+    "demi permanent",
+    "semi permanent",
+    "color retouch",
+    "process color",
+    "color"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.roots",
+   "label": "Root touch-up",
+   "words": [
+    "root touch-up",
+    "root touch-ups",
+    "root retouch",
+    "root coverage",
+    "root maintenance",
+    "regrowth touch-up",
+    "root smudging",
+    "shadow rooting",
+    "color melt",
+    "colormelt",
+    "root touchup",
+    "root color",
+    "roots"
+   ],
+   "includes": [
+    "hair.color.gray",
+    "hair.color.all_over",
+    "hair.color.gloss"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.02",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.root_smudge",
+   "label": "Root smudge & shadow root",
+   "words": [
+    "root smudge",
+    "shadow root",
+    "root melt",
+    "root shadow",
+    "root tap",
+    "root smudge & shadow root"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.03",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.highlights",
+   "label": "Highlights",
+   "words": [
+    "highlight",
+    "foil",
+    "foiling",
+    "babylights",
+    "baby lights",
+    "teasylights",
+    "partial foil",
+    "full foil",
+    "partial highlight",
+    "full highlight",
+    "low lights",
+    "hi/lo lights",
+    "teasy lights",
+    "microfoil",
+    "peekaboo",
+    "dimensional brunettes",
+    "brightness and dimension",
+    "foil highlights"
+   ],
+   "includes": [
+    "hair.color.gloss"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.04",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.lowlights",
+   "label": "Lowlights",
+   "words": [
+    "lowlight"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.05",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.balayage",
+   "label": "Balayage",
+   "words": [
+    "ombre",
+    "sombre",
+    "foilayage",
+    "balayage",
+    "lived in",
+    "hand painted",
+    "foilyage",
+    "hair painting",
+    "hand painting",
+    "foilage",
+    "foliage",
+    "foiliage",
+    "paint between",
+    "air touch",
+    "airtouch",
+    "bayalage",
+    "pintura",
+    "hand painted color",
+    "hand-painted highlights"
+   ],
+   "not_with": [
+    "full set",
+    "fill",
+    "nail",
+    "nails",
+    "acrylic",
+    "dip",
+    "powder",
+    "gel",
+    "polish",
+    "brow",
+    "brows"
+   ],
+   "includes": [
+    "hair.color.gloss"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.06",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.lived_in",
+   "label": "Lived-in color",
+   "words": [
+    "lived-in color",
+    "lived in blonde",
+    "low maintenance color"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.07",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.dimensional",
+   "label": "Dimensional color",
+   "words": [
+    "dimension",
+    "dimensional",
+    "dimensional color",
+    "dimensional blonde"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.08",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.blonding",
+   "label": "Blonding",
+   "words": [
+    "double process",
+    "bleach and tone",
+    "lightening",
+    "platinum",
+    "blonde",
+    "blonding",
+    "blond",
+    "bleach",
+    "bleach wash",
+    "bleach work",
+    "lightener",
+    "glazing",
+    "base break",
+    "lightened looks",
+    "bronde"
+   ],
+   "includes": [
+    "hair.color.gloss"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.09",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.gray",
+   "label": "Gray coverage & blending",
+   "words": [
+    "grey blending",
+    "grey coverage",
+    "gray blend",
+    "silver",
+    "gray coverage & blending"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.10",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.vivid",
+   "label": "Vivid color",
+   "words": [
+    "vivid",
+    "fashion color",
+    "creative color",
+    "pastel",
+    "fashion shades",
+    "vivid color"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.11",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.correction",
+   "label": "Color correction",
+   "words": [
+    "color correction",
+    "corrective color"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.12",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.gloss",
+   "label": "Gloss & toner",
+   "words": [
+    "gloss",
+    "glaze",
+    "toner",
+    "tone",
+    "toning",
+    "glossing",
+    "toning and gloss",
+    "gloss & toner"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.13",
+   "module": "core"
+  },
+  {
+   "key": "hair.color.clean",
+   "label": "Clean color",
+   "words": [
+    "clean color",
+    "ammonia free color",
+    "organic color"
+   ],
+   "level": "technique",
+   "broader": "hair.color",
+   "code": "01.04.14",
+   "module": "core"
+  },
+  {
+   "key": "hair.texture",
+   "label": "Smoothing, perms & relaxers",
+   "words": [
+    "straightening",
+    "smoothing",
+    "hair straightening",
+    "relaxed",
+    "permanent waving",
+    "chemical texturizing",
+    "smoothing, perms & relaxers"
+   ],
+   "facets": [
+    "length"
+   ],
+   "includes": [
+    "hair.treatment",
+    "hair.styling"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.05",
+   "module": "core"
+  },
+  {
+   "key": "hair.texture.keratin",
+   "label": "Keratin & smoothing",
+   "words": [
+    "brazilian blowout",
+    "keratin",
+    "smoothing treatment",
+    "keratin complex",
+    "cezanne",
+    "express blowout treatment",
+    "keratin treatment",
+    "keratin smoothing",
+    "keratin & smoothing"
+   ],
+   "level": "technique",
+   "broader": "hair.texture",
+   "code": "01.05.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.texture.japanese",
+   "label": "Japanese straightening",
+   "words": [
+    "japanese straightening"
+   ],
+   "level": "technique",
+   "broader": "hair.texture",
+   "code": "01.05.02",
+   "module": "core"
+  },
+  {
+   "key": "hair.texture.relaxer",
+   "label": "Relaxer",
+   "words": [
+    "relaxer",
+    "texturizer"
+   ],
+   "level": "technique",
+   "broader": "hair.texture",
+   "code": "01.05.03",
+   "module": "core"
+  },
+  {
+   "key": "hair.texture.perm",
+   "label": "Perm",
+   "words": [
+    "perm",
+    "permanent wave",
+    "spiral perm",
+    "body wave"
+   ],
+   "level": "technique",
+   "broader": "hair.texture",
+   "code": "01.05.04",
+   "module": "core"
+  },
+  {
+   "key": "hair.treatment",
+   "label": "Hair treatments",
+   "words": [
+    "hair treatment",
+    "deep conditioner",
+    "wellaplex",
+    "fusio dose",
+    "hair elixir",
+    "split end",
+    "gloss treatment",
+    "shine treatment",
+    "reconstructor",
+    "reconstructing treatment",
+    "deep condition",
+    "malibu treatment",
+    "malibu",
+    "clarifying treatment",
+    "scalp exfoliation",
+    "hair health",
+    "hot oil treatment",
+    "metal detox",
+    "demineralizing treatment",
+    "bonding treatment",
+    "bond-building treatment",
+    "chelating treatment",
+    "clarifying wash",
+    "repair treatment",
+    "keravive",
+    "hydrascalp",
+    "curl detox",
+    "hair detox",
+    "clarifying shampoo",
+    "hair clarifying",
+    "deep oiling"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.06",
+   "module": "core"
+  },
+  {
+   "key": "hair.treatment.conditioning",
+   "label": "Deep conditioning",
+   "words": [
+    "deep conditioning",
+    "conditioning treatment",
+    "hair botox",
+    "hair mask",
+    "moisture treatment",
+    "protein treatment",
+    "hydration treatment"
+   ],
+   "level": "technique",
+   "broader": "hair.treatment",
+   "code": "01.06.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.treatment.bond_repair",
+   "label": "Bond repair",
+   "words": [
+    "olaplex",
+    "k18",
+    "bond repair",
+    "bond builder",
+    "bond building"
+   ],
+   "level": "technique",
+   "broader": "hair.treatment",
+   "code": "01.06.02",
+   "module": "core"
+  },
+  {
+   "key": "hair.treatment.scalp",
+   "label": "Scalp care & head spa",
+   "words": [
+    "head spa",
+    "scalp treatment",
+    "scalp massage",
+    "scalp facial",
+    "scalp detox",
+    "scalp care",
+    "scalp care & head spa"
+   ],
+   "level": "technique",
+   "broader": "hair.treatment",
+   "code": "01.06.03",
+   "module": "core"
+  },
+  {
+   "key": "hair.treatment.hair_loss",
+   "label": "Hair loss & restoration",
+   "words": [
+    "hair loss",
+    "hair loss treatment",
+    "thinning hair",
+    "hair thinning",
+    "hair restoration",
+    "hair regrowth",
+    "hair growth treatment",
+    "prp hair",
+    "prp hair restoration",
+    "prp for hair",
+    "scalp prp",
+    "laser hair growth",
+    "low level laser therapy",
+    "alopecia treatment"
+   ],
+   "level": "technique",
+   "broader": "hair.treatment",
+   "code": "01.06.04",
+   "module": "core"
+  },
+  {
+   "key": "hair.extensions",
+   "label": "Extensions & wigs",
+   "words": [
+    "extension",
+    "tapein",
+    "handtied",
+    "k tip",
+    "ktip",
+    "itip",
+    "fusion",
+    "sewin",
+    "clip in",
+    "hair replacement",
+    "sew ins",
+    "tape ins",
+    "weft installation",
+    "hair tinsel",
+    "tinsel",
+    "microlinks",
+    "mesh integration",
+    "hair system",
+    "hairpiece",
+    "custom hairpieces",
+    "alternative hair",
+    "added length",
+    "adding length",
+    "bring their own hair",
+    "bringing their own hair",
+    "micro point links",
+    "hair strips",
+    "weaving",
+    "hair weaving",
+    "hair additions",
+    "hair pieces",
+    "long-wear installs",
+    "hair extensions",
+    "hand-tied extensions",
+    "extension install",
+    "extensions & wigs"
+   ],
+   "not_with": [
+    "gel",
+    "gel-x",
+    "acrylic",
+    "nail",
+    "nails",
+    "lash",
+    "lashes",
+    "eyelash",
+    "eyelashes",
+    "polygel",
+    "dip",
+    "dipping",
+    "powder",
+    "tips",
+    "tip"
+   ],
+   "facets": [
+    "visit",
+    "length"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.07",
+   "module": "core"
+  },
+  {
+   "key": "hair.extensions.tape_in",
+   "label": "Tape-in",
+   "words": [
+    "tape-in"
+   ],
+   "level": "technique",
+   "broader": "hair.extensions",
+   "code": "01.07.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.extensions.hand_tied",
+   "label": "Hand-tied & beaded rows",
+   "words": [
+    "hand tied",
+    "beaded rows",
+    "weft",
+    "nbr",
+    "invisible bead",
+    "hand-tied and beaded rows"
+   ],
+   "level": "technique",
+   "broader": "hair.extensions",
+   "code": "01.07.02",
+   "module": "core"
+  },
+  {
+   "key": "hair.extensions.k_tip",
+   "label": "K-tip & fusion",
+   "words": [
+    "k-tip and fusion"
+   ],
+   "level": "technique",
+   "broader": "hair.extensions",
+   "code": "01.07.03",
+   "module": "core"
+  },
+  {
+   "key": "hair.extensions.i_tip",
+   "label": "I-tip",
+   "words": [
+    "i-tip"
+   ],
+   "level": "technique",
+   "broader": "hair.extensions",
+   "code": "01.07.04",
+   "module": "core"
+  },
+  {
+   "key": "hair.extensions.sew_in",
+   "label": "Sew-in & weave",
+   "words": [
+    "sew in",
+    "weave",
+    "quick weave",
+    "closure",
+    "frontal",
+    "sew-in and weaves"
+   ],
+   "level": "technique",
+   "broader": "hair.extensions",
+   "code": "01.07.05",
+   "module": "core"
+  },
+  {
+   "key": "hair.extensions.wigs",
+   "label": "Wigs & toppers",
+   "words": [
+    "wig",
+    "wig install",
+    "unit install",
+    "topper",
+    "wigs and toppers"
+   ],
+   "level": "technique",
+   "broader": "hair.extensions",
+   "code": "01.07.06",
+   "module": "core"
+  },
+  {
+   "key": "hair.extensions.clip_in",
+   "label": "Clip-ins",
+   "words": [
+    "clip-ins"
+   ],
+   "level": "technique",
+   "broader": "hair.extensions",
+   "code": "01.07.07",
+   "module": "core"
+  },
+  {
+   "key": "hair.braids",
+   "label": "Braids",
+   "words": [
+    "braid",
+    "braider",
+    "braided",
+    "plait",
+    "protective style",
+    "protective styling",
+    "braiding",
+    "knotless braids",
+    "feed-in braids"
+   ],
+   "facets": [
+    "length",
+    "extent"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.08",
+   "module": "core"
+  },
+  {
+   "key": "hair.braids.knotless",
+   "label": "Knotless",
+   "words": [
+    "knotless"
+   ],
+   "level": "technique",
+   "broader": "hair.braids",
+   "code": "01.08.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.braids.box",
+   "label": "Box braids",
+   "words": [
+    "box braid",
+    "jumbo braid",
+    "micro braid",
+    "individual braid",
+    "single braid",
+    "poetic justice"
+   ],
+   "level": "technique",
+   "broader": "hair.braids",
+   "code": "01.08.02",
+   "module": "core"
+  },
+  {
+   "key": "hair.braids.cornrows",
+   "label": "Stitch braids & cornrows",
+   "words": [
+    "stitch braid",
+    "stitch",
+    "feed in",
+    "feedin",
+    "cornrow",
+    "straight back",
+    "braid down",
+    "braided ponytail",
+    "corn rows",
+    "stitch braids & cornrows"
+   ],
+   "level": "technique",
+   "broader": "hair.braids",
+   "code": "01.08.03",
+   "module": "core"
+  },
+  {
+   "key": "hair.braids.styles",
+   "label": "Fulani",
+   "words": [
+    "fulani",
+    "tribal braid",
+    "lemonade braid",
+    "goddess braid",
+    "boho",
+    "bohemian",
+    "ghana braid"
+   ],
+   "level": "technique",
+   "broader": "hair.braids",
+   "code": "01.08.04",
+   "module": "core"
+  },
+  {
+   "key": "hair.braids.twists",
+   "label": "Twists & crochet",
+   "words": [
+    "twist",
+    "passion twist",
+    "senegalese",
+    "marley twist",
+    "kinky twist",
+    "crochet",
+    "two strand",
+    "twists & crochet"
+   ],
+   "level": "technique",
+   "broader": "hair.braids",
+   "code": "01.08.05",
+   "module": "core"
+  },
+  {
+   "key": "hair.locs",
+   "label": "Locs",
+   "words": [
+    "loc",
+    "retwist",
+    "re-twist",
+    "starter locs",
+    "interlocking",
+    "sisterlocks",
+    "microlocs",
+    "loc maintenance",
+    "faux locs",
+    "loctician",
+    "dreadlock",
+    "interlock",
+    "dread",
+    "dread upkeep",
+    "faux locks",
+    "interlocs",
+    "retightening",
+    "palm roll",
+    "comb coil"
+   ],
+   "includes": [
+    "hair.styling"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.09",
+   "module": "core"
+  },
+  {
+   "key": "hair.natural",
+   "label": "Natural hair care",
+   "words": [
+    "wash and go",
+    "twist out",
+    "detangle",
+    "detangling",
+    "natural hair",
+    "natural hair care",
+    "textured hair",
+    "texture",
+    "coily",
+    "curly hair",
+    "4c",
+    "finger coils",
+    "bantu knots",
+    "miracle knots"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.10",
+   "module": "core"
+  },
+  {
+   "key": "hair.natural.silk_press",
+   "label": "Silk press",
+   "words": [
+    "silk press",
+    "press and curl",
+    "silk out"
+   ],
+   "level": "technique",
+   "broader": "hair.natural",
+   "code": "01.10.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.beard",
+   "label": "Beard trim & shaping",
+   "words": [
+    "beard",
+    "beards",
+    "beard trim",
+    "beard trimming",
+    "beard shaping",
+    "beard shape up",
+    "beard sculpt",
+    "beard sculpting",
+    "beard lineup",
+    "beard line up",
+    "beard grooming",
+    "mustache trim",
+    "moustache trim",
+    "goatee",
+    "goatee trim",
+    "facial hair",
+    "beard maintenance"
+   ],
+   "facets": [
+    "audience"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.11",
+   "module": "core"
+  },
+  {
+   "key": "hair.beard.color",
+   "label": "Beard color",
+   "words": [
+    "beard color",
+    "beard dye",
+    "beard coloring",
+    "beard blending",
+    "beard tint",
+    "mustache color"
+   ],
+   "level": "technique",
+   "broader": "hair.beard",
+   "code": "01.11.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.shave",
+   "label": "Shave",
+   "words": [
+    "shave",
+    "shaves",
+    "shaving",
+    "wet shave",
+    "razor shave",
+    "traditional shave",
+    "royal shave",
+    "classic shave",
+    "hot lather shave",
+    "hot lather"
+   ],
+   "facets": [
+    "audience"
+   ],
+   "level": "service",
+   "broader": "hair",
+   "code": "01.12",
+   "module": "core"
+  },
+  {
+   "key": "hair.shave.face",
+   "label": "Hot towel shave",
+   "words": [
+    "hot towel shave",
+    "straight razor shave",
+    "straight razor",
+    "face shave",
+    "facial shave",
+    "beard shave",
+    "hot towel straight razor shave",
+    "cut throat shave"
+   ],
+   "level": "technique",
+   "broader": "hair.shave",
+   "code": "01.12.01",
+   "module": "core"
+  },
+  {
+   "key": "hair.shave.head",
+   "label": "Head shave",
+   "words": [
+    "head shave",
+    "head shaving",
+    "bald head shave",
+    "scalp shave",
+    "bald shave",
+    "straight razor head shave"
+   ],
+   "level": "technique",
+   "broader": "hair.shave",
+   "code": "01.12.02",
+   "module": "core"
+  },
+  {
+   "key": "nails",
+   "label": "Nails",
+   "trades": [
+    "nail"
+   ],
+   "words": [
+    "nail",
+    "nail tech",
+    "nail technician",
+    "nail artist",
+    "gel services"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "02",
+   "module": "core"
+  },
+  {
+   "key": "nails.manicure",
+   "label": "Manicure",
+   "words": [
+    "manicure",
+    "soak off",
+    "gel removal",
+    "power polish",
+    "long-wear polish",
+    "dazzle dry",
+    "cuticle work",
+    "cuticle cleaning",
+    "ibx",
+    "chipped polish",
+    "nail polish",
+    "long-lasting polish",
+    "chip-resistant polish",
+    "dazzle dry polish",
+    "minicure"
+   ],
+   "facets": [
+    "visit"
+   ],
+   "level": "service",
+   "broader": "nails",
+   "code": "02.01",
+   "module": "core"
+  },
+  {
+   "key": "nails.manicure.classic",
+   "label": "Classic manicure",
+   "words": [
+    "regular polish",
+    "basic manicure",
+    "regular manicure",
+    "classic manicure",
+    "polish manicure",
+    "natural nail care",
+    "natural nails",
+    "natural nail manicure",
+    "nail health",
+    "cuticle care"
+   ],
+   "level": "technique",
+   "broader": "nails.manicure",
+   "code": "02.01.01",
+   "module": "core"
+  },
+  {
+   "key": "nails.manicure.gel",
+   "label": "Gel manicure",
+   "words": [
+    "gel polish",
+    "gel color",
+    "gel manicure",
+    "shellac",
+    "gel polish manicure",
+    "shellac manicure"
+   ],
+   "level": "technique",
+   "broader": "nails.manicure",
+   "code": "02.01.02",
+   "module": "core"
+  },
+  {
+   "key": "nails.manicure.russian",
+   "label": "Russian manicure",
+   "words": [
+    "russian manicure",
+    "e-file manicure",
+    "dry manicure",
+    "efile manicure"
+   ],
+   "level": "technique",
+   "broader": "nails.manicure",
+   "code": "02.01.03",
+   "module": "core"
+  },
+  {
+   "key": "nails.manicure.structured",
+   "label": "Structured & builder gel",
+   "words": [
+    "builder gel",
+    "structured manicure",
+    "structured gel",
+    "biab",
+    "gel overlay",
+    "overlay",
+    "structured gel manicure",
+    "builder gel overlay",
+    "builder in a bottle",
+    "structured & builder gel"
+   ],
+   "level": "technique",
+   "broader": "nails.manicure",
+   "code": "02.01.04",
+   "module": "core"
+  },
+  {
+   "key": "nails.pedicure",
+   "label": "Pedicure",
+   "words": [
+    "pedicure",
+    "foot care",
+    "callus treatment",
+    "callus removal",
+    "callus care",
+    "sugar scrub",
+    "sea salt scrub",
+    "sea salt soak",
+    "foot scrub",
+    "medical pedicure"
+   ],
+   "level": "service",
+   "broader": "nails",
+   "code": "02.02",
+   "module": "core"
+  },
+  {
+   "key": "nails.pedicure.classic",
+   "label": "Classic pedicure",
+   "words": [
+    "classic pedicure",
+    "basic pedicure",
+    "regular pedicure"
+   ],
+   "level": "technique",
+   "broader": "nails.pedicure",
+   "code": "02.02.01",
+   "module": "core"
+  },
+  {
+   "key": "nails.pedicure.gel",
+   "label": "Gel pedicure",
+   "words": [
+    "gel pedicure",
+    "pedicure gel",
+    "gel polish pedicure",
+    "pedicure with gel",
+    "gel toes"
+   ],
+   "level": "technique",
+   "broader": "nails.pedicure",
+   "code": "02.02.02",
+   "module": "core"
+  },
+  {
+   "key": "nails.pedicure.spa",
+   "label": "Spa pedicure",
+   "words": [
+    "spa pedicure",
+    "deluxe pedicure",
+    "jelly pedicure",
+    "luxury pedicure",
+    "signature pedicure",
+    "hot stone pedicure",
+    "volcano pedicure"
+   ],
+   "level": "technique",
+   "broader": "nails.pedicure",
+   "code": "02.02.03",
+   "module": "core"
+  },
+  {
+   "key": "nails.enhancements",
+   "label": "Nail extensions",
+   "words": [
+    "nail extensions",
+    "enhancements",
+    "nail enhancement",
+    "nail full set",
+    "liquid gel",
+    "gel powder",
+    "powder gel",
+    "gel builder",
+    "structure gel",
+    "tap gel",
+    "t.a.p gel",
+    "rubber base",
+    "ez gel",
+    "enhancement removal",
+    "gel or enhancements",
+    "gel and powder removal",
+    "artificial enhancements",
+    "lcn gel",
+    "gel application",
+    "gel enhancements",
+    "removing enhancements",
+    "crystal gel",
+    "nail fills / maintenance",
+    "nail fill",
+    "nail maintenance",
+    "rebalance",
+    "broken nail repair",
+    "nail fix",
+    "acrylic removal",
+    "gel removal",
+    "soak off"
+   ],
+   "facets": [
+    "visit",
+    "length"
+   ],
+   "level": "service",
+   "broader": "nails",
+   "code": "02.03",
+   "module": "core"
+  },
+  {
+   "key": "nails.enhancements.acrylic",
+   "label": "Acrylic",
+   "words": [
+    "acrylic",
+    "pink and white",
+    "pink white",
+    "ombre nails",
+    "acrylic nails",
+    "acrylic full set",
+    "acrylic fill",
+    "acrylic set"
+   ],
+   "level": "technique",
+   "broader": "nails.enhancements",
+   "code": "02.03.01",
+   "module": "core"
+  },
+  {
+   "key": "nails.enhancements.gel_x",
+   "label": "Gel-X",
+   "words": [
+    "gel-x",
+    "gelx",
+    "soft gel extensions",
+    "apres",
+    "soft gel",
+    "gel-x extensions",
+    "gel-x nails",
+    "soft gel tips"
+   ],
+   "level": "technique",
+   "broader": "nails.enhancements",
+   "code": "02.03.02",
+   "module": "core"
+  },
+  {
+   "key": "nails.enhancements.dip",
+   "label": "Dip powder",
+   "words": [
+    "dip",
+    "dip powder",
+    "dipping powder",
+    "sns",
+    "dipping",
+    "dip powder nails",
+    "sns nails",
+    "dip manicure"
+   ],
+   "level": "technique",
+   "broader": "nails.enhancements",
+   "code": "02.03.03",
+   "module": "core"
+  },
+  {
+   "key": "nails.enhancements.press_on",
+   "label": "Press-on nails",
+   "words": [
+    "press-on",
+    "press on",
+    "press-ons",
+    "press ons",
+    "press on nails",
+    "press-on nails",
+    "custom press-ons",
+    "custom press on nails"
+   ],
+   "level": "technique",
+   "broader": "nails.enhancements",
+   "code": "02.03.05",
+   "module": "core"
+  },
+  {
+   "key": "nails.enhancements.hard_gel",
+   "label": "Hard gel & polygel",
+   "words": [
+    "hard gel",
+    "polygel",
+    "poly gel",
+    "gel extensions",
+    "sculpted gel",
+    "hard gel nails",
+    "hard gel extensions",
+    "hard gel overlay",
+    "hard gel & polygel"
+   ],
+   "level": "technique",
+   "broader": "nails.enhancements",
+   "code": "02.03.04",
+   "module": "core"
+  },
+  {
+   "key": "nails.polish",
+   "label": "Polish change",
+   "words": [
+    "polish change",
+    "polish only",
+    "change of polish",
+    "gel polish change",
+    "gel change",
+    "regular polish change",
+    "color change hands",
+    "color change toes",
+    "polish change hands",
+    "polish change toes"
+   ],
+   "level": "service",
+   "broader": "nails",
+   "code": "02.05",
+   "module": "core"
+  },
+  {
+   "key": "nails.paraffin",
+   "label": "Paraffin treatment",
+   "words": [
+    "paraffin",
+    "paraffin wax",
+    "paraffin dip",
+    "paraffin wax dip",
+    "paraffin treatment",
+    "paraffin hand treatment",
+    "paraffin bath",
+    "hot paraffin"
+   ],
+   "level": "service",
+   "broader": "nails",
+   "code": "02.06",
+   "module": "core"
+  },
+  {
+   "key": "nails.art",
+   "label": "Nail art",
+   "words": [
+    "nail art",
+    "nail design",
+    "french",
+    "french tip",
+    "chrome",
+    "cat eye",
+    "rhinestones",
+    "3d art",
+    "hand painted design",
+    "3d nail",
+    "hand painted nail",
+    "french manicure",
+    "nail charms",
+    "white tip",
+    "marble",
+    "decals",
+    "charms",
+    "3d designs",
+    "3d sculpting",
+    "blooming gel",
+    "hand-painted nail art",
+    "freehand nail art",
+    "3d nail art",
+    "charms nail art",
+    "sculpted nail art"
+   ],
+   "facets": [
+    "extent"
+   ],
+   "level": "service",
+   "broader": "nails",
+   "code": "02.04",
+   "module": "core"
+  },
+  {
+   "key": "lashes",
+   "label": "Lashes",
+   "trades": [
+    "lash_brow"
+   ],
+   "words": [
+    "lash artist",
+    "lash tech",
+    "lash technician",
+    "brow artist"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "03",
+   "module": "core"
+  },
+  {
+   "key": "lashes.extensions",
+   "label": "Lash extensions",
+   "words": [
+    "lash extensions",
+    "eyelash extensions",
+    "lash full set",
+    "lash set",
+    "lash fill",
+    "lash refill",
+    "lash removal",
+    "lash",
+    "eyelash",
+    "eyelash fill",
+    "lash extension removal",
+    "eyelash extension removal"
+   ],
+   "facets": [
+    "visit"
+   ],
+   "level": "service",
+   "broader": "lashes",
+   "code": "03.01",
+   "module": "core"
+  },
+  {
+   "key": "lashes.extensions.classic",
+   "label": "Classic",
+   "words": [
+    "classic lashes",
+    "classic full set",
+    "classic set",
+    "classic fill",
+    "classic lash extensions",
+    "classic lash set",
+    "classic"
+   ],
+   "level": "technique",
+   "broader": "lashes.extensions",
+   "code": "03.01.01",
+   "module": "core"
+  },
+  {
+   "key": "lashes.extensions.hybrid",
+   "label": "Hybrid",
+   "words": [
+    "hybrid",
+    "hybrid lashes",
+    "hybrid set",
+    "hybrid fill",
+    "hybrid lash extensions",
+    "hybrid lash set",
+    "hybrid full set"
+   ],
+   "level": "technique",
+   "broader": "lashes.extensions",
+   "code": "03.01.02",
+   "module": "core"
+  },
+  {
+   "key": "lashes.extensions.volume",
+   "label": "Volume",
+   "words": [
+    "volume lashes",
+    "volume set",
+    "volume fill",
+    "russian volume",
+    "wispy",
+    "wet set",
+    "anime lashes",
+    "volume",
+    "volume lash extensions",
+    "volume lash set",
+    "volume full set"
+   ],
+   "level": "technique",
+   "broader": "lashes.extensions",
+   "code": "03.01.03",
+   "module": "core"
+  },
+  {
+   "key": "lashes.extensions.mega_volume",
+   "label": "Mega volume",
+   "words": [
+    "mega volume lashes",
+    "mega volume",
+    "mega volume lash extensions",
+    "mega volume set"
+   ],
+   "level": "technique",
+   "broader": "lashes.extensions",
+   "code": "03.01.04",
+   "module": "core"
+  },
+  {
+   "key": "lashes.lift",
+   "label": "Lash lift",
+   "words": [
+    "lash lift",
+    "lash perm",
+    "eyelash lift",
+    "keratin lash lift",
+    "korean lash lift",
+    "korean lash",
+    "lash lifting",
+    "lift and tint",
+    "lash lift & tint",
+    "lash lift tint",
+    "lash lift with tint"
+   ],
+   "includes": [
+    "lashes.tint"
+   ],
+   "level": "service",
+   "broader": "lashes",
+   "code": "03.02",
+   "module": "core"
+  },
+  {
+   "key": "lashes.tint",
+   "label": "Lash tint",
+   "words": [
+    "lash tint",
+    "eyelash tint",
+    "lash tinting",
+    "eyelash tinting"
+   ],
+   "level": "service",
+   "broader": "lashes",
+   "code": "03.03",
+   "module": "core"
+  },
+  {
+   "key": "brows",
+   "label": "Brows",
+   "trades": [
+    "lash_brow",
+    "esthetician"
+   ],
+   "words": [],
+   "level": "category",
+   "broader": null,
+   "code": "04",
+   "module": "core"
+  },
+  {
+   "key": "brows.shaping",
+   "label": "Brow shaping",
+   "words": [
+    "brow shaping",
+    "eyebrow shaping",
+    "brow design",
+    "brow mapping",
+    "brow clean up",
+    "brow cleanup",
+    "brows",
+    "eyebrows",
+    "tweezing",
+    "brow shape",
+    "brow sculpting",
+    "brow service"
+   ],
+   "level": "service",
+   "broader": "brows",
+   "code": "04.01",
+   "module": "core"
+  },
+  {
+   "key": "brows.shaping.wax",
+   "label": "Brow wax",
+   "words": [
+    "brow wax",
+    "eyebrow wax",
+    "brow waxing",
+    "eyebrow waxing"
+   ],
+   "level": "technique",
+   "broader": "brows.shaping",
+   "code": "04.01.01",
+   "module": "core"
+  },
+  {
+   "key": "brows.shaping.thread",
+   "label": "Brow threading",
+   "words": [
+    "brow threading",
+    "eyebrow threading",
+    "brow thread",
+    "eyebrow thread"
+   ],
+   "level": "technique",
+   "broader": "brows.shaping",
+   "code": "04.01.02",
+   "module": "core"
+  },
+  {
+   "key": "brows.tint",
+   "label": "Brow tint & henna",
+   "words": [
+    "brow tint",
+    "eyebrow tint",
+    "brow tinting",
+    "brow henna",
+    "henna brows",
+    "eyebrow tinting",
+    "brow color",
+    "henna brow tint",
+    "brow tint & henna"
+   ],
+   "level": "service",
+   "broader": "brows",
+   "code": "04.02",
+   "module": "core"
+  },
+  {
+   "key": "brows.lamination",
+   "label": "Brow lamination",
+   "words": [
+    "brow lamination",
+    "eyebrow lamination",
+    "brow lift",
+    "laminated brows"
+   ],
+   "includes": [
+    "brows.shaping",
+    "brows.tint"
+   ],
+   "level": "service",
+   "broader": "brows",
+   "code": "04.03",
+   "module": "core"
+  },
+  {
+   "key": "hair_removal",
+   "label": "Hair removal",
+   "trades": [
+    "esthetician"
+   ],
+   "words": [
+    "hair removal",
+    "bikini",
+    "thermolysis"
+   ],
+   "facets": [
+    "area",
+    "audience"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "05",
+   "module": "core"
+  },
+  {
+   "key": "hair_removal.wax",
+   "label": "Waxing",
+   "words": [
+    "wax",
+    "waxing",
+    "brazilian wax",
+    "bikini wax",
+    "body wax",
+    "wax services",
+    "brazilian waxing",
+    "body waxing",
+    "leg wax",
+    "underarm wax",
+    "facial waxing",
+    "lip wax"
+   ],
+   "level": "service",
+   "broader": "hair_removal",
+   "code": "05.01",
+   "module": "core"
+  },
+  {
+   "key": "hair_removal.sugar",
+   "label": "Sugaring",
+   "words": [
+    "sugaring",
+    "sugar wax",
+    "sugar waxing",
+    "body sugaring",
+    "brazilian sugaring"
+   ],
+   "level": "service",
+   "broader": "hair_removal",
+   "code": "05.02",
+   "module": "core"
+  },
+  {
+   "key": "hair_removal.thread",
+   "label": "Threading",
+   "words": [
+    "threading",
+    "thread",
+    "face threading",
+    "facial threading",
+    "lip threading",
+    "upper lip threading"
+   ],
+   "level": "service",
+   "broader": "hair_removal",
+   "code": "05.03",
+   "module": "core"
+  },
+  {
+   "key": "hair_removal.laser",
+   "label": "Laser hair removal",
+   "words": [
+    "laser hair removal",
+    "lhr",
+    "laser hair reduction",
+    "laser hair",
+    "ipl hair removal",
+    "ipl hair reduction",
+    "diode laser hair"
+   ],
+   "level": "service",
+   "broader": "hair_removal",
+   "code": "05.04",
+   "module": "core"
+  },
+  {
+   "key": "hair_removal.electrolysis",
+   "label": "Electrolysis",
+   "words": [
+    "electrolysis",
+    "electrolysis hair removal"
+   ],
+   "level": "service",
+   "broader": "hair_removal",
+   "code": "05.05",
+   "module": "core"
+  },
+  {
+   "key": "skin",
+   "label": "Skin & body",
+   "trades": [
+    "esthetician",
+    "medical"
+   ],
+   "words": [
+    "esthetician",
+    "aesthetician",
+    "esthetics",
+    "skin",
+    "skin & body",
+    "skin health",
+    "skin care"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "06",
+   "module": "core"
+  },
+  {
+   "key": "skin.facial",
+   "label": "Facial",
+   "words": [
+    "facial",
+    "signature facial",
+    "custom facial",
+    "customized facial",
+    "european facial",
+    "express facial",
+    "glow facial",
+    "oxygen facial",
+    "mini facial",
+    "gua sha",
+    "hot stone facial",
+    "lymphatic drainage facial",
+    "lymphatic facial",
+    "cryo facial",
+    "cryofacial",
+    "enzyme exfoliation",
+    "enzyme treatment",
+    "exfoliation",
+    "double cleanse",
+    "hydrojelly mask",
+    "collagen mask",
+    "dermablading",
+    "skin care",
+    "skincare",
+    "hydrofacial",
+    "glo2facial",
+    "oxygen treatment",
+    "oxygen therapy",
+    "oxygen rx",
+    "enzyme therapy",
+    "deep cleansing",
+    "double cleansing",
+    "deep cleanse",
+    "nano infusion",
+    "nanoinfusion",
+    "nano needling",
+    "nanoneedling",
+    "dermaflash",
+    "diamond dermabrasion",
+    "jade rolling",
+    "vajacial",
+    "dermabrasion",
+    "ultrasonic scrubber",
+    "ultrasonic scrubbing",
+    "ultrasonic blade",
+    "ultrasonic cleanse",
+    "ice globes",
+    "cold globes",
+    "hydro glow",
+    "face mapping",
+    "classic facial"
+   ],
+   "not_with": [
+    "wax",
+    "waxing",
+    "facial wax",
+    "facial waxing",
+    "facial hair",
+    "photo facial"
+   ],
+   "facets": [
+    "audience"
+   ],
+   "includes": [
+    "skin.devices",
+    "skin.facial.extractions",
+    "skin.facial.dermaplaning"
+   ],
+   "level": "service",
+   "broader": "skin",
+   "code": "06.01",
+   "module": "core"
+  },
+  {
+   "key": "skin.facial.hydrafacial",
+   "label": "HydraFacial",
+   "words": [
+    "hydrafacial",
+    "hydra facial",
+    "hydradermabrasion",
+    "hydrodermabrasion",
+    "diamond glow",
+    "diamondglow",
+    "aquafacial"
+   ],
+   "level": "technique",
+   "broader": "skin.facial",
+   "code": "06.01.01",
+   "module": "core"
+  },
+  {
+   "key": "skin.facial.acne",
+   "label": "Acne facial",
+   "words": [
+    "acne facial",
+    "acne treatment",
+    "clarifying facial",
+    "teen facial",
+    "purifying facial",
+    "acne",
+    "breakout",
+    "blemish",
+    "acne clearing"
+   ],
+   "level": "technique",
+   "broader": "skin.facial",
+   "code": "06.01.02",
+   "module": "core"
+  },
+  {
+   "key": "skin.facial.anti_aging",
+   "label": "Anti-aging facial",
+   "words": [
+    "anti-aging facial",
+    "age defying facial",
+    "rejuvenating facial",
+    "lifting facial",
+    "anti-aging treatments",
+    "anti aging",
+    "antiaging facial"
+   ],
+   "level": "technique",
+   "broader": "skin.facial",
+   "code": "06.01.03",
+   "module": "core"
+  },
+  {
+   "key": "skin.facial.brightening",
+   "label": "Brightening facial",
+   "words": [
+    "brightening facial",
+    "vitamin c facial",
+    "pigmentation facial",
+    "hyperpigmentation treatments",
+    "hyperpigmentation",
+    "pigmentation treatment",
+    "melasma treatment",
+    "dark spot treatment"
+   ],
+   "level": "technique",
+   "broader": "skin.facial",
+   "code": "06.01.04",
+   "module": "core"
+  },
+  {
+   "key": "skin.facial.back",
+   "label": "Back facial",
+   "words": [
+    "back facial",
+    "backcial",
+    "back treatment"
+   ],
+   "level": "technique",
+   "broader": "skin.facial",
+   "code": "06.01.05",
+   "module": "core"
+  },
+  {
+   "key": "skin.facial.dermaplaning",
+   "label": "Dermaplaning",
+   "words": [
+    "dermaplaning",
+    "dermaplane",
+    "derma planing",
+    "dermaplaning facial"
+   ],
+   "level": "technique",
+   "broader": "skin.facial",
+   "code": "06.01.06",
+   "module": "core"
+  },
+  {
+   "key": "skin.facial.microderm",
+   "label": "Microdermabrasion",
+   "words": [
+    "microdermabrasion",
+    "microderm",
+    "diamond microdermabrasion"
+   ],
+   "level": "technique",
+   "broader": "skin.facial",
+   "code": "06.01.07",
+   "module": "core"
+  },
+  {
+   "key": "skin.facial.extractions",
+   "label": "Extractions",
+   "words": [
+    "extractions",
+    "extraction facial",
+    "blackhead extraction",
+    "deep pore cleansing"
+   ],
+   "level": "technique",
+   "broader": "skin.facial",
+   "code": "06.01.08",
+   "module": "core"
+  },
+  {
+   "key": "skin.peel",
+   "label": "Chemical peel",
+   "words": [
+    "peel",
+    "chemical peel",
+    "prx",
+    "prx-t33",
+    "prx t33",
+    "prxt33",
+    "prx treatment",
+    "biorepeel",
+    "vi peel",
+    "glycolic peel",
+    "lactic peel",
+    "jessner",
+    "tca peel",
+    "perfect derma peel",
+    "enzyme peel",
+    "biorepeel",
+    "glycolic acid",
+    "salicylic acid",
+    "lactic acid",
+    "kojic acid",
+    "micropeel",
+    "exfoliating acids",
+    "propeel",
+    "jessner peel"
+   ],
+   "facets": [
+    "extent"
+   ],
+   "level": "service",
+   "broader": "skin",
+   "code": "06.02",
+   "module": "core"
+  },
+  {
+   "key": "skin.microneedling",
+   "label": "Microneedling",
+   "words": [
+    "microneedling",
+    "micro needling",
+    "skinpen",
+    "collagen induction",
+    "rf microneedling",
+    "morpheus8",
+    "potenza",
+    "vivace",
+    "microchanneling",
+    "procell",
+    "exosome therapy",
+    "pdrn",
+    "platelet-rich fibrin",
+    "prfm",
+    "microchannel",
+    "dermapen",
+    "microinfusion",
+    "collagen induction therapy"
+   ],
+   "facets": [
+    "area"
+   ],
+   "level": "service",
+   "broader": "skin",
+   "code": "06.03",
+   "module": "core"
+  },
+  {
+   "key": "skin.devices",
+   "label": "LED, microcurrent & high frequency",
+   "words": [
+    "led",
+    "led light",
+    "led therapy",
+    "red light",
+    "light therapy",
+    "microcurrent",
+    "high frequency",
+    "nuface",
+    "led light therapy",
+    "red light therapy",
+    "oxygen infusion",
+    "galvanic current",
+    "electroporation",
+    "ultrasound",
+    "ultrasonic treatment",
+    "micro current",
+    "blue light",
+    "galvanic",
+    "phototherapy",
+    "infrared light",
+    "led facial",
+    "led, microcurrent & high frequency"
+   ],
+   "level": "service",
+   "broader": "skin",
+   "code": "06.04",
+   "module": "core"
+  },
+  {
+   "key": "skin.tightening",
+   "label": "Skin tightening",
+   "words": [
+    "skin tightening",
+    "skintyte",
+    "skin tyte",
+    "radiofrequency",
+    "radio frequency",
+    "rf skin",
+    "ultherapy",
+    "hifu",
+    "sofwave",
+    "thermage",
+    "exilis",
+    "emface",
+    "vivace rf",
+    "plasma pen",
+    "plasma iq",
+    "fibroblast",
+    "pdo thread lift",
+    "non-surgical lift",
+    "silhouette instalift",
+    "endymed",
+    "xerf",
+    "dual-frequency rf",
+    "pdo smooth threads",
+    "radiofrequency facial",
+    "rf skin tightening",
+    "tightening facial"
+   ],
+   "level": "service",
+   "broader": "skin",
+   "code": "06.05",
+   "module": "core"
+  },
+  {
+   "key": "skin.uv_tanning",
+   "label": "Tanning bed",
+   "words": [
+    "tanning bed",
+    "tanning beds",
+    "uv tanning",
+    "sunbed",
+    "sun bed",
+    "sunbeds",
+    "stand up tanning",
+    "stand-up tanning",
+    "lay down bed",
+    "tanning booth",
+    "level 1 bed",
+    "level 2 bed",
+    "level 3 bed",
+    "unlimited tanning",
+    "high pressure bed"
+   ],
+   "level": "service",
+   "broader": "skin",
+   "code": "06.09",
+   "module": "core"
+  },
+  {
+   "key": "skin.laser",
+   "label": "Laser & light",
+   "words": [
+    "ipl",
+    "acne laser",
+    "acne spot laser",
+    "laser acne treatment",
+    "acne scar laser",
+    "photofacial",
+    "photo facial",
+    "bbl",
+    "broadband light",
+    "laser facial",
+    "laser resurfacing",
+    "co2",
+    "fraxel",
+    "moxi",
+    "halo",
+    "clear and brilliant",
+    "clear + brilliant",
+    "laser genesis",
+    "pico",
+    "picosure",
+    "laser treatment",
+    "laser skin",
+    "laser",
+    "microlaserpeel",
+    "intense pulsed light",
+    "profractional",
+    "dpl",
+    "plasma resurfacing",
+    "laser & light"
+   ],
+   "facets": [
+    "area"
+   ],
+   "level": "service",
+   "broader": "skin",
+   "code": "06.06",
+   "module": "core"
+  },
+  {
+   "key": "skin.body",
+   "label": "Body treatments & contouring",
+   "words": [
+    "body treatment",
+    "body scrub",
+    "body polish",
+    "body wrap",
+    "salt glow",
+    "body contouring",
+    "emsculpt",
+    "coolsculpting",
+    "cool sculpting",
+    "cellulite",
+    "sculpting",
+    "body sculpting",
+    "body contour",
+    "coolsculpting elite",
+    "cryolipolysis",
+    "emsculpt neo",
+    "ultrasonic cavitation",
+    "cavitation",
+    "wood therapy",
+    "vacuum therapy",
+    "dry brushing",
+    "lymphatic therapy",
+    "bodytite",
+    "plasmasculpt",
+    "hifem",
+    "renasculpt",
+    "lymph drainage",
+    "body shaping",
+    "body exfoliation",
+    "detox wrap",
+    "seaweed wrap",
+    "mud wrap",
+    "body treatments & contouring"
+   ],
+   "level": "service",
+   "broader": "skin",
+   "code": "06.07",
+   "module": "core"
+  },
+  {
+   "key": "skin.tanning",
+   "label": "Spray tan",
+   "words": [
+    "spray tan",
+    "spray tanning",
+    "airbrush tan",
+    "sunless tan",
+    "sunless tanning",
+    "tan",
+    "tanning",
+    "sun-free tan",
+    "sunless bronzing",
+    "sun-free bronzing",
+    "custom spray tan",
+    "airbrush tanning",
+    "airbrush spray tan",
+    "mobile spray tanning",
+    "mobile spray tan",
+    "mobile tanning",
+    "in-home spray tan"
+   ],
+   "not_with": [
+    "de tan",
+    "detan",
+    "de-tan",
+    "tan removal"
+   ],
+   "level": "service",
+   "broader": "skin",
+   "code": "06.08",
+   "module": "core"
+  },
+  {
+   "key": "makeup",
+   "label": "Makeup",
+   "trades": [
+    "makeup"
+   ],
+   "words": [
+    "mua",
+    "makeup artist",
+    "traditional foundation",
+    "matte finish"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "07",
+   "module": "core"
+  },
+  {
+   "key": "makeup.application",
+   "label": "Makeup application",
+   "words": [
+    "makeup",
+    "make up",
+    "makeup application",
+    "glam",
+    "everyday makeup"
+   ],
+   "facets": [
+    "visit"
+   ],
+   "level": "service",
+   "broader": "makeup",
+   "code": "07.01",
+   "module": "core"
+  },
+  {
+   "key": "makeup.application.airbrush",
+   "label": "Airbrush makeup",
+   "words": [
+    "airbrush makeup",
+    "airbrush foundation"
+   ],
+   "level": "technique",
+   "broader": "makeup.application",
+   "code": "07.01.01",
+   "module": "core"
+  },
+  {
+   "key": "makeup.application.hd",
+   "label": "HD & camera-ready",
+   "read": false,
+   "words": [
+    "hd / camera-ready makeup",
+    "hd makeup",
+    "camera-ready makeup",
+    "hd & camera-ready"
+   ],
+   "level": "technique",
+   "broader": "makeup.application",
+   "code": "07.01.02",
+   "module": "core"
+  },
+  {
+   "key": "makeup.application.sfx",
+   "label": "Special effects",
+   "read": false,
+   "words": [
+    "special effects makeup",
+    "sfx makeup",
+    "special effects"
+   ],
+   "level": "technique",
+   "broader": "makeup.application",
+   "code": "07.01.03",
+   "module": "core"
+  },
+  {
+   "key": "makeup.application.corrective",
+   "label": "Corrective & camouflage",
+   "read": false,
+   "words": [
+    "corrective / camouflage makeup",
+    "corrective makeup",
+    "camouflage makeup",
+    "complexion & color matching",
+    "color matching",
+    "shade matching",
+    "mature skin makeup",
+    "corrective & camouflage"
+   ],
+   "level": "technique",
+   "broader": "makeup.application",
+   "code": "07.01.04",
+   "module": "core"
+  },
+  {
+   "key": "makeup.bridal",
+   "label": "Bridal makeup",
+   "words": [
+    "bridal makeup",
+    "bride makeup",
+    "wedding makeup",
+    "bridesmaid makeup",
+    "bridal party makeup",
+    "bridal trial makeup",
+    "bridal makeup trial",
+    "wedding day makeup"
+   ],
+   "facets": [
+    "visit"
+   ],
+   "level": "service",
+   "broader": "makeup",
+   "code": "07.02",
+   "module": "core"
+  },
+  {
+   "key": "makeup.strip_lashes",
+   "label": "Strip lashes",
+   "words": [
+    "strip lashes",
+    "strip lash",
+    "strip lash application",
+    "false lashes",
+    "false eyelashes",
+    "falsies",
+    "lash strip",
+    "mink strip",
+    "lash strip application",
+    "faux lashes"
+   ],
+   "level": "service",
+   "broader": "makeup",
+   "code": "07.05",
+   "module": "core"
+  },
+  {
+   "key": "makeup.lesson",
+   "label": "Makeup lesson",
+   "words": [
+    "makeup lesson",
+    "makeup class"
+   ],
+   "level": "service",
+   "broader": "makeup",
+   "code": "07.03",
+   "module": "core"
+  },
+  {
+   "key": "makeup.look",
+   "label": "Makeup look",
+   "read": false,
+   "words": [
+    "makeup look"
+   ],
+   "level": "service",
+   "broader": "makeup",
+   "code": "07.04",
+   "module": "core"
+  },
+  {
+   "key": "makeup.look.natural",
+   "label": "Natural",
+   "read": false,
+   "words": [
+    "natural / no-makeup makeup",
+    "natural makeup",
+    "no-makeup makeup",
+    "natural"
+   ],
+   "level": "technique",
+   "broader": "makeup.look",
+   "code": "07.04.01",
+   "module": "core"
+  },
+  {
+   "key": "makeup.look.soft_glam",
+   "label": "Soft glam",
+   "read": false,
+   "words": [
+    "soft glam"
+   ],
+   "level": "technique",
+   "broader": "makeup.look",
+   "code": "07.04.02",
+   "module": "core"
+  },
+  {
+   "key": "makeup.look.full_glam",
+   "label": "Full glam",
+   "read": false,
+   "words": [
+    "full glam",
+    "classic glam"
+   ],
+   "level": "technique",
+   "broader": "makeup.look",
+   "code": "07.04.03",
+   "module": "core"
+  },
+  {
+   "key": "makeup.look.dewy",
+   "label": "Dewy & glowy",
+   "read": false,
+   "words": [
+    "dewy / glowy makeup",
+    "dewy makeup",
+    "glowy makeup",
+    "dewy & glowy"
+   ],
+   "level": "technique",
+   "broader": "makeup.look",
+   "code": "07.04.04",
+   "module": "core"
+  },
+  {
+   "key": "makeup.look.matte",
+   "label": "Matte",
+   "read": false,
+   "words": [
+    "matte makeup",
+    "matte"
+   ],
+   "level": "technique",
+   "broader": "makeup.look",
+   "code": "07.04.05",
+   "module": "core"
+  },
+  {
+   "key": "makeup.look.bold",
+   "label": "Bold & creative",
+   "read": false,
+   "words": [
+    "bold / colorful makeup",
+    "bold makeup",
+    "colorful makeup",
+    "creative / avant-garde makeup",
+    "creative makeup",
+    "avant-garde makeup",
+    "bold & creative"
+   ],
+   "level": "technique",
+   "broader": "makeup.look",
+   "code": "07.04.06",
+   "module": "core"
+  },
+  {
+   "key": "injectables",
+   "label": "Injectables",
+   "trades": [
+    "medical"
+   ],
+   "words": [
+    "injectable",
+    "cosmetic injections",
+    "aesthetic injections",
+    "injections",
+    "injector",
+    "mesotherapy",
+    "aesthetic medicine",
+    "medical aesthetics",
+    "aesthetic nursing",
+    "cosmetic medicine",
+    "injection services",
+    "injection treatments",
+    "nurse injection",
+    "injection specialist",
+    "injection techniques"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "08",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.neuromodulator",
+   "label": "Botox & wrinkle relaxers",
+   "words": [
+    "forehead lines",
+    "frown lines",
+    "glabella",
+    "glabellar lines",
+    "crow's feet",
+    "bunny lines",
+    "gummy smile",
+    "chin dimpling",
+    "masseter",
+    "masseter botox",
+    "tmj tox",
+    "tmj botox",
+    "jaw botox",
+    "jaw slimming",
+    "trap tox",
+    "traptox",
+    "hyperhidrosis treatment",
+    "botox",
+    "neurotoxin",
+    "neuromodulator",
+    "tox",
+    "wrinkle relaxer",
+    "baby botox",
+    "masseter treatment",
+    "letybo",
+    "botox & wrinkle relaxers"
+   ],
+   "facets": [
+    "area",
+    "basis"
+   ],
+   "level": "service",
+   "broader": "injectables",
+   "code": "08.01",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.neuromodulator.dysport",
+   "label": "Dysport",
+   "words": [
+    "dysport"
+   ],
+   "level": "technique",
+   "broader": "injectables.neuromodulator",
+   "code": "08.01.01",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.neuromodulator.xeomin",
+   "label": "Xeomin",
+   "words": [
+    "xeomin"
+   ],
+   "level": "technique",
+   "broader": "injectables.neuromodulator",
+   "code": "08.01.02",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.neuromodulator.jeuveau",
+   "label": "Jeuveau",
+   "words": [
+    "jeuveau",
+    "newtox"
+   ],
+   "level": "technique",
+   "broader": "injectables.neuromodulator",
+   "code": "08.01.03",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.neuromodulator.daxxify",
+   "label": "Daxxify",
+   "words": [
+    "daxxify"
+   ],
+   "level": "technique",
+   "broader": "injectables.neuromodulator",
+   "code": "08.01.04",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.neuromodulator.lip_flip",
+   "label": "Lip flip",
+   "words": [
+    "lip flip",
+    "botox lip flip"
+   ],
+   "level": "technique",
+   "broader": "injectables.neuromodulator",
+   "code": "08.01.05",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.filler",
+   "label": "Fillers",
+   "words": [
+    "lip plump",
+    "mini lip plump",
+    "facial balancing",
+    "filler",
+    "dermal filler",
+    "juvederm",
+    "restylane",
+    "rha",
+    "versa",
+    "volbella",
+    "voluma",
+    "vollure",
+    "lip enhancement",
+    "lip fullness",
+    "bellafill",
+    "hylenex",
+    "thin lips",
+    "poly-l-lactic acid",
+    "calcium hydroxylapatite",
+    "fuller-looking lips",
+    "liquid facelift"
+   ],
+   "facets": [
+    "area",
+    "basis"
+   ],
+   "level": "service",
+   "broader": "injectables",
+   "code": "08.02",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.filler.lips",
+   "label": "Lip filler",
+   "words": [
+    "lip fillers",
+    "lip augmentation",
+    "lip injections"
+   ],
+   "level": "technique",
+   "broader": "injectables.filler",
+   "code": "08.02.01",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.filler.cheeks",
+   "label": "Cheek filler",
+   "words": [
+    "cheek fillers",
+    "cheek augmentation"
+   ],
+   "level": "technique",
+   "broader": "injectables.filler",
+   "code": "08.02.02",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.filler.chin",
+   "label": "Chin filler",
+   "words": [
+    "chin fillers",
+    "chin augmentation"
+   ],
+   "level": "technique",
+   "broader": "injectables.filler",
+   "code": "08.02.03",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.filler.jawline",
+   "label": "Jawline filler",
+   "words": [
+    "jawline fillers",
+    "jawline contouring",
+    "jaw filler"
+   ],
+   "level": "technique",
+   "broader": "injectables.filler",
+   "code": "08.02.04",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.filler.under_eye",
+   "label": "Under-eye filler",
+   "words": [
+    "under-eye fillers",
+    "tear trough filler"
+   ],
+   "level": "technique",
+   "broader": "injectables.filler",
+   "code": "08.02.05",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.biostimulator",
+   "label": "Biostimulators",
+   "words": [
+    "biostimulator",
+    "collagen stimulator"
+   ],
+   "level": "service",
+   "broader": "injectables",
+   "code": "08.03",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.biostimulator.sculptra",
+   "label": "Sculptra",
+   "words": [
+    "sculptra"
+   ],
+   "level": "technique",
+   "broader": "injectables.biostimulator",
+   "code": "08.03.01",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.biostimulator.radiesse",
+   "label": "Radiesse",
+   "words": [
+    "radiesse"
+   ],
+   "level": "technique",
+   "broader": "injectables.biostimulator",
+   "code": "08.03.02",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.skin_booster",
+   "label": "Skin boosters & PRP",
+   "words": [
+    "prp",
+    "prf",
+    "platelet rich plasma",
+    "vampire facial",
+    "skinvive",
+    "profhilo",
+    "exosomes",
+    "polynucleotides",
+    "skin boosters",
+    "prp injections",
+    "prp facial",
+    "prp under eye",
+    "under eye prp",
+    "skin boosters & prp"
+   ],
+   "level": "service",
+   "broader": "injectables",
+   "code": "08.04",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.kybella",
+   "label": "Kybella",
+   "words": [
+    "kybella",
+    "deoxycholic acid",
+    "double chin injection"
+   ],
+   "level": "service",
+   "broader": "injectables",
+   "code": "08.05",
+   "module": "aesthetics"
+  },
+  {
+   "key": "injectables.threads",
+   "label": "Thread lift",
+   "words": [
+    "pdo threads",
+    "thread lift"
+   ],
+   "level": "service",
+   "broader": "injectables",
+   "code": "08.06",
+   "module": "aesthetics"
+  },
+  {
+   "key": "massage",
+   "label": "Massage & bodywork",
+   "trades": [
+    "massage"
+   ],
+   "words": [
+    "massage",
+    "massages",
+    "bodywork",
+    "body work",
+    "custom massage",
+    "massage therapy",
+    "therapeutic massage",
+    "couples massage"
+   ],
+   "facets": [
+    "level"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "20",
+   "module": "wellness"
+  },
+  {
+   "key": "massage.relaxation",
+   "label": "Swedish & relaxation",
+   "words": [
+    "swedish",
+    "swedish massage",
+    "relaxation massage",
+    "relaxing massage",
+    "aromatherapy massage",
+    "gentle massage",
+    "classic massage"
+   ],
+   "level": "service",
+   "broader": "massage",
+   "code": "20.01",
+   "module": "wellness"
+  },
+  {
+   "key": "massage.deep_tissue",
+   "label": "Deep tissue & sports",
+   "words": [
+    "deep tissue",
+    "deep tissue massage",
+    "sports massage",
+    "sport massage",
+    "therapeutic deep tissue",
+    "neuromuscular massage",
+    "trigger point",
+    "trigger point therapy",
+    "myofascial",
+    "myofascial release",
+    "stretching",
+    "assisted stretching"
+   ],
+   "level": "service",
+   "broader": "massage",
+   "code": "20.02",
+   "module": "wellness"
+  },
+  {
+   "key": "massage.hot_stone",
+   "label": "Hot stone",
+   "words": [
+    "hot stone",
+    "hot stones",
+    "hot stone massage",
+    "hot stone therapy",
+    "warm stone massage",
+    "basalt stone"
+   ],
+   "level": "service",
+   "broader": "massage",
+   "code": "20.03",
+   "module": "wellness"
+  },
+  {
+   "key": "massage.prenatal",
+   "label": "Prenatal massage",
+   "words": [
+    "prenatal massage",
+    "pregnancy massage",
+    "maternity massage",
+    "postnatal massage",
+    "postpartum massage"
+   ],
+   "level": "service",
+   "broader": "massage",
+   "code": "20.04",
+   "module": "wellness"
+  },
+  {
+   "key": "massage.lymphatic",
+   "label": "Lymphatic drainage",
+   "words": [
+    "lymphatic drainage",
+    "manual lymphatic drainage",
+    "lymphatic massage",
+    "lymphatic drainage massage",
+    "lymphatic",
+    "mld",
+    "brazilian lymphatic drainage",
+    "post-op lymphatic"
+   ],
+   "level": "service",
+   "broader": "massage",
+   "code": "20.05",
+   "module": "wellness"
+  },
+  {
+   "key": "massage.reflexology",
+   "label": "Reflexology",
+   "words": [
+    "reflexology",
+    "foot reflexology",
+    "hand reflexology"
+   ],
+   "level": "service",
+   "broader": "massage",
+   "code": "20.06",
+   "module": "wellness"
+  },
+  {
+   "key": "massage.eastern",
+   "label": "Thai, shiatsu & traditional",
+   "words": [
+    "thai massage",
+    "shiatsu",
+    "tui na",
+    "lomi lomi",
+    "ashiatsu",
+    "balinese massage",
+    "ayurvedic massage",
+    "abhyanga",
+    "craniosacral"
+   ],
+   "level": "service",
+   "broader": "massage",
+   "code": "20.07",
+   "module": "wellness"
+  },
+  {
+   "key": "massage.cupping",
+   "label": "Cupping",
+   "words": [
+    "cupping",
+    "cupping therapy",
+    "cupping massage",
+    "gua sha massage"
+   ],
+   "level": "service",
+   "broader": "massage",
+   "code": "20.08",
+   "module": "wellness"
+  },
+  {
+   "key": "spa",
+   "label": "Spa & thermal",
+   "trades": [
+    "massage",
+    "esthetician"
+   ],
+   "words": [
+    "spa day",
+    "spa package",
+    "spa access",
+    "day pass",
+    "thermal circuit"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "21",
+   "module": "wellness"
+  },
+  {
+   "key": "spa.sauna",
+   "label": "Sauna & steam",
+   "words": [
+    "sauna",
+    "infrared sauna",
+    "ir sauna",
+    "steam room",
+    "steam bath",
+    "hammam",
+    "banya"
+   ],
+   "level": "service",
+   "broader": "spa",
+   "code": "21.01",
+   "module": "wellness"
+  },
+  {
+   "key": "spa.hydro",
+   "label": "Hydrotherapy",
+   "words": [
+    "hydrotherapy",
+    "vichy shower",
+    "hydrotherapy tub",
+    "soaking tub",
+    "thermal bath",
+    "mineral bath",
+    "hot spring",
+    "cold plunge",
+    "contrast therapy"
+   ],
+   "level": "service",
+   "broader": "spa",
+   "code": "21.02",
+   "module": "wellness"
+  },
+  {
+   "key": "spa.float",
+   "label": "Float therapy",
+   "words": [
+    "float therapy",
+    "float tank",
+    "float session",
+    "sensory deprivation",
+    "floatation",
+    "flotation"
+   ],
+   "level": "service",
+   "broader": "spa",
+   "code": "21.03",
+   "module": "wellness"
+  },
+  {
+   "key": "spa.salt",
+   "label": "Salt room",
+   "words": [
+    "salt room",
+    "salt cave",
+    "halotherapy",
+    "salt therapy"
+   ],
+   "level": "service",
+   "broader": "spa",
+   "code": "21.04",
+   "module": "wellness"
+  },
+  {
+   "key": "spa.cryo",
+   "label": "Cryotherapy & compression",
+   "words": [
+    "cryotherapy",
+    "whole body cryotherapy",
+    "cryo chamber",
+    "cryo",
+    "local cryotherapy",
+    "compression therapy",
+    "normatec",
+    "compression boots"
+   ],
+   "level": "service",
+   "broader": "spa",
+   "code": "21.05",
+   "module": "wellness"
+  },
+  {
+   "key": "pmu",
+   "label": "Permanent makeup",
+   "trades": [
+    "pmu"
+   ],
+   "words": [
+    "permanent makeup",
+    "permanent make-up",
+    "permanent cosmetics",
+    "pmu",
+    "cosmetic tattooing",
+    "cosmetic tattoo",
+    "micropigmentation"
+   ],
+   "facets": [
+    "visit"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "30",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.brows",
+   "label": "Permanent brows",
+   "words": [
+    "brow tattoo",
+    "eyebrow tattoo",
+    "permanent brows",
+    "permanent eyebrows",
+    "semi-permanent brows",
+    "cosmetic brow tattoo"
+   ],
+   "level": "service",
+   "broader": "pmu",
+   "code": "30.01",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.brows.microblading",
+   "label": "Microblading",
+   "words": [
+    "microblading",
+    "micro blading",
+    "micro-blading",
+    "hair strokes",
+    "hairstroke brows"
+   ],
+   "level": "technique",
+   "broader": "pmu.brows",
+   "code": "30.01.01",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.brows.powder",
+   "label": "Powder & ombré brows",
+   "words": [
+    "powder brows",
+    "powder brow",
+    "ombre brows",
+    "ombre brow",
+    "ombré brows",
+    "microshading",
+    "micro shading",
+    "nano shading",
+    "shaded brows"
+   ],
+   "level": "technique",
+   "broader": "pmu.brows",
+   "code": "30.01.02",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.brows.combo",
+   "label": "Combo brows",
+   "words": [
+    "combo brows",
+    "combination brows",
+    "hybrid brows",
+    "blade and shade",
+    "microblading and shading"
+   ],
+   "level": "technique",
+   "broader": "pmu.brows",
+   "code": "30.01.03",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.brows.nano",
+   "label": "Nano brows",
+   "words": [
+    "nano brows",
+    "nano hairstrokes",
+    "nano strokes",
+    "machine hair strokes"
+   ],
+   "level": "technique",
+   "broader": "pmu.brows",
+   "code": "30.01.04",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.lips",
+   "label": "Lip blush",
+   "words": [
+    "lip blush",
+    "lip blushing",
+    "lip tattoo",
+    "permanent lip color",
+    "lip liner tattoo",
+    "permanent lip liner",
+    "lip neutralization",
+    "full lip color"
+   ],
+   "level": "service",
+   "broader": "pmu",
+   "code": "30.02",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.eyeliner",
+   "label": "Permanent eyeliner",
+   "words": [
+    "permanent eyeliner",
+    "eyeliner tattoo",
+    "lash line enhancement",
+    "lash enhancement tattoo",
+    "tattooed eyeliner"
+   ],
+   "level": "service",
+   "broader": "pmu",
+   "code": "30.03",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.scalp",
+   "label": "Scalp micropigmentation",
+   "words": [
+    "scalp micropigmentation",
+    "smp",
+    "hair tattoo density",
+    "scalp tattoo"
+   ],
+   "level": "service",
+   "broader": "pmu",
+   "code": "30.04",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.freckles",
+   "label": "Freckles & beauty marks",
+   "words": [
+    "faux freckles",
+    "freckle tattoo",
+    "freckle pmu",
+    "beauty mark tattoo",
+    "cosmetic freckles"
+   ],
+   "level": "service",
+   "broader": "pmu",
+   "code": "30.05",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.paramedical",
+   "label": "Paramedical tattooing",
+   "words": [
+    "paramedical tattoo",
+    "paramedical tattooing",
+    "areola",
+    "areola restoration",
+    "areola tattoo",
+    "scar camouflage",
+    "stretch mark camouflage",
+    "camouflage tattoo",
+    "skin camouflage",
+    "vitiligo camouflage"
+   ],
+   "level": "service",
+   "broader": "pmu",
+   "code": "30.06",
+   "module": "body_art"
+  },
+  {
+   "key": "pmu.removal",
+   "label": "Tattoo & PMU removal",
+   "words": [
+    "tattoo removal",
+    "laser tattoo removal",
+    "saline tattoo removal",
+    "saline removal",
+    "pmu removal",
+    "microblading removal",
+    "tattoo lightening",
+    "brow tattoo removal",
+    "tattoo fading"
+   ],
+   "level": "service",
+   "broader": "pmu",
+   "code": "30.07",
+   "module": "body_art"
+  },
+  {
+   "key": "piercing",
+   "label": "Piercing & jewelry",
+   "trades": [
+    "piercing"
+   ],
+   "words": [
+    "piercing",
+    "piercings",
+    "body piercing"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "31",
+   "module": "body_art"
+  },
+  {
+   "key": "piercing.ear",
+   "label": "Ear piercing",
+   "words": [
+    "ear piercing",
+    "ear piercings",
+    "lobe piercing",
+    "earlobe piercing",
+    "helix",
+    "helix piercing",
+    "cartilage piercing",
+    "tragus",
+    "conch",
+    "daith",
+    "industrial piercing",
+    "ears pierced"
+   ],
+   "level": "service",
+   "broader": "piercing",
+   "code": "31.01",
+   "module": "body_art"
+  },
+  {
+   "key": "piercing.body",
+   "label": "Body piercing",
+   "words": [
+    "nose piercing",
+    "nostril piercing",
+    "septum",
+    "septum piercing",
+    "navel piercing",
+    "belly button piercing",
+    "eyebrow piercing",
+    "lip piercing",
+    "tongue piercing",
+    "dermal piercing"
+   ],
+   "level": "service",
+   "broader": "piercing",
+   "code": "31.02",
+   "module": "body_art"
+  },
+  {
+   "key": "piercing.jewelry",
+   "label": "Permanent jewelry",
+   "words": [
+    "permanent jewelry",
+    "permanent bracelet",
+    "permanent necklace",
+    "permanent anklet",
+    "welded jewelry",
+    "welded bracelet",
+    "forever bracelet"
+   ],
+   "level": "service",
+   "broader": "piercing",
+   "code": "31.03",
+   "module": "body_art"
+  },
+  {
+   "key": "teeth",
+   "label": "Smile",
+   "trades": [
+    "teeth"
+   ],
+   "words": [
+    "cosmetic teeth"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "35",
+   "module": "adjacent"
+  },
+  {
+   "key": "teeth.whitening",
+   "label": "Teeth whitening",
+   "words": [
+    "teeth whitening",
+    "tooth whitening",
+    "smile whitening",
+    "whitening session",
+    "laser teeth whitening",
+    "led teeth whitening"
+   ],
+   "level": "service",
+   "broader": "teeth",
+   "code": "35.01",
+   "module": "adjacent"
+  },
+  {
+   "key": "teeth.gems",
+   "label": "Tooth gems",
+   "words": [
+    "tooth gem",
+    "tooth gems",
+    "teeth gems",
+    "tooth jewelry",
+    "tooth jewel",
+    "tooth bling"
+   ],
+   "level": "service",
+   "broader": "teeth",
+   "code": "35.02",
+   "module": "adjacent"
+  },
+  {
+   "key": "image",
+   "label": "Image & color consulting",
+   "trades": [
+    "image"
+   ],
+   "words": [
+    "image consultant",
+    "image consulting",
+    "image consultation",
+    "style consultation"
+   ],
+   "level": "category",
+   "broader": null,
+   "code": "36",
+   "module": "adjacent"
+  },
+  {
+   "key": "image.color_analysis",
+   "label": "Color analysis",
+   "words": [
+    "color analysis",
+    "colour analysis",
+    "seasonal color analysis",
+    "personal color analysis",
+    "color season",
+    "draping session",
+    "color draping"
+   ],
+   "level": "service",
+   "broader": "image",
+   "code": "36.01",
+   "module": "adjacent"
+  },
+  {
+   "key": "image.styling",
+   "label": "Personal styling",
+   "words": [
+    "personal styling",
+    "personal stylist",
+    "wardrobe styling",
+    "wardrobe consultation",
+    "closet edit",
+    "closet audit",
+    "personal shopping"
+   ],
+   "level": "service",
+   "broader": "image",
+   "code": "36.02",
+   "module": "adjacent"
+  }
+ ],
+ "facets": {
+  "line": {
+   "label": "Kind of line",
+   "default": "service",
+   "about": "Only `service` lines are one visit's price; every other kind is kept, shown on the menu, never compared.",
+   "values": {
+    "service": {
+     "label": "Service"
+    },
+    "add_on": {
+     "label": "Add-on",
+     "words": [
+      "add on",
+      "add-on",
+      "addon",
+      "add ons",
+      "add-ons",
+      "upgrade",
+      "enhancement add",
+      "boost",
+      "booster add"
+     ]
+    },
+    "combo": {
+     "label": "Combination",
+     "about": "Two services or more in one line (Haircut & Highlight). Set by the classifier, no words."
+    },
+    "package": {
+     "label": "Package or series",
+     "words": [
+      "package",
+      "packages",
+      "series",
+      "bundle",
+      "trio",
+      "trios",
+      "pre-paid",
+      "prepaid",
+      "punch card",
+      "sessions of",
+      "pack of",
+      "3 pack",
+      "3pk",
+      "4 pack",
+      "5 pack",
+      "6 pack",
+      "3 pk",
+      "4 pk",
+      "6 pk",
+      "pk"
+     ]
+    },
+    "membership": {
+     "label": "Membership",
+     "words": [
+      "membership",
+      "memberships",
+      "monthly membership",
+      "member pricing",
+      "subscription"
+     ]
+    },
+    "consultation": {
+     "label": "Consultation",
+     "words": [
+      "consultation",
+      "consult",
+      "consults",
+      "consultations",
+      "assessment",
+      "evaluation",
+      "skin analysis"
+     ]
+    },
+    "product": {
+     "label": "Product sold",
+     "words": [
+      "serum",
+      "serums",
+      "pads",
+      "kit",
+      "kits",
+      "shampoo bottle",
+      "conditioner bottle",
+      "product",
+      "products",
+      "retail",
+      "take home"
+     ]
+    },
+    "gift_card": {
+     "label": "Gift card",
+     "words": [
+      "gift card",
+      "gift cards",
+      "gift certificate",
+      "e-gift"
+     ]
+    },
+    "fee": {
+     "label": "Fee or deposit",
+     "words": [
+      "deposit",
+      "fee",
+      "cancellation",
+      "no show",
+      "no-show",
+      "travel fee",
+      "late fee",
+      "booking fee"
+     ]
+    },
+    "class": {
+     "label": "Class or training",
+     "words": [
+      "class",
+      "course",
+      "training",
+      "certification",
+      "workshop",
+      "education",
+      "academy"
+     ]
+    }
+   }
+  },
+  "visit": {
+   "label": "Visit",
+   "default": "full",
+   "values": {
+    "full": {
+     "label": "Full service",
+     "words": [
+      "full set",
+      "new set",
+      "full application",
+      "install",
+      "installation"
+     ]
+    },
+    "fill": {
+     "label": "Fill or maintenance",
+     "words": [
+      "fill",
+      "fills",
+      "refill",
+      "refills",
+      "fill-in",
+      "rebalance",
+      "maintenance",
+      "touch up",
+      "touch-up",
+      "touchup",
+      "retouch",
+      "retwist",
+      "move up",
+      "move-up",
+      "tighten"
+     ]
+    },
+    "removal": {
+     "label": "Removal",
+     "words": [
+      "removal",
+      "remove",
+      "soak off",
+      "soak-off",
+      "take down",
+      "takedown",
+      "take off",
+      "take-out"
+     ]
+    },
+    "repair": {
+     "label": "Repair",
+     "words": [
+      "repair",
+      "fix",
+      "nail fix",
+      "broken nail",
+      "single nail"
+     ]
+    },
+    "trial": {
+     "label": "Trial",
+     "words": [
+      "trial",
+      "preview",
+      "test run"
+     ]
+    },
+    "follow_up": {
+     "label": "Follow-up",
+     "words": [
+      "follow up",
+      "follow-up",
+      "touch up visit",
+      "two week touch up"
+     ]
+    }
+   }
+  },
+  "audience": {
+   "label": "For",
+   "default": "any",
+   "about": "A line for women says so rarely; `any` and `women` are compared together, `men` and `kids` apart.",
+   "values": {
+    "any": {
+     "label": "Anyone"
+    },
+    "women": {
+     "label": "Women",
+     "words": [
+      "women",
+      "women's",
+      "womens",
+      "ladies",
+      "female",
+      "ladies'"
+     ]
+    },
+    "men": {
+     "label": "Men",
+     "words": [
+      "men",
+      "men's",
+      "mens",
+      "male",
+      "gents",
+      "gent's",
+      "gentlemen",
+      "guys",
+      "beard"
+     ]
+    },
+    "kids": {
+     "label": "Kids",
+     "words": [
+      "kids",
+      "kid",
+      "kid's",
+      "child",
+      "child's",
+      "children",
+      "children's",
+      "boys",
+      "girls",
+      "toddler",
+      "little ones",
+      "junior",
+      "under 12",
+      "under 10",
+      "12 and under",
+      "10 and under"
+     ]
+    },
+    "teens": {
+     "label": "Teens",
+     "words": [
+      "teen",
+      "teens",
+      "teenager",
+      "student",
+      "students",
+      "prom"
+     ]
+    },
+    "seniors": {
+     "label": "Seniors",
+     "words": [
+      "senior",
+      "seniors",
+      "senior citizen",
+      "65 and over",
+      "65 and up",
+      "65 plus",
+      "60 and over",
+      "62 and over"
+     ]
+    }
+   }
+  },
+  "client": {
+   "label": "Client",
+   "default": "any",
+   "values": {
+    "any": {
+     "label": "Anyone"
+    },
+    "new": {
+     "label": "New client",
+     "words": [
+      "new client",
+      "new clients",
+      "new guest",
+      "new guests",
+      "first visit",
+      "first time",
+      "first-time",
+      "intro",
+      "introductory"
+     ]
+    },
+    "returning": {
+     "label": "Returning client",
+     "words": [
+      "returning client",
+      "returning guest",
+      "existing client",
+      "current client",
+      "regular client"
+     ]
+    }
+   }
+  },
+  "extent": {
+   "label": "How much",
+   "default": "unstated",
+   "values": {
+    "unstated": {
+     "label": ""
+    },
+    "full": {
+     "label": "Full",
+     "words": [
+      "full",
+      "full head",
+      "whole head",
+      "complete"
+     ]
+    },
+    "partial": {
+     "label": "Partial",
+     "words": [
+      "partial",
+      "half head",
+      "half",
+      "mini",
+      "quarter",
+      "face frame",
+      "face-frame",
+      "face framing",
+      "money piece",
+      "t-section",
+      "t section",
+      "peekaboo",
+      "accent"
+     ]
+    },
+    "single": {
+     "label": "Single",
+     "words": [
+      "single",
+      "one",
+      "per foil",
+      "per row",
+      "each"
+     ]
+    }
+   }
+  },
+  "length": {
+   "label": "Hair or nail length",
+   "default": "unstated",
+   "values": {
+    "unstated": {
+     "label": ""
+    },
+    "short": {
+     "label": "Short",
+     "words": [
+      "short",
+      "short hair",
+      "chin length",
+      "above shoulder",
+      "ear length"
+     ]
+    },
+    "medium": {
+     "label": "Medium",
+     "words": [
+      "medium",
+      "medium length",
+      "shoulder length",
+      "mid length",
+      "mid-length"
+     ]
+    },
+    "long": {
+     "label": "Long",
+     "words": [
+      "long",
+      "long hair",
+      "below shoulder",
+      "past shoulder",
+      "bra strap",
+      "mid back"
+     ]
+    },
+    "extra_long": {
+     "label": "Extra long",
+     "words": [
+      "extra long",
+      "xl",
+      "xxl",
+      "extra-long",
+      "waist length",
+      "butt length",
+      "very long",
+      "thick and long"
+     ]
+    }
+   }
+  },
+  "area": {
+   "label": "Area",
+   "default": "unstated",
+   "about": "For waxing, laser, microneedling, injectables and body treatments. A line naming only an area (\"Chin\", \"Full Legs\") takes its service from its menu section.",
+   "values": {
+    "unstated": {
+     "label": ""
+    },
+    "brows": {
+     "label": "Brows",
+     "words": [
+      "brow",
+      "brows",
+      "eyebrow",
+      "eyebrows"
+     ]
+    },
+    "lip": {
+     "label": "Lip",
+     "words": [
+      "lip",
+      "lips",
+      "upper lip",
+      "lower lip"
+     ]
+    },
+    "chin": {
+     "label": "Chin",
+     "words": [
+      "chin",
+      "chin and neck",
+      "chin & neck"
+     ]
+    },
+    "face": {
+     "label": "Full face",
+     "words": [
+      "full face",
+      "face",
+      "sideburns",
+      "side burns",
+      "cheeks",
+      "cheek",
+      "nose",
+      "ears",
+      "ear",
+      "forehead",
+      "hairline",
+      "jawline",
+      "jaw",
+      "nostrils",
+      "crow's feet",
+      "crows feet",
+      "under eye",
+      "under-eye"
+     ]
+    },
+    "neck": {
+     "label": "Neck",
+     "words": [
+      "neck",
+      "front of neck",
+      "back of neck",
+      "nape",
+      "front neck",
+      "back neck",
+      "decollete",
+      "décolleté",
+      "decolletage"
+     ]
+    },
+    "underarms": {
+     "label": "Underarms",
+     "words": [
+      "underarm",
+      "underarms",
+      "under arm",
+      "under arms",
+      "armpit",
+      "armpits"
+     ]
+    },
+    "arms": {
+     "label": "Arms",
+     "words": [
+      "arm",
+      "arms",
+      "full arm",
+      "full arms",
+      "half arm",
+      "half arms",
+      "forearm",
+      "forearms",
+      "hands",
+      "hand",
+      "fingers",
+      "shoulders",
+      "shoulder"
+     ]
+    },
+    "legs": {
+     "label": "Legs",
+     "words": [
+      "leg",
+      "legs",
+      "full leg",
+      "full legs",
+      "half leg",
+      "half legs",
+      "lower leg",
+      "lower legs",
+      "upper leg",
+      "upper legs",
+      "thigh",
+      "thighs",
+      "inner thigh",
+      "toes",
+      "toe",
+      "feet",
+      "foot",
+      "knees"
+     ]
+    },
+    "bikini": {
+     "label": "Bikini",
+     "words": [
+      "bikini",
+      "bikini line",
+      "extended bikini",
+      "full bikini"
+     ]
+    },
+    "brazilian": {
+     "label": "Brazilian",
+     "words": [
+      "brazilian",
+      "brazillian",
+      "bikini brazilian",
+      "brazilian bikini",
+      "butt strip",
+      "buttocks",
+      "butt",
+      "glutes"
+     ]
+    },
+    "back": {
+     "label": "Back",
+     "words": [
+      "back",
+      "full back",
+      "lower back",
+      "upper back",
+      "mid back"
+     ]
+    },
+    "chest": {
+     "label": "Chest and stomach",
+     "words": [
+      "chest",
+      "chest strip",
+      "stomach",
+      "stomach strip",
+      "abdomen",
+      "belly",
+      "happy trail",
+      "nipples",
+      "nipple",
+      "areola"
+     ]
+    },
+    "multiple": {
+     "label": "Two areas or more",
+     "about": "Set by the reader when a line names two areas or more (Face + Neck, Bikini & Underarm); never compared with one area."
+    },
+    "body": {
+     "label": "Full body",
+     "words": [
+      "full body",
+      "body"
+     ]
+    }
+   }
+  },
+  "level": {
+   "label": "Professional's level",
+   "default": "unstated",
+   "about": "Salons price the same service by who does it: an apprentice's cut is not compared with a master's.",
+   "values": {
+    "unstated": {
+     "label": ""
+    },
+    "junior": {
+     "label": "New talent",
+     "words": [
+      "apprentice",
+      "junior",
+      "new talent",
+      "associate",
+      "emerging",
+      "level 1",
+      "level i",
+      "entry level"
+     ]
+    },
+    "stylist": {
+     "label": "Stylist",
+     "words": [
+      "stylist level",
+      "level 2",
+      "level ii",
+      "designer"
+     ]
+    },
+    "senior": {
+     "label": "Senior",
+     "words": [
+      "senior stylist",
+      "senior designer",
+      "senior artist",
+      "senior colorist",
+      "senior level",
+      "level 3",
+      "level iii",
+      "advanced stylist"
+     ]
+    },
+    "master": {
+     "label": "Master",
+     "words": [
+      "master",
+      "master stylist",
+      "director",
+      "artistic director",
+      "educator",
+      "owner",
+      "creative director",
+      "level 4",
+      "level iv",
+      "level 5"
+     ]
+    }
+   }
+  },
+  "basis": {
+   "label": "Price is",
+   "default": "fixed",
+   "about": "From the line's price_type and price_unit (read off the menu), else these words. Only fixed, from and range are a visit's price.",
+   "values": {
+    "fixed": {
+     "label": "A set price"
+    },
+    "from": {
+     "label": "From"
+    },
+    "range": {
+     "label": "A range"
+    },
+    "per_unit": {
+     "label": "Per unit",
+     "words": [
+      "per unit",
+      "units",
+      "unit",
+      "per syringe",
+      "syringe",
+      "syringes",
+      "per area",
+      "per vial",
+      "vial",
+      "per ml",
+      "per row",
+      "per braid"
+     ]
+    },
+    "hourly": {
+     "label": "By the hour",
+     "words": [
+      "per hour",
+      "hourly",
+      "an hour",
+      "/hr",
+      "/hour",
+      "hour rate"
+     ]
+    },
+    "free": {
+     "label": "Free",
+     "words": [
+      "free",
+      "complimentary",
+      "no charge"
+     ]
+    },
+    "on_request": {
+     "label": "On request",
+     "words": [
+      "price on consultation",
+      "priced at consultation",
+      "call for pricing",
+      "varies",
+      "by quote",
+      "quote"
+     ]
+    }
+   }
+  }
+ },
+ "expertise": [
+  {
+   "key": "exp.hair.curly",
+   "label": "Curly hair",
+   "group": "hair",
+   "words": [
+    "curly hair",
+    "curly",
+    "curls",
+    "wavy hair",
+    "curl specialist",
+    "curl",
+    "devacut",
+    "ringlet",
+    "wavy",
+    "curly cuts",
+    "rezo cut",
+    "coily",
+    "textured hair",
+    "natural hair",
+    "natural curls",
+    "kinky",
+    "type 4",
+    "4c"
+   ]
+  },
+  {
+   "key": "exp.hair.coily",
+   "label": "Coily & textured hair",
+   "group": "hair",
+   "words": [
+    "coily",
+    "kinky",
+    "afro-textured",
+    "afro textured",
+    "textured hair",
+    "type 4",
+    "4a",
+    "4b",
+    "4c",
+    "afro",
+    "textured",
+    "natural hair",
+    "coily hair",
+    "coils",
+    "kinky hair",
+    "afro-textured hair",
+    "afro textured hair",
+    "afro hair",
+    "4c hair",
+    "type 4 hair",
+    "ethnic hair",
+    "black hair",
+    "african american hair",
+    "textured hair care",
+    "textured curls"
+   ]
+  },
+  {
+   "key": "exp.hair.fine",
+   "label": "Fine or thin hair",
+   "group": "hair",
+   "words": [
+    "fine hair",
+    "thin hair",
+    "flat hair",
+    "thinning hair",
+    "fine or thin hair",
+    "fine or thinning hair",
+    "hair volume",
+    "limp hair",
+    "added volume",
+    "lack of volume",
+    "thin, fine"
+   ]
+  },
+  {
+   "key": "exp.hair.thick",
+   "label": "Long or thick hair",
+   "group": "hair",
+   "words": [
+    "thick hair",
+    "coarse hair",
+    "dense hair",
+    "long hair",
+    "long or thick hair",
+    "very long hair"
+   ]
+  },
+  {
+   "key": "exp.hair.short",
+   "label": "Short hair",
+   "group": "hair",
+   "words": [
+    "short hair",
+    "short styles",
+    "short modern styles",
+    "pixie cuts",
+    "short cuts",
+    "short hairstyles"
+   ]
+  },
+  {
+   "key": "exp.hair.gray",
+   "label": "Gray hair",
+   "group": "hair",
+   "words": [
+    "gray hair",
+    "grey hair",
+    "silver hair",
+    "going gray",
+    "going grey"
+   ]
+  },
+  {
+   "key": "exp.hair.relaxed",
+   "label": "Relaxed hair",
+   "group": "hair",
+   "words": [
+    "relaxed hair",
+    "chemically straightened",
+    "relaxer",
+    "relaxed",
+    "relaxers",
+    "silk press"
+   ]
+  },
+  {
+   "key": "exp.hair.color_care",
+   "label": "Colored & lightened hair",
+   "group": "hair",
+   "words": [
+    "color treated",
+    "colour treated",
+    "lightened hair",
+    "bleached hair",
+    "color correction",
+    "olaplex",
+    "k18",
+    "bond repair",
+    "blonding"
+   ]
+  },
+  {
+   "key": "exp.hair.locs",
+   "label": "Locs",
+   "group": "hair",
+   "words": [
+    "locs",
+    "loc'd hair",
+    "loc",
+    "retwist",
+    "loctician"
+   ]
+  },
+  {
+   "key": "exp.hair.damage",
+   "label": "Damage & breakage",
+   "group": "hair",
+   "words": [
+    "damaged hair",
+    "breakage",
+    "split ends",
+    "dull hair",
+    "hard water",
+    "hair damage",
+    "brittle hair",
+    "over-processed",
+    "overprocessed",
+    "heat damage",
+    "chemical damage",
+    "bond repair",
+    "hair repair",
+    "dry, damaged",
+    "damaged",
+    "hair strengthening",
+    "dry ends",
+    "weakened hair",
+    "loss of moisture",
+    "shine",
+    "lack of shine",
+    "hair condition",
+    "radiant hair",
+    "healthy hair",
+    "lifeless hair",
+    "vibrant hair",
+    "chlorine",
+    "mineral buildup",
+    "swimmer's hair",
+    "well water",
+    "impurities",
+    "chlorinated",
+    "swimmers"
+   ]
+  },
+  {
+   "key": "exp.hair.frizz",
+   "label": "Frizz",
+   "group": "hair",
+   "words": [
+    "frizz",
+    "frizzy",
+    "curl definition",
+    "unruly",
+    "smoothing",
+    "flyaways",
+    "straightening",
+    "hair straightening",
+    "detangling",
+    "tangled",
+    "matted",
+    "tangles",
+    "straight hair",
+    "straightened hair",
+    "curl pattern",
+    "undefined curls",
+    "definition",
+    "curl health",
+    "curl restoration",
+    "curl rebuilding",
+    "curl care",
+    "wave care"
+   ]
+  },
+  {
+   "key": "exp.hair.thinning",
+   "label": "Thinning & hair loss",
+   "group": "hair",
+   "words": [
+    "thinning hair",
+    "hair loss",
+    "alopecia",
+    "hair thinning",
+    "hair restoration",
+    "thinning",
+    "thin hair",
+    "shedding",
+    "hair growth",
+    "hair regrowth",
+    "receding",
+    "edge loss",
+    "trichotillomania",
+    "balding",
+    "widening part",
+    "trichology",
+    "hair density",
+    "low-density",
+    "hairline density",
+    "hairline thinning",
+    "fragile hairlines",
+    "delicate hairlines",
+    "uneven density"
+   ]
+  },
+  {
+   "key": "exp.hair.scalp",
+   "label": "Scalp & dandruff",
+   "group": "hair",
+   "words": [
+    "dandruff",
+    "dry scalp",
+    "itchy scalp",
+    "oily scalp",
+    "scalp",
+    "buildup",
+    "build-up",
+    "flaky scalp",
+    "oily hair"
+   ]
+  },
+  {
+   "key": "exp.skin.sensitive",
+   "label": "Sensitive skin",
+   "group": "skin",
+   "words": [
+    "sensitive skin",
+    "irritated skin",
+    "reactive skin",
+    "sensitive",
+    "sensitivities",
+    "allergies",
+    "allergy",
+    "fragrance-free",
+    "acne-prone",
+    "acne prone",
+    "acne-prone skin",
+    "patch test",
+    "patch testing",
+    "tender-headed",
+    "tender headed",
+    "hypoallergenic",
+    "hema-free",
+    "sensitivity",
+    "irritation",
+    "irritated",
+    "eczema",
+    "psoriasis",
+    "dermatitis",
+    "barrier repair",
+    "skin barrier",
+    "folliculitis",
+    "itchiness",
+    "barrier strength"
+   ]
+  },
+  {
+   "key": "exp.skin.acne",
+   "label": "Acne & breakouts",
+   "group": "skin",
+   "words": [
+    "acne",
+    "breakouts",
+    "acne-prone",
+    "blemishes",
+    "breakout",
+    "blemish",
+    "congested",
+    "congestion",
+    "blackheads",
+    "clogged pores",
+    "acne prone",
+    "mascne"
+   ]
+  },
+  {
+   "key": "exp.skin.scars",
+   "label": "Acne scars & scarring",
+   "group": "skin",
+   "words": [
+    "acne scars",
+    "scarring",
+    "scars",
+    "acne scar",
+    "acne scarring",
+    "scar"
+   ]
+  },
+  {
+   "key": "exp.skin.aging",
+   "label": "Fine lines & wrinkles",
+   "group": "skin",
+   "words": [
+    "fine lines",
+    "wrinkles",
+    "mature skin",
+    "aging skin",
+    "anti-aging",
+    "wrinkle",
+    "crow's feet",
+    "crows feet",
+    "forehead lines",
+    "frown lines",
+    "signs of aging",
+    "anti aging",
+    "aging",
+    "lip lines",
+    "smile lines",
+    "expression lines",
+    "nasolabial folds",
+    "marionette lines",
+    "bunny lines",
+    "neck bands",
+    "neck lines",
+    "gummy smile",
+    "chin dimpling",
+    "laugh lines",
+    "smoker's lines",
+    "glabellar",
+    "forehead creases",
+    "dynamic lines",
+    "creases",
+    "necklace lines",
+    "superficial lines",
+    "wrinkled"
+   ]
+  },
+  {
+   "key": "exp.skin.pigment",
+   "label": "Dark spots & uneven tone",
+   "group": "skin",
+   "words": [
+    "dark spots",
+    "hyperpigmentation",
+    "melasma",
+    "sun damage",
+    "uneven tone",
+    "age spots",
+    "pigmentation",
+    "sun spots",
+    "sunspots",
+    "uneven skin tone",
+    "discoloration",
+    "brown spots",
+    "dark marks",
+    "uneven complexion",
+    "freckles",
+    "unwanted pigment",
+    "sun exposure",
+    "photodamage",
+    "discolored spots",
+    "pigment correction",
+    "pigmented"
+   ]
+  },
+  {
+   "key": "exp.skin.redness",
+   "label": "Redness & rosacea",
+   "group": "skin",
+   "words": [
+    "rosacea",
+    "redness",
+    "flushing"
+   ]
+  },
+  {
+   "key": "exp.skin.dryness",
+   "label": "Dryness & dullness",
+   "group": "skin",
+   "words": [
+    "dry skin",
+    "dehydrated skin",
+    "dull skin",
+    "dullness",
+    "dryness",
+    "dehydrated",
+    "dehydration",
+    "dull",
+    "hydration",
+    "flaky skin",
+    "brightening",
+    "dry hair",
+    "flaking",
+    "dry patches",
+    "healthy glow",
+    "dewy glow",
+    "everyday glow"
+   ]
+  },
+  {
+   "key": "exp.skin.texture",
+   "label": "Pores & texture",
+   "group": "skin",
+   "words": [
+    "large pores",
+    "enlarged pores",
+    "texture",
+    "rough skin",
+    "pores",
+    "skin texture",
+    "uneven texture",
+    "pore size",
+    "milia",
+    "excess oil",
+    "oil control",
+    "oily skin",
+    "deep pore cleansing",
+    "keratosis pilaris"
+   ]
+  },
+  {
+   "key": "exp.skin.firmness",
+   "label": "Sagging & firmness",
+   "group": "skin",
+   "words": [
+    "sagging",
+    "loose skin",
+    "laxity",
+    "jowls"
+   ]
+  },
+  {
+   "key": "exp.skin.under_eye",
+   "label": "Under-eye area",
+   "group": "skin",
+   "words": [
+    "dark circles",
+    "under eye",
+    "puffy eyes",
+    "eye bags",
+    "puffiness",
+    "under-eye",
+    "eye area",
+    "hollows",
+    "tear trough",
+    "tear troughs",
+    "undereye"
+   ]
+  },
+  {
+   "key": "exp.skin.melanin",
+   "label": "Darker skin tones",
+   "group": "skin",
+   "words": [
+    "melanin rich",
+    "melanin-rich",
+    "skin of color",
+    "darker skin tones",
+    "all skin tones"
+   ]
+  },
+  {
+   "key": "exp.skin.ingrown",
+   "label": "Ingrown hairs",
+   "group": "skin",
+   "words": [
+    "ingrown hairs",
+    "ingrowns",
+    "razor bumps",
+    "ingrown",
+    "ingrown hair"
+   ]
+  },
+  {
+   "key": "exp.skin.body",
+   "label": "Stretch marks & cellulite",
+   "group": "skin",
+   "words": [
+    "stretch marks",
+    "cellulite"
+   ]
+  },
+  {
+   "key": "exp.skin.sweating",
+   "label": "Excess sweating",
+   "group": "skin",
+   "words": [
+    "hyperhidrosis",
+    "excessive sweating",
+    "sweating"
+   ]
+  },
+  {
+   "key": "exp.skin.growths",
+   "label": "Skin tags & small growths",
+   "group": "skin",
+   "words": [
+    "skin tags",
+    "milia",
+    "cherry angioma",
+    "skin tag",
+    "moles",
+    "warts",
+    "lesions",
+    "sebaceous hyperplasia"
+   ]
+  },
+  {
+   "key": "exp.nails.weak",
+   "label": "Damaged or weak nails",
+   "group": "nails",
+   "words": [
+    "weak nails",
+    "brittle nails",
+    "damaged nails",
+    "nail health",
+    "nail repair",
+    "broken nail",
+    "broken nails",
+    "nail biting",
+    "nail biters",
+    "nail strength",
+    "peeling nails",
+    "cuticle care",
+    "toenail reconstruction",
+    "rough cuticles",
+    "cuticles",
+    "hangnails",
+    "toenails",
+    "toenail repair"
+   ]
+  },
+  {
+   "key": "exp.nails.feet",
+   "label": "Calluses & rough feet",
+   "group": "nails",
+   "words": [
+    "callus",
+    "calluses",
+    "cracked heels",
+    "rough feet",
+    "dry feet",
+    "dead skin",
+    "rough heels",
+    "callused feet",
+    "dry hands",
+    "rough hands",
+    "cracked feet",
+    "calloused feet",
+    "tired feet",
+    "heel care"
+   ]
+  },
+  {
+   "key": "exp.brows.sparse",
+   "label": "Sparse brows & lashes",
+   "group": "brows",
+   "words": [
+    "sparse brows",
+    "thin brows",
+    "sparse lashes",
+    "short lashes",
+    "sparse",
+    "overplucked",
+    "over-plucked",
+    "lash length",
+    "lash fullness",
+    "lash volume",
+    "brow fullness",
+    "uneven brows",
+    "brow shape",
+    "thin lashes",
+    "lash length and volume",
+    "lash length and fullness"
+   ]
+  }
+ ],
+ "occasions": [
+  {
+   "key": "for.bridal",
+   "label": "Brides & wedding parties",
+   "words": [
+    "bridal",
+    "bride",
+    "brides",
+    "wedding",
+    "bridesmaids",
+    "bridal party",
+    "wedding party",
+    "wedding guest",
+    "weddings",
+    "bridesmaid",
+    "elopement",
+    "groom",
+    "grooms",
+    "groomsmen",
+    "bridal party makeup",
+    "wedding guest makeup"
+   ]
+  },
+  {
+   "key": "for.event",
+   "label": "Special occasions",
+   "words": [
+    "special occasion",
+    "special event",
+    "event",
+    "events",
+    "formal",
+    "gala",
+    "homecoming",
+    "quinceanera",
+    "quinceañera",
+    "special occasions",
+    "special events",
+    "prom",
+    "formals",
+    "photo shoot",
+    "photoshoot",
+    "graduation",
+    "photo shoots",
+    "photoshoots",
+    "headshots",
+    "engagement photos",
+    "boudoir",
+    "shoots",
+    "quinceañeras",
+    "pageant",
+    "night-out",
+    "vacation",
+    "engagement sessions",
+    "cultural occasions",
+    "celebrations",
+    "productions",
+    "media sessions",
+    "event and prom styling",
+    "special event makeup",
+    "prom & formal makeup",
+    "prom makeup",
+    "formal makeup"
+   ]
+  },
+  {
+   "key": "for.prom",
+   "label": "Prom",
+   "words": [
+    "prom"
+   ]
+  },
+  {
+   "key": "for.photo",
+   "label": "Photo shoots & editorial",
+   "words": [
+    "photoshoot",
+    "photo shoot",
+    "editorial",
+    "headshots",
+    "film",
+    "tv",
+    "stage",
+    "runway",
+    "fashion week",
+    "commercial",
+    "editorial and photo shoots",
+    "photoshoot makeup",
+    "photo shoot makeup",
+    "editorial makeup",
+    "film & tv makeup",
+    "film makeup",
+    "tv makeup",
+    "stage & performance makeup",
+    "stage makeup",
+    "performance makeup"
+   ]
+  },
+  {
+   "key": "for.everyday",
+   "label": "Everyday & low-maintenance",
+   "words": [
+    "low maintenance",
+    "low-maintenance",
+    "wash and wear",
+    "everyday",
+    "easy to style",
+    "lived-in",
+    "lived in",
+    "natural-looking",
+    "natural looking",
+    "grow-out",
+    "wash-and-go",
+    "wash and go",
+    "everyday wear",
+    "everyday look",
+    "wash-and-wear",
+    "mascara-like",
+    "no-wash",
+    "everyday makeup"
+   ]
+  },
+  {
+   "key": "for.first_visit",
+   "label": "First visit",
+   "words": [
+    "first visit",
+    "new clients welcome",
+    "first timers",
+    "first-time",
+    "first time",
+    "new client",
+    "new clients",
+    "new guest",
+    "new guests",
+    "first facial",
+    "first appointment",
+    "first wax",
+    "newcomers",
+    "beginners",
+    "first salon visit",
+    "first spa visit",
+    "first med spa visit",
+    "new-to-spa",
+    "new to spa",
+    "switching from another",
+    "unsure where to start"
+   ]
+  },
+  {
+   "key": "for.kids",
+   "label": "Kids",
+   "words": [
+    "kids",
+    "children",
+    "child",
+    "toddlers",
+    "children's",
+    "childrens",
+    "kids'",
+    "kid",
+    "toddler",
+    "little ones",
+    "boys",
+    "girls",
+    "junior clients",
+    "younger guests",
+    "younger clients",
+    "12 and under",
+    "13 and under",
+    "youth"
+   ]
+  },
+  {
+   "key": "for.teens",
+   "label": "Teens",
+   "words": [
+    "teens",
+    "teenagers",
+    "teen",
+    "teenager",
+    "tween",
+    "tweens"
+   ]
+  },
+  {
+   "key": "for.families",
+   "label": "Families",
+   "words": [
+    "families",
+    "family",
+    "mommy and me",
+    "parent and child",
+    "mommy",
+    "moms",
+    "mom",
+    "mothers",
+    "mother",
+    "parent",
+    "parents",
+    "mother-daughter",
+    "dads"
+   ]
+  },
+  {
+   "key": "for.men",
+   "label": "Men",
+   "words": [
+    "men",
+    "gentlemen",
+    "men's grooming",
+    "men's",
+    "mens",
+    "beard",
+    "beards",
+    "gentleman",
+    "guys",
+    "grooms",
+    "groomsmen",
+    "male clients"
+   ]
+  },
+  {
+   "key": "for.seniors",
+   "label": "Seniors",
+   "words": [
+    "seniors",
+    "older clients",
+    "mature clients",
+    "senior",
+    "60 and up",
+    "care facility"
+   ]
+  },
+  {
+   "key": "for.students",
+   "label": "Students",
+   "words": [
+    "students",
+    "student discount",
+    "student",
+    "instructor supervision"
+   ]
+  },
+  {
+   "key": "for.pregnancy",
+   "label": "Pregnancy",
+   "words": [
+    "pregnancy",
+    "pregnant",
+    "prenatal",
+    "maternity",
+    "expecting mothers",
+    "expecting",
+    "postpartum",
+    "pregnancy-safe",
+    "expectant"
+   ]
+  },
+  {
+   "key": "for.all_genders",
+   "label": "All genders welcome",
+   "words": [
+    "gender neutral",
+    "gender-neutral",
+    "all genders",
+    "lgbtq",
+    "lgbtq+",
+    "queer friendly",
+    "inclusive pricing",
+    "lgbt",
+    "queer",
+    "gender-affirming",
+    "gender affirming",
+    "inclusive",
+    "nonbinary",
+    "non-binary",
+    "lgbtqia",
+    "lgbtqia-friendly",
+    "non-judgmental",
+    "any gender",
+    "transgender",
+    "gender identities",
+    "masculine styles"
+   ]
+  },
+  {
+   "key": "for.relaxation",
+   "label": "Relaxation",
+   "words": [
+    "relaxation",
+    "relaxing",
+    "pampering",
+    "self-care",
+    "unwind",
+    "relax",
+    "self care",
+    "pamper",
+    "quiet",
+    "spa day",
+    "stress relief",
+    "spa days",
+    "spa visits",
+    "little conversation",
+    "minimal conversation"
+   ]
+  },
+  {
+   "key": "for.quick",
+   "label": "Quick visits",
+   "words": [
+    "quick",
+    "express",
+    "lunchtime",
+    "no downtime",
+    "little downtime",
+    "busy schedules",
+    "lunch break",
+    "busy professionals",
+    "busy weekday",
+    "quick visits",
+    "quick appointments",
+    "quick services",
+    "quick touch-ups",
+    "express visits",
+    "express services",
+    "quick express",
+    "short on time",
+    "no-downtime",
+    "minimal downtime",
+    "little or no downtime",
+    "non-surgical",
+    "nonsurgical",
+    "non-invasive",
+    "noninvasive",
+    "minimally invasive",
+    "low-downtime"
+   ]
+  }
+ ],
+ "salon_facts": [
+  {
+   "key": "fact.walk_ins",
+   "label": "Walk-ins & same-day",
+   "words": [
+    "walk-ins",
+    "walk ins",
+    "walk-in",
+    "same day",
+    "same-day",
+    "walk in",
+    "walkins",
+    "last-minute",
+    "last minute",
+    "stop in"
+   ]
+  },
+  {
+   "key": "fact.groups",
+   "label": "Groups & parties",
+   "words": [
+    "groups",
+    "parties",
+    "group bookings",
+    "spa party",
+    "girls night",
+    "group",
+    "party",
+    "girls' night",
+    "birthday",
+    "birthdays",
+    "bachelorette",
+    "couples",
+    "booking with a friend",
+    "girls' nights",
+    "team appreciation",
+    "team outings",
+    "corporate"
+   ]
+  },
+  {
+   "key": "fact.gift_cards",
+   "label": "Gift cards",
+   "words": [
+    "gift cards",
+    "gift card",
+    "gift certificates",
+    "gift",
+    "gifts",
+    "gift certificate"
+   ]
+  },
+  {
+   "key": "fact.consultation",
+   "label": "Consultation first",
+   "words": [
+    "free consultation",
+    "complimentary consultation",
+    "consultation first",
+    "consultation",
+    "consultations",
+    "consult",
+    "discovery call",
+    "quote from a photo"
+   ]
+  },
+  {
+   "key": "fact.memberships",
+   "label": "Memberships & regulars",
+   "words": [
+    "membership",
+    "memberships",
+    "loyalty program",
+    "rewards",
+    "member",
+    "members",
+    "monthly",
+    "regular",
+    "regulars",
+    "maintenance",
+    "series",
+    "package",
+    "packages",
+    "standing appointment",
+    "standing appointments",
+    "loyalty",
+    "loyal clients",
+    "ongoing",
+    "multi-session",
+    "year-round",
+    "long-standing"
+   ]
+  },
+  {
+   "key": "fact.clean_products",
+   "label": "Clean & vegan products",
+   "words": [
+    "vegan",
+    "clean beauty",
+    "non-toxic",
+    "organic products",
+    "cruelty free",
+    "ammonia free",
+    "organic",
+    "nontoxic",
+    "cruelty-free",
+    "eco-friendly",
+    "natural products",
+    "holistic",
+    "clean products",
+    "clean hair products",
+    "plant-based",
+    "natural product"
+   ]
+  },
+  {
+   "key": "fact.private",
+   "label": "Private rooms & suites",
+   "words": [
+    "private room",
+    "private suite",
+    "private studio",
+    "one-on-one",
+    "private",
+    "one on one",
+    "privacy"
+   ]
+  },
+  {
+   "key": "fact.hours",
+   "label": "Evenings & weekends",
+   "words": [
+    "evenings",
+    "weekends",
+    "late hours",
+    "open sunday",
+    "evening",
+    "weekend",
+    "after work",
+    "after-work",
+    "sunday",
+    "sundays",
+    "late appointments",
+    "saturday",
+    "saturdays"
+   ]
+  },
+  {
+   "key": "fact.online_booking",
+   "label": "Online booking",
+   "words": [
+    "online booking",
+    "book online",
+    "booking online",
+    "online",
+    "book remotely",
+    "text messaging"
+   ]
+  },
+  {
+   "key": "fact.accessible",
+   "label": "Accessibility",
+   "words": [
+    "wheelchair accessible",
+    "accessible",
+    "ada",
+    "wheelchair",
+    "accessibility",
+    "sensory-friendly",
+    "sensory friendly",
+    "sensory",
+    "mobility",
+    "step-free",
+    "service animals",
+    "cannot reach",
+    "special needs",
+    "neurodivergent",
+    "nervous",
+    "anxious clients"
+   ]
+  },
+  {
+   "key": "fact.payment_plans",
+   "label": "Payment plans",
+   "words": [
+    "payment plans",
+    "financing",
+    "cherry",
+    "carecredit",
+    "affirm",
+    "payment plan",
+    "pay over time",
+    "spread out payments",
+    "installments",
+    "spread payment",
+    "spread payments",
+    "spread out payment",
+    "buy now, pay later",
+    "hsa",
+    "fsa",
+    "finance",
+    "flexible payment",
+    "payment over time"
+   ]
+  },
+  {
+   "key": "fact.budget",
+   "label": "Budget-friendly",
+   "words": [
+    "affordable",
+    "budget",
+    "budget-friendly",
+    "low cost",
+    "discount",
+    "budget-minded",
+    "budget-conscious",
+    "comparing prices",
+    "combo deals",
+    "reduced pricing",
+    "lower-cost",
+    "lower cost",
+    "apprentice rates",
+    "lower prices",
+    "introductory",
+    "deals"
+   ]
+  },
+  {
+   "key": "fact.spanish",
+   "label": "Spanish spoken",
+   "words": [
+    "spanish",
+    "se habla español",
+    "bilingual",
+    "spanish-speaking",
+    "spanish speaking",
+    "habla español"
+   ]
+  },
+  {
+   "key": "fact.on_location",
+   "label": "On-location & house calls",
+   "words": [
+    "on location",
+    "on-location",
+    "house calls",
+    "mobile",
+    "in-home",
+    "travel to you",
+    "onsite",
+    "house call",
+    "homebound",
+    "mobile service",
+    "at their own location",
+    "travel fees",
+    "home visit",
+    "mobile visit",
+    "workplace visit",
+    "cannot travel",
+    "without transportation",
+    "cannot visit",
+    "mobile spray tanning",
+    "mobile spray tan",
+    "mobile spray tans",
+    "mobile tanning",
+    "in-home spray tan",
+    "in home spray tan"
+   ]
+  },
+  {
+   "key": "fact.parking",
+   "label": "Parking",
+   "words": [
+    "parking",
+    "free parking"
+   ]
+  }
+ ],
+ "out_of_scope": [
+  "abdominoplasty",
+  "acoustic wave",
+  "acupressure",
+  "acupuncture",
+  "adhd",
+  "alpha lipoic acid",
+  "amino acids",
+  "anesthesia",
+  "animal communication",
+  "anxiety",
+  "arm lift",
+  "arthritis",
+  "aura",
+  "b-complex",
+  "b12",
+  "bhrt",
+  "bioidentical",
+  "biotin",
+  "bladder",
+  "blepharoplasty",
+  "body lift",
+  "brazilian butt lift",
+  "breast augmentation",
+  "breast lift",
+  "breast reconstruction",
+  "breast reduction",
+  "brow lift surgery",
+  "buccal fat removal",
+  "cancer",
+  "cancer treatment",
+  "carpal tunnel",
+  "chakra",
+  "chin implant",
+  "chiropractic",
+  "chromotherapy",
+  "chronic",
+  "circulation",
+  "clinical",
+  "colds",
+  "counseling",
+  "dental",
+  "depression",
+  "dermatologist",
+  "dermatology",
+  "diagnostic",
+  "diagnostics",
+  "digestive",
+  "disc",
+  "discs",
+  "disease",
+  "disorder",
+  "disorders",
+  "drip therapy",
+  "ear candling",
+  "edema",
+  "emsella",
+  "endometriosis",
+  "energy balancing",
+  "energy healing",
+  "energy work",
+  "erectile",
+  "eyelid surgery",
+  "face lift",
+  "facelift",
+  "facelifts",
+  "fat transfer",
+  "fibromyalgia",
+  "fitness",
+  "flu",
+  "foot detoxing",
+  "frozen shoulder",
+  "fue",
+  "functional medicine",
+  "fungus",
+  "fut",
+  "glp-1",
+  "glutathione",
+  "graft",
+  "grief",
+  "gut health",
+  "gynecomastia",
+  "hair transplant",
+  "hangover",
+  "headache",
+  "headaches",
+  "healing",
+  "healing touch",
+  "health",
+  "herbal",
+  "hormonal",
+  "hormone",
+  "horses",
+  "hypnotherapy",
+  "illness",
+  "immune",
+  "immunity",
+  "implants",
+  "incontinence",
+  "infections",
+  "inflammation",
+  "injuries",
+  "injury",
+  "insomnia",
+  "integrative medicine",
+  "ionic",
+  "iv drip",
+  "iv hydration",
+  "iv infusion",
+  "iv infusions",
+  "iv therapy",
+  "iv vitamin",
+  "iv vitamins",
+  "joint",
+  "l-carnitine",
+  "lab testing",
+  "labiaplasty",
+  "lice",
+  "lip lift",
+  "lipo",
+  "liposuction",
+  "longevity",
+  "low energy",
+  "low testosterone",
+  "lyme",
+  "magnesium",
+  "medical",
+  "medication",
+  "medicine",
+  "meditation",
+  "mediumship",
+  "menopause",
+  "mental health",
+  "mental wellness",
+  "metabolic",
+  "metabolism",
+  "migraine",
+  "migraines",
+  "mommy makeover",
+  "moxibustion",
+  "nad",
+  "nad+",
+  "nausea",
+  "neck lift",
+  "nerve blocks",
+  "neuromuscular",
+  "notary",
+  "nutrition",
+  "nutritional",
+  "o-shot",
+  "ocd",
+  "oracle",
+  "orthodontics",
+  "otoplasty",
+  "p-shot",
+  "pain",
+  "pains",
+  "palsy",
+  "patient",
+  "patients",
+  "pcos",
+  "pellet",
+  "pellets",
+  "pelvic",
+  "pemf",
+  "peptide therapy",
+  "perimenopause",
+  "periods",
+  "personal training",
+  "phlebotomy",
+  "pilates",
+  "plastic surgery",
+  "pms",
+  "postural",
+  "posture",
+  "preventive medicine",
+  "primary care",
+  "psychiatric",
+  "psychiatry",
+  "ptsd",
+  "raindrop therapy",
+  "readings",
+  "regenerative medicine",
+  "rehabilitation",
+  "rehabilitative",
+  "reiki",
+  "rhinoplasty",
+  "sciatica",
+  "sclerotherapy",
+  "scoliosis",
+  "semaglutide",
+  "sermorelin",
+  "sexual",
+  "sinus",
+  "sleep",
+  "sound bath",
+  "sound healing",
+  "sports medicine",
+  "sprains",
+  "strain",
+  "surgery",
+  "surgical",
+  "swimming",
+  "tattoo",
+  "tattooing",
+  "tattoos",
+  "taurine",
+  "teeth",
+  "telehealth",
+  "tendon",
+  "testosterone",
+  "therapy sessions",
+  "thigh lift",
+  "thyroid",
+  "tirzepatide",
+  "tmj",
+  "tooth",
+  "tummy tuck",
+  "vaginal rejuvenation",
+  "vibration plate",
+  "vitamin drip",
+  "weight",
+  "weight control",
+  "weight loss",
+  "weight management",
+  "whiplash",
+  "wound care",
+  "yoga"
+ ]
+}

@@ -1,0 +1,70 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/31.03",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "permanent jewelry"
+   },
+   {
+    "@language": "en",
+    "@value": "permanent bracelet"
+   },
+   {
+    "@language": "en",
+    "@value": "permanent necklace"
+   },
+   {
+    "@language": "en",
+    "@value": "permanent anklet"
+   },
+   {
+    "@language": "en",
+    "@value": "welded jewelry"
+   },
+   {
+    "@language": "en",
+    "@value": "welded bracelet"
+   },
+   {
+    "@language": "en",
+    "@value": "forever bracelet"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/31"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "31.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Permanent jewelry"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "piercing.jewelry"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

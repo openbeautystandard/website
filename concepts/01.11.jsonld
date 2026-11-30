@@ -1,0 +1,120 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.11",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "beard"
+   },
+   {
+    "@language": "en",
+    "@value": "beards"
+   },
+   {
+    "@language": "en",
+    "@value": "beard trim"
+   },
+   {
+    "@language": "en",
+    "@value": "beard trimming"
+   },
+   {
+    "@language": "en",
+    "@value": "beard shaping"
+   },
+   {
+    "@language": "en",
+    "@value": "beard shape up"
+   },
+   {
+    "@language": "en",
+    "@value": "beard sculpt"
+   },
+   {
+    "@language": "en",
+    "@value": "beard sculpting"
+   },
+   {
+    "@language": "en",
+    "@value": "beard lineup"
+   },
+   {
+    "@language": "en",
+    "@value": "beard line up"
+   },
+   {
+    "@language": "en",
+    "@value": "beard grooming"
+   },
+   {
+    "@language": "en",
+    "@value": "mustache trim"
+   },
+   {
+    "@language": "en",
+    "@value": "moustache trim"
+   },
+   {
+    "@language": "en",
+    "@value": "goatee"
+   },
+   {
+    "@language": "en",
+    "@value": "goatee trim"
+   },
+   {
+    "@language": "en",
+    "@value": "facial hair"
+   },
+   {
+    "@language": "en",
+    "@value": "beard maintenance"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.11.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.11"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Beard trim & shaping"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facets/audience"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.beard"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

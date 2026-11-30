@@ -16,6 +16,22 @@
    {
     "@language": "en",
     "@value": "laser hair reduction"
+   },
+   {
+    "@language": "en",
+    "@value": "laser hair"
+   },
+   {
+    "@language": "en",
+    "@value": "ipl hair removal"
+   },
+   {
+    "@language": "en",
+    "@value": "ipl hair reduction"
+   },
+   {
+    "@language": "en",
+    "@value": "diode laser hair"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#broader": [

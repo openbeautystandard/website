@@ -1,0 +1,82 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/30.06",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "paramedical tattoo"
+   },
+   {
+    "@language": "en",
+    "@value": "paramedical tattooing"
+   },
+   {
+    "@language": "en",
+    "@value": "areola"
+   },
+   {
+    "@language": "en",
+    "@value": "areola restoration"
+   },
+   {
+    "@language": "en",
+    "@value": "areola tattoo"
+   },
+   {
+    "@language": "en",
+    "@value": "scar camouflage"
+   },
+   {
+    "@language": "en",
+    "@value": "stretch mark camouflage"
+   },
+   {
+    "@language": "en",
+    "@value": "camouflage tattoo"
+   },
+   {
+    "@language": "en",
+    "@value": "skin camouflage"
+   },
+   {
+    "@language": "en",
+    "@value": "vitiligo camouflage"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/30"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "30.06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Paramedical tattooing"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "pmu.paramedical"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

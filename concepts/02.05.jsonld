@@ -1,0 +1,82 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/02.05",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "polish change"
+   },
+   {
+    "@language": "en",
+    "@value": "polish only"
+   },
+   {
+    "@language": "en",
+    "@value": "change of polish"
+   },
+   {
+    "@language": "en",
+    "@value": "gel polish change"
+   },
+   {
+    "@language": "en",
+    "@value": "gel change"
+   },
+   {
+    "@language": "en",
+    "@value": "regular polish change"
+   },
+   {
+    "@language": "en",
+    "@value": "color change hands"
+   },
+   {
+    "@language": "en",
+    "@value": "color change toes"
+   },
+   {
+    "@language": "en",
+    "@value": "polish change hands"
+   },
+   {
+    "@language": "en",
+    "@value": "polish change toes"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "02.05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Polish change"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "nails.polish"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

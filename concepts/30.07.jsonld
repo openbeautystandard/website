@@ -1,0 +1,78 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/30.07",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "tattoo removal"
+   },
+   {
+    "@language": "en",
+    "@value": "laser tattoo removal"
+   },
+   {
+    "@language": "en",
+    "@value": "saline tattoo removal"
+   },
+   {
+    "@language": "en",
+    "@value": "saline removal"
+   },
+   {
+    "@language": "en",
+    "@value": "pmu removal"
+   },
+   {
+    "@language": "en",
+    "@value": "microblading removal"
+   },
+   {
+    "@language": "en",
+    "@value": "tattoo lightening"
+   },
+   {
+    "@language": "en",
+    "@value": "brow tattoo removal"
+   },
+   {
+    "@language": "en",
+    "@value": "tattoo fading"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/30"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "30.07"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Tattoo & PMU removal"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "pmu.removal"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

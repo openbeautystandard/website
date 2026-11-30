@@ -27,7 +27,27 @@
    },
    {
     "@language": "en",
-    "@value": "fade"
+    "@value": "barber cut"
+   },
+   {
+    "@language": "en",
+    "@value": "barber haircut"
+   },
+   {
+    "@language": "en",
+    "@value": "barber"
+   },
+   {
+    "@language": "en",
+    "@value": "barbering"
+   },
+   {
+    "@language": "en",
+    "@value": "gentlemen's cut"
+   },
+   {
+    "@language": "en",
+    "@value": "men's clipper cut"
    }
   ],
   "http://www.w3.org/2004/02/skos/core#broader": [

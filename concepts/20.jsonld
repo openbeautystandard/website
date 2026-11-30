@@ -1,0 +1,110 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/20",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "massage"
+   },
+   {
+    "@language": "en",
+    "@value": "massages"
+   },
+   {
+    "@language": "en",
+    "@value": "bodywork"
+   },
+   {
+    "@language": "en",
+    "@value": "body work"
+   },
+   {
+    "@language": "en",
+    "@value": "custom massage"
+   },
+   {
+    "@language": "en",
+    "@value": "massage therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "therapeutic massage"
+   },
+   {
+    "@language": "en",
+    "@value": "couples massage"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/20.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/20.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/20.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/20.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/20.05"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/20.06"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/20.07"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/20.08"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "20"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Massage & bodywork"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "https://openbeautystandard.org/ns#doneBy": [
+   {
+    "@value": "massage"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facets/level"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "massage"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "category"
+   }
+  ]
+ }
+]

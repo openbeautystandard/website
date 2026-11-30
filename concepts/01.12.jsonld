@@ -1,0 +1,95 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.12",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "shave"
+   },
+   {
+    "@language": "en",
+    "@value": "shaves"
+   },
+   {
+    "@language": "en",
+    "@value": "shaving"
+   },
+   {
+    "@language": "en",
+    "@value": "wet shave"
+   },
+   {
+    "@language": "en",
+    "@value": "razor shave"
+   },
+   {
+    "@language": "en",
+    "@value": "traditional shave"
+   },
+   {
+    "@language": "en",
+    "@value": "royal shave"
+   },
+   {
+    "@language": "en",
+    "@value": "classic shave"
+   },
+   {
+    "@language": "en",
+    "@value": "hot lather shave"
+   },
+   {
+    "@language": "en",
+    "@value": "hot lather"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.12.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.12.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.12"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Shave"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facets/audience"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.shave"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

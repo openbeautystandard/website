@@ -57,7 +57,9 @@ main.wrap { padding-top: 8px; padding-bottom: 96px; }
 .tabs a { color: var(--body); font-size: 0.9rem; padding: 7px 12px; border-radius: 8px; white-space: nowrap; }
 .tabs a:hover { background: var(--soft); color: var(--ink); text-decoration: none; }
 .tabs a[aria-current="page"] { color: var(--ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--accent); border-radius: 0; }
-.gh { margin-left: auto; color: var(--body); font-size: 0.88rem; border: 1px solid var(--rule-strong); border-radius: 8px; padding: 5px 12px; }
+.cta-top { margin-left: auto; background: var(--ink); color: #fff; font-size: 0.86rem; font-weight: 600; border-radius: 8px; padding: 6px 14px; white-space: nowrap; }
+.cta-top:hover { background: #2a2a30; text-decoration: none; }
+.gh { color: var(--body); font-size: 0.88rem; border: 1px solid var(--rule-strong); border-radius: 8px; padding: 5px 12px; }
 .gh:hover { background: var(--soft); text-decoration: none; }
 .menu { display: none; margin-left: auto; position: relative; }
 .menu summary { list-style: none; cursor: pointer; padding: 7px 14px; border: 1px solid var(--rule-strong); border-radius: 8px; font-size: 0.9rem; }
@@ -162,6 +164,10 @@ textarea { font-family: var(--mono); font-size: 0.88rem; line-height: 1.55; }
 .paper .paper-meta td:first-child { color: var(--quiet); width: 12em; }
 .pg label { display: block; font-size: 0.82rem; color: var(--quiet); margin-bottom: 4px; }
 .howto { margin: 16px 0; }
+.presets { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.85rem; color: var(--quiet); }
+.preset { font: inherit; font-size: 0.85rem; border: 1px solid var(--rule-strong); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+.preset:hover { background: var(--soft); }
+.preset.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
 .howto summary { cursor: pointer; }
 .readings td { font-size: 0.86rem; }
 .readings tr.muted td { color: var(--quiet); }
@@ -180,7 +186,7 @@ textarea { font-family: var(--mono); font-size: 0.88rem; line-height: 1.55; }
   .toc { display: none; }
 }
 @media (max-width: 980px) {
-  .tabs, .gh { display: none; }
+  .tabs, .gh, .cta-top { display: none; }
   .menu { display: block; }
   .shell, .shell.has-toc { grid-template-columns: 1fr; }
   .side { display: none; }

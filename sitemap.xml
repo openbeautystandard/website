@@ -10,6 +10,8 @@
 <url><loc>https://openbeautystandard.org/schema/</loc></url>
 <url><loc>https://openbeautystandard.org/conformance/</loc></url>
 <url><loc>https://openbeautystandard.org/license/</loc></url>
+<url><loc>https://openbeautystandard.org/implement/</loc></url>
+<url><loc>https://openbeautystandard.org/integrations/</loc></url>
 <url><loc>https://openbeautystandard.org/about/</loc></url>
 <url><loc>https://openbeautystandard.org/developers/</loc></url>
 <url><loc>https://openbeautystandard.org/governance/</loc></url>
@@ -160,6 +162,7 @@
 <url><loc>https://openbeautystandard.org/concepts/08.04/</loc></url>
 <url><loc>https://openbeautystandard.org/concepts/08.05/</loc></url>
 <url><loc>https://openbeautystandard.org/concepts/08.06/</loc></url>
+<url><loc>https://openbeautystandard.org/codes/chart/</loc></url>
 <url><loc>https://openbeautystandard.org/codes/</loc></url>
 <url><loc>https://openbeautystandard.org/facets/</loc></url>
 <url><loc>https://openbeautystandard.org/expertise/</loc></url>

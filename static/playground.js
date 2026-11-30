@@ -149,6 +149,15 @@
   }
 
   run.addEventListener('click', readMenu);
+  Array.prototype.forEach.call(document.querySelectorAll('button.preset'), function (b) {
+    b.addEventListener('click', function () {
+      var p = (cfg.presets || []).filter(function (x) { return x.id === b.dataset.preset; })[0];
+      if (!p) return;
+      document.getElementById('menu').value = p.menu;
+      Array.prototype.forEach.call(document.querySelectorAll('button.preset'), function (o) { o.classList.toggle('on', o === b); });
+      if (py) readMenu();
+    });
+  });
   jsonBtn.addEventListener('click', function () { jsonOut.hidden = !jsonOut.hidden; jsonBtn.textContent = jsonOut.hidden ? 'Show JSON' : 'Hide JSON'; });
   copyBtn.addEventListener('click', function () {
     if (navigator.clipboard) navigator.clipboard.writeText(jsonOut.textContent).then(function () { state.textContent = 'JSON copied.'; });

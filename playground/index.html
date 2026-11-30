@@ -25,11 +25,12 @@
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/" aria-current="page">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
+    <a class="cta-top" href="/implement/">Implement OBS</a>
     <a class="gh" href="https://github.com/openbeautystandard">GitHub</a>
     <details class="menu">
       <summary aria-label="Menu">Menu</summary>
       <nav aria-label="All pages, small screens" class="menu-panel">
-        <p class="menu-group">Get started</p><a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><p class="menu-group">Specification</p><a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/" aria-current="page">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/about/">About</a><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+        <p class="menu-group">Get started</p><a href="/">Introduction</a><a href="/implement/">Implement OBS</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><a href="/integrations/">Integrations</a><p class="menu-group">Specification</p><a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/codes/chart/">Code chart (printable)</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/" aria-current="page">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/about/">About</a><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
         <p class="menu-group">Elsewhere</p><a href="https://github.com/openbeautystandard">GitHub</a>
       </nav>
     </details>
@@ -39,13 +40,13 @@
   <aside class="side" aria-label="All pages">
     
     <p class="side-title">Get started</p>
-    <a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a>
+    <a href="/">Introduction</a><a href="/implement/">Implement OBS</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><a href="/integrations/">Integrations</a>
     
     <p class="side-title">Specification</p>
     <a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a>
     
     <p class="side-title">Vocabulary</p>
-    <a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
+    <a href="/codes/">Codes</a><a href="/codes/chart/">Code chart (printable)</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
     
     <p class="side-title">Developers</p>
     <a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/" aria-current="page">Playground</a><a href="/downloads/">Downloads</a>
@@ -70,6 +71,7 @@
   </ul>
 </details>
 <form id="pg" class="pg" onsubmit="return false">
+  <p class="presets" role="group" aria-label="Example menus">Examples: <button type="button" class="preset on" data-preset="hair">Hair salon</button><button type="button" class="preset" data-preset="nail">Nail salon</button><button type="button" class="preset" data-preset="lash">Lash and brow studio</button><button type="button" class="preset" data-preset="medspa">Med spa (OBS Aesthetics)</button></p>
   <label for="menu">Menu</label>
   <textarea id="menu" rows="16" spellcheck="false">Color:
 The Sunlit Edit — Partial Highlights, Long Hair  from $185
@@ -96,7 +98,7 @@ Signature Haircut Trio — 3 Visits  $225
 
 Studio Rituals:
 Oxygen Glow Ritual  $110</textarea>
-  <p class="quiet">Pre-filled with Alder &amp; Finch Beauty Studio, an invented salon.</p>
+  <p class="quiet" id="preset-note">Every example menu is invented. Barbering is a reserved domain, not defined in 0.9, so there's no barber example yet.</p>
   <p><button id="run" class="button" type="button" disabled>Loading the reader…</button> <button id="json" class="button ghost" type="button" disabled>Show JSON</button> <button id="copy" class="button ghost" type="button" disabled>Copy JSON</button></p>
 </form>
 <p id="state" class="quiet" aria-live="polite"></p>
@@ -124,7 +126,7 @@ Oxygen Glow Ritual  $110</textarea>
 </footer>
 <script src="/static/nav.js?v=2d4c8e67"></script>
 
-<script>window.OBS_PG = {maxLines: 20, files: [{"path": "/obs/vocabulary.py", "url": "/playground/files/vocabulary.py"}, {"path": "/obs/taxonomy/services.yaml", "url": "/playground/files/services.yaml"}, {"path": "/obs/taxonomy/facets.yaml", "url": "/playground/files/facets.yaml"}, {"path": "/obs/taxonomy/people.yaml", "url": "/playground/files/people.yaml"}, {"path": "/obs/taxonomy/scope.yaml", "url": "/playground/files/scope.yaml"}, {"path": "/obs/taxonomy/codes.yaml", "url": "/playground/files/codes.yaml"}]};</script>
+<script>window.OBS_PG = {maxLines: 20, files: [{"path": "/obs/vocabulary.py", "url": "/playground/files/vocabulary.py"}, {"path": "/obs/taxonomy/services.yaml", "url": "/playground/files/services.yaml"}, {"path": "/obs/taxonomy/facets.yaml", "url": "/playground/files/facets.yaml"}, {"path": "/obs/taxonomy/people.yaml", "url": "/playground/files/people.yaml"}, {"path": "/obs/taxonomy/scope.yaml", "url": "/playground/files/scope.yaml"}, {"path": "/obs/taxonomy/codes.yaml", "url": "/playground/files/codes.yaml"}], presets: [{"id": "hair", "label": "Hair salon", "menu": "Color:\nThe Sunlit Edit \u2014 Partial Highlights, Long Hair  from $185\nThe Blonde Reset \u2014 Full Foil, Long Hair  $260\nLived-In Balayage \u2014 Partial, Medium Hair  $195\nBack to Roots \u2014 Root Touch-Up  $95\n\nHaircuts:\nThe Signature Cut + Blowdry  $85\nLittle Finch \u2014 Kids Cut, 12 \u0026 Under  $40\n\nNails:\nThe Soft Sculpt \u2014 Gel-X Full Set  $95\n\nLashes:\nThe Velvet Volume \u2014 Volume Lash Full Set  $165\nVolume 2 Week Fill  $85\n\nWaxing:\nChin  $18\n\nBeauty Packages:\nSignature Haircut Trio \u2014 3 Visits  $225\n\nStudio Rituals:\nOxygen Glow Ritual  $110"}, {"id": "nail", "label": "Nail salon", "menu": "Manicures:\nClassic Manicure  $30\nGel Manicure  $45\nRussian Manicure  $65\n\nEnhancements:\nGel-X Full Set  $85\nAcrylic Fill  $45\nDip Powder Full Set  $55\nAcrylic Removal  $20\n\nPedicures:\nSpa Pedicure  $60\nGel Pedicure  $55\n\nNail Art:\nNail Art (per nail)  $5"}, {"id": "lash", "label": "Lash and brow studio", "menu": "Lashes:\nClassic Full Set  $150\nHybrid Lash Fill  $75\nVolume Full Set  $190\nLash Lift \u0026 Tint  $95\nLash Removal  $30\n\nBrows:\nBrow Wax  $22\nBrow Lamination  $85\nBrow Tint  $20\nHenna Brows  $40"}, {"id": "medspa", "label": "Med spa (OBS Aesthetics)", "menu": "Injectables:\nBotox  $14 per unit\nLip Filler (1 syringe)  $650\nCheek Filler  from $750\nSculptra  $900\nKybella  $600\n\nSkin:\nHydraFacial  $199\nChemical Peel  $150\nMicroneedling  $325\n\nLaser:\nLaser Hair Removal - Underarms  $99\nIPL Photofacial  $300"}]};</script>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
 <script src="/static/playground.js?v=2d4c8e67"></script>
 

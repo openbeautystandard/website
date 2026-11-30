@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBS code chart 0.9.0 · Open Beauty Standard</title>
+<link rel="canonical" href="https://openbeautystandard.org/codes/chart/">
+
+<style>
+  @page { size: letter landscape; margin: 0.4in; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 9.5px/1.35 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #111113; background: #fff; }
+  .sheet { padding: 24px; max-width: 1400px; margin: 0 auto; }
+  header { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid #111113; padding-bottom: 6px; margin-bottom: 10px; }
+  h1 { font-size: 16px; margin: 0; letter-spacing: -0.01em; }
+  h1 span { font-weight: 400; color: #6b6b74; }
+  .meta { color: #6b6b74; font-size: 9px; text-align: right; }
+  .grid { columns: 4; column-gap: 18px; }
+  .cat { margin: 0 0 8px; }
+  .cat h2 { break-after: avoid; }
+  .row { break-inside: avoid; }
+  .cat h2 { font-size: 11px; margin: 0 0 3px; padding: 3px 6px; background: #f6eff2; color: #6b2e4a; border-radius: 4px; display: flex; justify-content: space-between; }
+  .cat h2 small { font-weight: 500; opacity: 0.8; }
+  .row { display: grid; grid-template-columns: 54px 1fr; gap: 4px; padding: 1px 0; }
+  .row code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9px; color: #6b6b74; }
+  .svc { font-weight: 600; margin-top: 3px; }
+  .svc code { color: #111113; }
+  .tech { padding-left: 8px; }
+  .ranges { break-inside: avoid; border-top: 1px solid #e8e8ec; margin-top: 6px; padding-top: 6px; color: #6b6b74; }
+  footer { border-top: 1px solid #e8e8ec; margin-top: 10px; padding-top: 6px; color: #6b6b74; display: flex; justify-content: space-between; font-size: 8.5px; }
+  .noprint { margin: 0 0 12px; font-size: 13px; }
+  .noprint a { color: #6b2e4a; }
+  @media print { .noprint { display: none; } .sheet { padding: 0; } body { font-size: 8.2px; } .grid { columns: 5; column-gap: 14px; } .row { grid-template-columns: 44px 1fr; } .row code { font-size: 7.8px; } .cat h2 { font-size: 9.5px; } }
+  @media screen and (max-width: 900px) { .grid { columns: 2; } }
+  @media screen and (max-width: 520px) { .grid { columns: 1; } }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <p class="noprint"><a href="/codes/">← OBS Codes</a> · <a href="/downloads/obs-codes-0.9.0.pdf">PDF</a> · <a href="javascript:print()">Print</a></p>
+  <header>
+    <h1>OBS code chart <span>· Open Beauty Standard 0.9.0, public draft</span></h1>
+    <div class="meta">Code = what service. Facets (partial, long, full set, fill, for kids…) say which variant.<br>Codes are permanent; the proposed allocations may change before 1.0.</div>
+  </header>
+  <div class="grid">
+  
+    <section class="cat">
+      <h2><span>01 Hair</span><small>OBS Core</small></h2>
+      
+        <div class="row svc"><code>01.01</code><span>Haircut</span></div>
+        <div class="row tech"><code>01.01.01</code><span>Precision cut</span></div><div class="row tech"><code>01.01.02</code><span>Curly cut</span></div><div class="row tech"><code>01.01.03</code><span>Bob &amp; pixie</span></div><div class="row tech"><code>01.01.04</code><span>Bang trim</span></div><div class="row tech"><code>01.01.05</code><span>Men&#39;s cut</span></div><div class="row tech"><code>01.01.06</code><span>Kids&#39; cut</span></div>
+      
+        <div class="row svc"><code>01.02</code><span>Blowout &amp; styling</span></div>
+        <div class="row tech"><code>01.02.01</code><span>Updo</span></div><div class="row tech"><code>01.02.02</code><span>Waves &amp; curls</span></div>
+      
+        <div class="row svc"><code>01.03</code><span>Bridal hair</span></div>
+        
+      
+        <div class="row svc"><code>01.04</code><span>Hair color</span></div>
+        <div class="row tech"><code>01.04.01</code><span>All-over color</span></div><div class="row tech"><code>01.04.02</code><span>Root touch-up</span></div><div class="row tech"><code>01.04.03</code><span>Root smudge &amp; shadow root</span></div><div class="row tech"><code>01.04.04</code><span>Highlights</span></div><div class="row tech"><code>01.04.05</code><span>Lowlights</span></div><div class="row tech"><code>01.04.06</code><span>Balayage</span></div><div class="row tech"><code>01.04.07</code><span>Lived-in color</span></div><div class="row tech"><code>01.04.08</code><span>Dimensional color</span></div><div class="row tech"><code>01.04.09</code><span>Blonding</span></div><div class="row tech"><code>01.04.10</code><span>Gray coverage &amp; blending</span></div><div class="row tech"><code>01.04.11</code><span>Vivid color</span></div><div class="row tech"><code>01.04.12</code><span>Color correction</span></div><div class="row tech"><code>01.04.13</code><span>Gloss &amp; toner</span></div><div class="row tech"><code>01.04.14</code><span>Clean color</span></div>
+      
+        <div class="row svc"><code>01.05</code><span>Smoothing, perms &amp; relaxers</span></div>
+        <div class="row tech"><code>01.05.01</code><span>Keratin &amp; smoothing</span></div><div class="row tech"><code>01.05.02</code><span>Japanese straightening</span></div><div class="row tech"><code>01.05.03</code><span>Relaxer</span></div><div class="row tech"><code>01.05.04</code><span>Perm</span></div>
+      
+        <div class="row svc"><code>01.06</code><span>Hair treatments</span></div>
+        <div class="row tech"><code>01.06.01</code><span>Deep conditioning</span></div><div class="row tech"><code>01.06.02</code><span>Bond repair</span></div><div class="row tech"><code>01.06.03</code><span>Scalp care &amp; head spa</span></div>
+      
+        <div class="row svc"><code>01.07</code><span>Extensions &amp; wigs</span></div>
+        <div class="row tech"><code>01.07.01</code><span>Tape-in</span></div><div class="row tech"><code>01.07.02</code><span>Hand-tied &amp; beaded rows</span></div><div class="row tech"><code>01.07.03</code><span>K-tip &amp; fusion</span></div><div class="row tech"><code>01.07.04</code><span>I-tip</span></div><div class="row tech"><code>01.07.05</code><span>Sew-in &amp; weave</span></div><div class="row tech"><code>01.07.06</code><span>Wigs &amp; toppers</span></div><div class="row tech"><code>01.07.07</code><span>Clip-ins</span></div>
+      
+        <div class="row svc"><code>01.08</code><span>Braids</span></div>
+        <div class="row tech"><code>01.08.01</code><span>Knotless</span></div><div class="row tech"><code>01.08.02</code><span>Box braids</span></div><div class="row tech"><code>01.08.03</code><span>Stitch braids &amp; cornrows</span></div><div class="row tech"><code>01.08.04</code><span>Fulani</span></div><div class="row tech"><code>01.08.05</code><span>Twists &amp; crochet</span></div>
+      
+        <div class="row svc"><code>01.09</code><span>Locs</span></div>
+        
+      
+        <div class="row svc"><code>01.10</code><span>Natural hair care</span></div>
+        <div class="row tech"><code>01.10.01</code><span>Silk press</span></div>
+      
+    </section>
+  
+    <section class="cat">
+      <h2><span>02 Nails</span><small>OBS Core</small></h2>
+      
+        <div class="row svc"><code>02.01</code><span>Manicure</span></div>
+        <div class="row tech"><code>02.01.01</code><span>Classic manicure</span></div><div class="row tech"><code>02.01.02</code><span>Gel manicure</span></div><div class="row tech"><code>02.01.03</code><span>Russian manicure</span></div><div class="row tech"><code>02.01.04</code><span>Structured &amp; builder gel</span></div>
+      
+        <div class="row svc"><code>02.02</code><span>Pedicure</span></div>
+        <div class="row tech"><code>02.02.01</code><span>Classic pedicure</span></div><div class="row tech"><code>02.02.02</code><span>Gel pedicure</span></div><div class="row tech"><code>02.02.03</code><span>Spa pedicure</span></div>
+      
+        <div class="row svc"><code>02.03</code><span>Nail extensions</span></div>
+        <div class="row tech"><code>02.03.01</code><span>Acrylic</span></div><div class="row tech"><code>02.03.02</code><span>Gel-X</span></div><div class="row tech"><code>02.03.03</code><span>Dip powder</span></div><div class="row tech"><code>02.03.04</code><span>Hard gel &amp; polygel</span></div>
+      
+        <div class="row svc"><code>02.04</code><span>Nail art</span></div>
+        
+      
+    </section>
+  
+    <section class="cat">
+      <h2><span>03 Lashes</span><small>OBS Core</small></h2>
+      
+        <div class="row svc"><code>03.01</code><span>Lash extensions</span></div>
+        <div class="row tech"><code>03.01.01</code><span>Classic</span></div><div class="row tech"><code>03.01.02</code><span>Hybrid</span></div><div class="row tech"><code>03.01.03</code><span>Volume</span></div><div class="row tech"><code>03.01.04</code><span>Mega volume</span></div>
+      
+        <div class="row svc"><code>03.02</code><span>Lash lift</span></div>
+        
+      
+        <div class="row svc"><code>03.03</code><span>Lash tint</span></div>
+        
+      
+    </section>
+  
+    <section class="cat">
+      <h2><span>04 Brows</span><small>OBS Core</small></h2>
+      
+        <div class="row svc"><code>04.01</code><span>Brow shaping</span></div>
+        <div class="row tech"><code>04.01.01</code><span>Brow wax</span></div><div class="row tech"><code>04.01.02</code><span>Brow threading</span></div>
+      
+        <div class="row svc"><code>04.02</code><span>Brow tint &amp; henna</span></div>
+        
+      
+        <div class="row svc"><code>04.03</code><span>Brow lamination</span></div>
+        
+      
+    </section>
+  
+    <section class="cat">
+      <h2><span>05 Hair removal</span><small>OBS Core</small></h2>
+      
+        <div class="row svc"><code>05.01</code><span>Waxing</span></div>
+        
+      
+        <div class="row svc"><code>05.02</code><span>Sugaring</span></div>
+        
+      
+        <div class="row svc"><code>05.03</code><span>Threading</span></div>
+        
+      
+        <div class="row svc"><code>05.04</code><span>Laser hair removal</span></div>
+        
+      
+        <div class="row svc"><code>05.05</code><span>Electrolysis</span></div>
+        
+      
+    </section>
+  
+    <section class="cat">
+      <h2><span>06 Skin &amp; body</span><small>OBS Core</small></h2>
+      
+        <div class="row svc"><code>06.01</code><span>Facial</span></div>
+        <div class="row tech"><code>06.01.01</code><span>HydraFacial</span></div><div class="row tech"><code>06.01.02</code><span>Acne facial</span></div><div class="row tech"><code>06.01.03</code><span>Anti-aging facial</span></div><div class="row tech"><code>06.01.04</code><span>Brightening facial</span></div><div class="row tech"><code>06.01.05</code><span>Back facial</span></div><div class="row tech"><code>06.01.06</code><span>Dermaplaning</span></div><div class="row tech"><code>06.01.07</code><span>Microdermabrasion</span></div><div class="row tech"><code>06.01.08</code><span>Extractions</span></div>
+      
+        <div class="row svc"><code>06.02</code><span>Chemical peel</span></div>
+        
+      
+        <div class="row svc"><code>06.03</code><span>Microneedling</span></div>
+        
+      
+        <div class="row svc"><code>06.04</code><span>LED, microcurrent &amp; high frequency</span></div>
+        
+      
+        <div class="row svc"><code>06.05</code><span>Skin tightening</span></div>
+        
+      
+        <div class="row svc"><code>06.06</code><span>Laser &amp; light</span></div>
+        
+      
+        <div class="row svc"><code>06.07</code><span>Body treatments &amp; contouring</span></div>
+        
+      
+        <div class="row svc"><code>06.08</code><span>Spray tan</span></div>
+        
+      
+    </section>
+  
+    <section class="cat">
+      <h2><span>07 Makeup</span><small>OBS Core</small></h2>
+      
+        <div class="row svc"><code>07.01</code><span>Makeup application</span></div>
+        <div class="row tech"><code>07.01.01</code><span>Airbrush makeup</span></div><div class="row tech"><code>07.01.02</code><span>HD &amp; camera-ready</span></div><div class="row tech"><code>07.01.03</code><span>Special effects</span></div><div class="row tech"><code>07.01.04</code><span>Corrective &amp; camouflage</span></div>
+      
+        <div class="row svc"><code>07.02</code><span>Bridal makeup</span></div>
+        
+      
+        <div class="row svc"><code>07.03</code><span>Makeup lesson</span></div>
+        
+      
+        <div class="row svc"><code>07.04</code><span>Makeup look</span></div>
+        <div class="row tech"><code>07.04.01</code><span>Natural</span></div><div class="row tech"><code>07.04.02</code><span>Soft glam</span></div><div class="row tech"><code>07.04.03</code><span>Full glam</span></div><div class="row tech"><code>07.04.04</code><span>Dewy &amp; glowy</span></div><div class="row tech"><code>07.04.05</code><span>Matte</span></div><div class="row tech"><code>07.04.06</code><span>Bold &amp; creative</span></div>
+      
+    </section>
+  
+    <section class="cat">
+      <h2><span>08 Injectables</span><small>OBS Aesthetics</small></h2>
+      
+        <div class="row svc"><code>08.01</code><span>Botox &amp; wrinkle relaxers</span></div>
+        <div class="row tech"><code>08.01.01</code><span>Dysport</span></div><div class="row tech"><code>08.01.02</code><span>Xeomin</span></div><div class="row tech"><code>08.01.03</code><span>Jeuveau</span></div><div class="row tech"><code>08.01.04</code><span>Daxxify</span></div><div class="row tech"><code>08.01.05</code><span>Lip flip</span></div>
+      
+        <div class="row svc"><code>08.02</code><span>Fillers</span></div>
+        <div class="row tech"><code>08.02.01</code><span>Lip filler</span></div><div class="row tech"><code>08.02.02</code><span>Cheek filler</span></div><div class="row tech"><code>08.02.03</code><span>Chin filler</span></div><div class="row tech"><code>08.02.04</code><span>Jawline filler</span></div><div class="row tech"><code>08.02.05</code><span>Under-eye filler</span></div>
+      
+        <div class="row svc"><code>08.03</code><span>Biostimulators</span></div>
+        <div class="row tech"><code>08.03.01</code><span>Sculptra</span></div><div class="row tech"><code>08.03.02</code><span>Radiesse</span></div>
+      
+        <div class="row svc"><code>08.04</code><span>Skin boosters &amp; PRP</span></div>
+        
+      
+        <div class="row svc"><code>08.05</code><span>Kybella</span></div>
+        
+      
+        <div class="row svc"><code>08.06</code><span>Thread lift</span></div>
+        
+      
+    </section>
+  
+    <section class="cat ranges">
+      <h2><span>Ranges</span><small>proposed</small></h2>
+      <div class="row"><code>01-07</code><span>OBS Core (core)</span></div><div class="row"><code>08-19</code><span>OBS Aesthetics (official extension)</span></div><div class="row"><code>20-29</code><span>OBS Wellness (reserved)</span></div><div class="row"><code>30-89</code><span>Future industry categories (reserved)</span></div><div class="row"><code>90-99</code><span>Special-purpose use (reserved)</span></div>
+    </section>
+  </div>
+  <footer><span>openbeautystandard.org/codes · registry 0.9.0 · ontology d5836a549d02</span><span>An open industry initiative founded and maintained by Revelle LLC · support@hellorevelle.com</span></footer>
+</div>
+</body>
+</html>

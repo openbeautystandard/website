@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Implement OBS · Open Beauty Standard</title>
+<meta name="description" content="The Open Beauty Standard (OBS) is an open ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
+<link rel="canonical" href="https://openbeautystandard.org/implement/">
+
+<meta property="og:title" content="Implement OBS">
+<meta property="og:description" content="An open ontology for describing, discovering and comparing beauty services.">
+<meta property="og:url" content="https://openbeautystandard.org/implement/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/static/obs.css?v=2d4c8e67">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" aria-hidden="true"><span>Beta</span></div>
+<header class="top">
+  <div class="top-row">
+    <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <nav aria-label="Sections" class="tabs">
+      <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
+    </nav>
+    <a class="cta-top" href="/implement/">Implement OBS</a>
+    <a class="gh" href="https://github.com/openbeautystandard">GitHub</a>
+    <details class="menu">
+      <summary aria-label="Menu">Menu</summary>
+      <nav aria-label="All pages, small screens" class="menu-panel">
+        <p class="menu-group">Get started</p><a href="/">Introduction</a><a href="/implement/" aria-current="page">Implement OBS</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><a href="/integrations/">Integrations</a><p class="menu-group">Specification</p><a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/codes/chart/">Code chart (printable)</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/about/">About</a><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+        <p class="menu-group">Elsewhere</p><a href="https://github.com/openbeautystandard">GitHub</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<div class="shell has-toc">
+  <aside class="side" aria-label="All pages">
+    
+    <p class="side-title">Get started</p>
+    <a href="/">Introduction</a><a href="/implement/" aria-current="page">Implement OBS</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><a href="/integrations/">Integrations</a>
+    
+    <p class="side-title">Specification</p>
+    <a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a>
+    
+    <p class="side-title">Vocabulary</p>
+    <a href="/codes/">Codes</a><a href="/codes/chart/">Code chart (printable)</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
+    
+    <p class="side-title">Developers</p>
+    <a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a>
+    
+    <p class="side-title">Releases</p>
+    <a href="/releases/">Releases</a><a href="/changelog/">Changelog</a>
+    
+    <p class="side-title">Community</p>
+    <a href="/about/">About</a><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+    
+  </aside>
+  <main id="main" class="content">
+  
+<article class="doc">
+
+<h1 id="implement-obs">Implement OBS</h1>
+<p><strong>Keep your service names, your IDs and your booking system. Add one OBS code to each service.</strong> That is
+the whole first step, and it already makes your services readable the same way by every AI assistant,
+directory and partner that speaks OBS.</p>
+<h2 id="the-adoption-path">The adoption path</h2>
+<p>Each step is useful on its own; the <a href="/conformance/">conformance levels</a> follow the same order.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What you add</th>
+<th>Level</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Map</td>
+<td>An OBS code beside each service you already have: your "Signature Sun-Kissed Balayage" keeps its name and ID, and gains <code>01.04.06</code></td>
+<td>Level 1, identification</td>
+</tr>
+<tr>
+<td>2. Describe</td>
+<td>The facets your data already holds (partial or full, length, full set or fill, who it's for) and how each price is set</td>
+<td>Level 2, structured services</td>
+</tr>
+<tr>
+<td>3. Back it up</td>
+<td>Where each service came from (your own API is enough) and the price group OBS defines</td>
+<td>Level 3, evidence and pricing</td>
+</tr>
+<tr>
+<td>4. Answer agents</td>
+<td>The OBS search request and response, over your API or MCP</td>
+<td>Level 4, agent interoperability</td>
+</tr>
+</tbody>
+</table>
+<h2 id="step-1-in-practice">Step 1, in practice</h2>
+<p>Your record, unchanged, with one field added:</p>
+<pre><code class="language-json">{&quot;service_id&quot;: &quot;svc_728192&quot;,
+ &quot;name&quot;: &quot;Signature Sun-Kissed Balayage&quot;,
+ &quot;price&quot;: 185,
+ &quot;obs_code&quot;: &quot;01.04.06&quot;}
+</code></pre>
+<p>Find codes in the <a href="/codes/chart/">code chart</a> (also as a <a href="/downloads/obs-codes-0.9.0.pdf">PDF</a>) or the
+<a href="/codes/">code lookup</a>; <a href="/downloads/">download the registry</a> as CSV, JSON or YAML to map in bulk; or paste a
+menu into the <a href="/playground/">playground</a> to see what the reference reader suggests. Codes never change once
+OBS 1.0 is released, so a mapping you make keeps its meaning.</p>
+<h2 id="then">Then</h2>
+<ul>
+<li>Exchange services in the <a href="/schema/">OBS Schema</a> and answer searches with the
+  <a href="/specification/agent/">agent specification</a>; the <a href="/developers/mcp/">MCP binding</a> is optional.</li>
+<li>Run the <a href="/conformance/">conformance tests</a> and publish your self-test report.</li>
+<li>Tell us: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a>. We'll list you on
+  <a href="/integrations/">Integrations</a>, and help with mappings while OBS is in public draft.</li>
+</ul>
+</article>
+
+  </main>
+  
+  <nav class="toc" aria-label="On this page">
+    <p class="side-title">On this page</p>
+    <a href="#the-adoption-path" class="lvl-2">The adoption path</a><a href="#step-1-in-practice" class="lvl-2">Step 1, in practice</a><a href="#then" class="lvl-2">Then</a>
+  </nav>
+  
+</div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">OBS <span>Open Beauty Standard</span></p>
+      <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
+      <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
+      <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
+      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 2d4c8e67</p>
+    </div>
+    <nav aria-label="Footer" class="foot-links">
+      <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
+      <a href="/about/">About</a><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/privacy/">Privacy</a><a href="https://github.com/openbeautystandard">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script src="/static/nav.js?v=2d4c8e67"></script>
+
+</body>
+</html>

@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/specification/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=a27a3728">
+<link rel="stylesheet" href="/static/obs.css?v=33bb2a75">
 
 </head>
 <body>
@@ -62,11 +62,11 @@
 <article class="doc">
 <p class="kicker">OBS 0.9.0 · draft</p>
 <h1 id="open-beauty-standard-obs-core-09-public-draft-for-comment">Open Beauty Standard (OBS) Core 0.9, public draft for comment</h1>
-<p><strong>Status: 0.9, a public draft for comment; not approved, not yet published.</strong> 30 November 2026. The path: 0.9
+<p><strong>Status: 0.9, a public draft for comment (beta); not approved.</strong> 30 November 2026. The path: 0.9
 (this draft, for comment), 0.9.1 (external feedback taken in), 1.0 (stable vocabulary, codes, schemas and
-tests; codes frozen), 1.1 (more coverage and platform mappings), 2.0 (major revisions from real use). Written from REVELLE's ontology files
-(<code>reference/taxonomy/*.yaml</code>, with the code registry <code>codes.yaml</code>) and reference reader
-(<code>app/models/vocabulary.py</code>), ontology version <code>d5836a549d02</code>. Companion parts: <a href="/specification/agent/">agent.md</a> (search
+tests; codes frozen), 1.1 (more coverage and platform mappings), 2.0 (major revisions from real use). Written from the vocabulary files (<code>vocabulary/*.yaml</code> in
+<a href="https://github.com/openbeautystandard/obs">openbeautystandard/obs</a>, with the code registry <code>codes.yaml</code>) and
+the reference reader (<code>reader/vocabulary.py</code>), ontology version <code>d5836a549d02</code>. Companion parts: <a href="/specification/agent/">agent.md</a> (search
 and the MCP binding), <a href="/conformance/">conformance.md</a> (levels and tests), <code>schema/</code> (OBS Schema). Where this draft and the code disagree, the code is what runs today and
 the disagreement is an issue in <a href="/specification/issues/">ISSUES.md</a>. Nothing here is final until the issues marked
 "before 1.0" are decided and the release is approved.</p>
@@ -490,7 +490,7 @@ when it was read, explicit or inferred, how strong) is not yet specified (issue 
 <h2 id="9-formats">9. Formats</h2>
 <p>Each release is published from the YAML source as SKOS in Turtle and JSON-LD, and as YAML and JSON, with
 SHA-256 checksums and a manifest naming the release, the ontology version and the source commit
-(<code>obs/scripts/build_exports.py</code>). Exports MUST NOT be edited by hand.</p>
+(<code>scripts/build_exports.py</code>). Exports MUST NOT be edited by hand.</p>
 <p><strong>schema.org.</strong> A menu line SHOULD be published as an <code>Offer</code> whose <code>itemOffered</code> is a <code>Service</code> with
 <code>serviceType</code> = the concept's label, <code>additionalType</code> = the concept's address, and <code>category</code> = the facet
 values' addresses (proposed, issue OBS-9). A <code>from</code> price is a <code>minPrice</code>; a per-unit price a
@@ -542,7 +542,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
       <p class="foot-mark">OBS <span>Open Beauty Standard</span></p>
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from a27a3728</p>
+      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 33bb2a75</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -550,7 +550,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=a27a3728"></script>
+<script src="/static/nav.js?v=33bb2a75"></script>
 
 </body>
 </html>

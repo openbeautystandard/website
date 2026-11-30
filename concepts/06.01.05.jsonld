@@ -49,6 +49,11 @@
    {
     "@value": "technique"
    }
+  ],
+  "https://openbeautystandard.org/ns#usualValue": [
+   {
+    "@id": "https://openbeautystandard.org/facets/area/back"
+   }
   ]
  }
 ]

@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/specification/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=57dff92a">
+<link rel="stylesheet" href="/static/obs.css?v=5b4f8613">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.5: public draft for comment">v0.9.5 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.6: public draft for comment">v0.9.6 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/" aria-current="page">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -61,7 +61,7 @@
   <main id="main" class="content">
   
 <article class="doc">
-<p class="kicker">OBS 0.9.5 · draft</p>
+<p class="kicker">OBS 0.9.6 · draft</p>
 <h1 id="open-beauty-standard-obs-core-09-public-draft-for-comment">Open Beauty Standard (OBS) Core 0.9, public draft for comment</h1>
 <p><strong>Status: 0.9, a public draft for comment (beta); not approved.</strong> 30 November 2026. The path: 0.9
 (this draft, for comment), 0.9.1 (external feedback taken in), 1.0 (stable vocabulary, codes, schemas and
@@ -338,6 +338,10 @@ for a professional to pick; a reader MUST NOT assign them from menu text.</p>
 <td>which facets matter for this concept's price comparison (section 6).</td>
 </tr>
 <tr>
+<td><code>usualValue</code></td>
+<td>the value of a facet a concept has unless the line says another: a facial is on the face, so "Face Firming Facial" is area unstated and compared with facials, while "Belly Facial" (area chest) is its own price group (OBS-36).</td>
+</tr>
+<tr>
 <td><code>doneBy</code></td>
 <td>the professions that do a category's services (informative).</td>
 </tr>
@@ -521,7 +525,8 @@ SHA-256 checksums and a manifest naming the release, the ontology version and th
 (<code>scripts/build_exports.py</code>). Exports MUST NOT be edited by hand. The RDF exports are also an OWL ontology
 (<code>https://openbeautystandard.org/ns</code>): OBS's own terms are declared there with a label, a meaning, a domain and
 a range: <code>obs:mayInclude</code> (what a service may include), <code>obs:hasFacet</code> (the facets that mean something for a
-service and its narrower concepts), <code>obs:default</code> (a facet's default value), <code>obs:notWith</code>, <code>obs:doneBy</code>,
+service and its narrower concepts), <code>obs:usualValue</code> (the value a concept has unless a line says another),
+<code>obs:default</code> (a facet's default value), <code>obs:notWith</code>, <code>obs:doneBy</code>,
 <code>obs:readFromMenus</code>, <code>obs:key</code>, <code>obs:level</code> and the <code>obs:Code</code> datatype.</p>
 <p><strong>schema.org</strong> (informative, OBS-9). A menu line MAY be published as an <code>Offer</code> whose <code>itemOffered</code> is a <code>Service</code> with
 <code>serviceType</code> = the concept's label, <code>additionalType</code> = the concept's address, and <code>category</code> = the facet
@@ -592,8 +597,8 @@ Before 1.0, an external review group (working professionals across disciplines, 
 engineers, standards and AI-integration specialists) reviews the draft; its feedback, the decisions and what
 stays open are published in the repository. Every concept gets a normative definition before 1.0.
 Proposals are public; changes in meaning are reviewed by beauty professionals as well as engineers and
-decided with a public reason. Licences are proposed in <a href="/license/">../LICENSING.md</a>, subject to legal
-review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabulary and documentation.</p>
+decided with a public reason. Licences (<a href="/license/">../LICENSING.md</a>): Apache 2.0 for this
+specification and the code, CC BY 4.0 for the vocabulary and documentation.</p>
 </article>
 
   </main>
@@ -611,7 +616,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.5 · public draft for comment · ontology 892d853b382d · built from 57dff92a</p>
+      <p class="quiet small">OBS 0.9.6 · public draft for comment · ontology 7a9533f3fec8 · built from 5b4f8613</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -619,7 +624,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=57dff92a"></script>
+<script src="/static/nav.js?v=5b4f8613"></script>
 
 </body>
 </html>

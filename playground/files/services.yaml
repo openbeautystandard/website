@@ -1528,6 +1528,9 @@
     - photo facial
     facets:
     - audience
+    - area
+    usual:
+      area: face
     includes:
     - skin.devices
     - skin.facial.extractions
@@ -1583,6 +1586,8 @@
     - key: skin.facial.back
       label: Back facial
       slug: back-facials
+      usual:
+        area: back
       words:
       - back facial
       - backcial

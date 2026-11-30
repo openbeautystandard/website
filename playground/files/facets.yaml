@@ -343,8 +343,9 @@ length:
 area:
   label: Area
   default: unstated
-  about: For waxing, laser, microneedling, injectables and body treatments. A line
-    naming only an area ("Chin", "Full Legs") takes its service from its menu section.
+  about: For waxing, laser, microneedling, injectables, facials (a back facial is
+    a facial, area back) and body treatments. A line naming only an area ("Chin",
+    "Full Legs") takes its service from its menu section.
   values:
     unstated:
       label: ''

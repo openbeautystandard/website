@@ -79,6 +79,7 @@ class Term:
     includes: tuple[str, ...] = ()  # services a line of this one comes with (a haircut is styled): not a combination
     was: dict[str, tuple[str, ...]] = field(default_factory=dict)
     code: str = ''                  # OBS code (codes.yaml): '01.04.06'; '' for expertise, occasions, facts
+    usual: dict[str, str] = field(default_factory=dict)   # a facet's value it has unless said (a facial: area face)
 
     @property
     def category(self) -> str:
@@ -221,7 +222,7 @@ def load(directory: str | Path) -> Taxonomy:
                 words=tuple(row.get('words') or ()), not_with=tuple(row.get('not_with') or ()),
                 facets=tuple(row.get('facets') or ()), trades=tuple(row.get('trades') or ()),
                 kinds=tuple(row.get('kinds') or ()), read=row.get('read', True), was=was_of(row),
-                includes=tuple(row.get('includes') or ()))
+                includes=tuple(row.get('includes') or ()), usual=dict(row.get('usual') or {}))
             walk(row.get('children') or [], row['key'], depth + 1)
 
     walk(services, None, 0)
@@ -555,6 +556,13 @@ def classify_line(name: str, section: Optional[str] = None, description: Optiona
             and not any('area' in tax.facets_for(k) for k in out.services)):
         out.area = 'unstated'
         out.evidence = [e for e in out.evidence if not e.startswith('area:')]
+    # A facet's usual value says nothing ("Face Firming Facial" is a facial, as "Back Facial" isn't) (OBS-36)
+    for f in ('area',):
+        val = getattr(out, f)
+        if out.services and val != tax.facets[f].default and all(
+                any(tax.terms[a].usual.get(f) == val for a in tax.lineage(k)) for k in out.services):
+            setattr(out, f, tax.facets[f].default)
+            out.evidence = [e for e in out.evidence if not e.startswith(f'{f}:')]
     out.evidence += [m.words for m in service_matches if m.keys and set(m.keys) & set(out.services)] or (
         [f'section:{section}'] if out.via == 'section' else [])
     if len(out.services) > 1 and out.line == 'service':

@@ -7,7 +7,7 @@
  "kind": "self-test, not a certification",
  "passed": true,
  "counts": {
-  "tests": 65,
+  "tests": 67,
   "failed": 0,
   "warnings": 0
  },
@@ -235,6 +235,16 @@
   {
    "level": 2,
    "id": "R-removal-under-manicures",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-facial-usual-area",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-facial-other-area",
    "passed": true
   },
   {

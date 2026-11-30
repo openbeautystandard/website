@@ -2,7 +2,7 @@
  "obs": "0.9.0",
  "status": "draft, not approved",
  "ontology": "d5836a549d02",
- "source_commit": "d1a9670b",
+ "source_commit": "a75f8ec4",
  "licence": {
   "vocabulary": "CC-BY-4.0"
  },
@@ -23,7 +23,7 @@
   },
   {
    "path": "obs.jsonld",
-   "sha256": "863fe7fce084cad87d19fe17b517c3604823723093ef18a293ba2ccd1e50510f",
+   "sha256": "ca4ebd29e3a7f752a9a24cfd24f1d9c221a21a91b0e52b2f6be442ec6c3fa9eb",
    "bytes": 366495
   },
   {

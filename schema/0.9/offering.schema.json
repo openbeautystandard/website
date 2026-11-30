@@ -4,15 +4,10 @@
  "title": "OBS offering",
  "description": "One menu line, kept as written, with its OBS reading.",
  "type": "object",
- "additionalProperties": false,
  "required": [
-  "obs_version",
   "provider_id",
   "offering_id",
-  "original_label",
-  "classification",
-  "facets",
-  "evidence"
+  "original_label"
  ],
  "properties": {
   "obs_version": {
@@ -38,7 +33,6 @@
   },
   "classification": {
    "type": "object",
-   "additionalProperties": false,
    "required": [
     "status"
    ],
@@ -94,7 +88,6 @@
   },
   "duration": {
    "type": "object",
-   "additionalProperties": false,
    "properties": {
     "minutes": {
      "type": "integer",
@@ -153,7 +146,6 @@
   },
   "evidence": {
    "type": "array",
-   "minItems": 1,
    "items": {
     "$ref": "common.schema.json#/$defs/evidence"
    }

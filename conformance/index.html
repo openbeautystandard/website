@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/conformance/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=2d4c8e67">
+<link rel="stylesheet" href="/static/obs.css?v=00be382b">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.1: public draft for comment">v0.9.1 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -61,14 +61,15 @@
   <main id="main" class="content">
   
 <article class="doc">
-<p class="kicker">OBS 0.9.0 · draft</p>
+<p class="kicker">OBS 0.9.1 · draft</p>
 <h1 id="obs-conformance-09-public-draft">OBS Conformance 0.9, public draft</h1>
-<p><strong>Status: draft, not approved, 30 November 2026.</strong> Profiles, their requirements and their tests. The test
-runner is <code>conformance/run.py</code>; its fixtures are invented data. A passing run is a <strong>self-test</strong>: there is no
-certification program and no "OBS certified" mark. Any future mark needs a published usage policy and
-trademark clearance first.</p>
-<h2 id="profiles">Profiles</h2>
-<p>Cumulative: each level includes the ones below. Identifiers: <code>obs-0.9-l1</code> ... <code>obs-0.9-l4</code>. Levels apply per
+<p><strong>Status: public draft for comment (0.9), 30 November 2026.</strong> A <strong>self-check, not a gate</strong>: the runner
+(<code>conformance/run.py</code>, invented fixtures) tells an implementation what it supports and where it differs from
+OBS, so it can say so plainly. Supporting level 1 alone, attaching codes to services, is already useful. There
+is no certification and no "OBS certified" mark; a future mark would need a published policy and trademark
+clearance first.</p>
+<h2 id="what-it-reports">What it reports</h2>
+<p>Four levels, each building on the one below; implement as far as is useful. Identifiers: <code>obs-0.9-l1</code> ... <code>obs-0.9-l4</code>. Levels apply per
 module: an implementation of OBS Core and the Aesthetics extension declares both
 (<code>{"obs_core": "0.9.0", "extensions": {"aesthetics": "0.1.0"}}</code>) and passes each one's tests at the level it
 claims. A platform that doesn't declare an extension is never tested on its codes.</p>
@@ -159,7 +160,7 @@ maps its services by hand doesn't need a reader at all.</p>
 <tr>
 <td><code>L4-search-*</code></td>
 <td>4</td>
-<td>each case in <code>fixtures/search.yaml</code> gives exactly the expected offerings and statuses, or the expected error</td>
+<td>each case in <code>fixtures/search.yaml</code> gives the expected offerings with their relation (and fit), the expected notes, or, for a request with no usable code, an error; tolerance cases check that unknown codes, versions, facets and fields are answered, not refused</td>
 </tr>
 <tr>
 <td><code>L4-mcp-binding</code></td>
@@ -178,14 +179,14 @@ endpoint). It may then say, for example, "Self-tested against OBS 0.9 Level 3, r
 conformance run with the reference implementation runs too; a change that breaks a fixture is a change in
 behaviour and goes in the release notes.</p>
 <h2 id="the-reference-implementations-self-test">The reference implementation's self-test</h2>
-<p>OBS reference implementation, profile <code>obs-0.9-l4</code>, registry 0.9.0, run 2026-11-30: <strong>pass</strong>, 57 tests, 0 failed, 0 warnings. A self-test, not a certification. <a href="/conformance/reference-self-test.json">The report</a>.</p>
+<p>OBS reference implementation, profile <code>obs-0.9-l4</code>, registry 0.9.0, run 2026-11-30: <strong>pass</strong>, 59 tests, 0 failed, 0 warnings. A self-test, not a certification. <a href="/conformance/reference-self-test.json">The report</a>.</p>
 </article>
 
   </main>
   
   <nav class="toc" aria-label="On this page">
     <p class="side-title">On this page</p>
-    <a href="#profiles" class="lvl-2">Profiles</a><a href="#the-tests-runpy" class="lvl-2">The tests (run.py)</a><a href="#a-compatibility-statement" class="lvl-2">A compatibility statement</a><a href="#continuous-integration" class="lvl-2">Continuous integration</a><a href="#the-reference-implementations-self-test" class="lvl-2">The reference implementation&#39;s self-test</a>
+    <a href="#what-it-reports" class="lvl-2">What it reports</a><a href="#the-tests-runpy" class="lvl-2">The tests (run.py)</a><a href="#a-compatibility-statement" class="lvl-2">A compatibility statement</a><a href="#continuous-integration" class="lvl-2">Continuous integration</a><a href="#the-reference-implementations-self-test" class="lvl-2">The reference implementation&#39;s self-test</a>
   </nav>
   
 </div>
@@ -196,7 +197,7 @@ behaviour and goes in the release notes.</p>
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 2d4c8e67</p>
+      <p class="quiet small">OBS 0.9.1 · public draft for comment · ontology d5836a549d02 · built from 00be382b</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -204,7 +205,7 @@ behaviour and goes in the release notes.</p>
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=2d4c8e67"></script>
+<script src="/static/nav.js?v=00be382b"></script>
 
 </body>
 </html>

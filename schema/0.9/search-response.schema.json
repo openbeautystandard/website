@@ -3,10 +3,7 @@
  "$id": "https://openbeautystandard.org/schema/0.9/search-response.schema.json",
  "title": "OBS search response",
  "type": "object",
- "additionalProperties": false,
- "required": [
-  "obs_version"
- ],
+ "required": [],
  "properties": {
   "obs_version": {
    "$ref": "common.schema.json#/$defs/obs_version"
@@ -20,6 +17,27 @@
     "$ref": "result.schema.json"
    },
    "description": "each an offering plus match_status and match_notes"
+  },
+  "answered_as": {
+   "oneOf": [
+    {
+     "$ref": "common.schema.json#/$defs/code"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "description": "the code the search used (a retired or unknown code answers as its replacement or nearest known parent)"
+  },
+  "expand": {
+   "type": "string"
+  },
+  "notes": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "what was ignored, assumed or answered differently"
   },
   "unsupported_facets": {
    "type": "array",

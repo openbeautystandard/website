@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/specification/agent/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=2d4c8e67">
+<link rel="stylesheet" href="/static/obs.css?v=00be382b">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.1: public draft for comment">v0.9.1 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/" aria-current="page">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -61,125 +61,116 @@
   <main id="main" class="content">
   
 <article class="doc">
-<p class="kicker">OBS 0.9.0 · draft</p>
+<p class="kicker">OBS 0.9.1 · draft</p>
 <h1 id="obs-agent-interoperability-09-public-draft">OBS Agent Interoperability 0.9, public draft</h1>
-<p><strong>Status: draft, not approved, 30 November 2026.</strong> Part of the Open Beauty Standard (OBS) 0.9. The schemas are
-in <code>schema/</code> (OBS Schema); the reference implementation is <code>reference/obs_reference.py</code>; the tests are
-<code>conformance/</code> (Level 4). Examples use invented providers.</p>
+<p><strong>Status: public draft for comment (0.9), 30 November 2026.</strong> Part of the Open Beauty Standard (OBS) 0.9. The schemas are
+in <code>schema/</code> (OBS Schema); the reference implementation is <code>reference/obs_reference.py</code>; the self-check is
+<code>conformance/</code>. Examples use invented providers.</p>
 <p>MCP standardises how AI assistants talk to tools. OBS proposes a shared language for <strong>what</strong> those tools say
 when they search for beauty services: an assistant could send one structured query to several providers and
 compare their answers with the same meaning. OBS doesn't depend on MCP; the same contract works over an
 ordinary HTTP API, in structured web data or in a batch export. Adoption is voluntary: no platform has adopted
-it, and no AI platform requires it. An assistant platform might one day choose to ask beauty-service tools for
-OBS conformance; that is an opportunity the standard is built for, not a prediction.</p>
-<h2 id="1-search-request">1. Search request</h2>
-<p><code>search-request.schema.json</code>. Required: <code>obs_version</code> (<code>"0.9"</code>) and <code>service_code</code>.</p>
-<pre><code class="language-json">{&quot;obs_version&quot;: &quot;0.9&quot;, &quot;service_code&quot;: &quot;01.04.06&quot;, &quot;include_descendants&quot;: false,
+it, and no AI platform requires it. </p>
+<h2 id="1-tolerant-by-design">1. Tolerant by design</h2>
+<p>The contract is relaxed on purpose, so that old and new software keep talking as OBS grows:</p>
+<ul>
+<li><strong>Ignore what you don't know.</strong> A field, facet, value or relation a receiver doesn't recognise is skipped,
+  never refused, in requests and in responses. New releases only add; nothing is renamed or removed.</li>
+<li><strong>Versions are labels, not gates.</strong> <code>obs_version</code> is optional. A server answers any version as best it
+  can and says which version it speaks; a client reads any response the same way.</li>
+<li><strong>Degrade, don't fail.</strong> A retired code answers as its replacement; a code the server doesn't know answers
+  as its nearest known parent (<code>01.04.99</code> as <code>01.04</code>); an unknown facet value is ignored. Each is said in
+  <code>notes</code>. The only error is a request with no usable <code>service_code</code>.</li>
+<li><strong>One firm rule:</strong> a code never changes meaning. That is what makes everything else safe to relax.</li>
+</ul>
+<h2 id="2-search-request">2. Search request</h2>
+<p><code>search-request.schema.json</code>. Only <code>service_code</code> is required.</p>
+<pre><code class="language-json">{&quot;obs_version&quot;: &quot;0.9&quot;, &quot;service_code&quot;: &quot;01.04.06&quot;, &quot;expand&quot;: &quot;nearby&quot;,
  &quot;facets&quot;: {&quot;extent&quot;: &quot;partial&quot;, &quot;length&quot;: &quot;long&quot;},
  &quot;location&quot;: {&quot;query&quot;: &quot;New York, NY, US&quot;},
  &quot;price&quot;: {&quot;max&quot;: 250, &quot;currency&quot;: &quot;USD&quot;, &quot;basis&quot;: &quot;fixed&quot;}}
 </code></pre>
 <ul>
-<li><code>include_descendants</code>: also match concepts under the code, by the registry's relationships (never by
-  prefix). Default false.</li>
-<li><code>facets</code>: the values asked for. A facet not asked for is not a filter. A facet the concept doesn't have is
-  ignored and returned in <code>unsupported_facets</code>.</li>
+<li><code>expand</code>: how far around the asked service to look. <code>exact</code>; <code>narrower</code> (and what's under it);
+  <code>nearby</code>, the default (also the level above and the same family); <code>category</code> (anything in the category).</li>
+<li><code>facets</code>: the variant asked for. A facet not asked for is not a filter: a search for haircuts returns men's,
+  women's and kids' cuts alike; an agent that wants adults' cuts asks <code>audience: any</code>.</li>
 <li><code>location</code>: passed to the provider, which decides distance; OBS doesn't define geography.</li>
-<li><code>price</code>: <code>max</code> in <code>currency</code> (ISO 4217; no conversion is implied), on <code>basis</code> (default <code>fixed</code>).</li>
-<li><code>include_uncertain</code> (default true) and <code>page</code> (<code>size</code> up to 100, opaque <code>cursor</code>).</li>
+<li><code>price</code>: <code>max</code> in <code>currency</code> (ISO 4217; no conversion is implied), on <code>basis</code> (default <code>fixed</code>). A price limit
+  is one visit's price unless the request asks for another kind of line (<code>line: package</code>).</li>
+<li><code>include_uncertain</code> (default true) and <code>page</code> (<code>size</code>, an opaque <code>cursor</code>). 0.9.0's <code>include_descendants</code>
+  still works (true reads as <code>expand: narrower</code>, false as <code>exact</code>).</li>
 </ul>
-<h2 id="2-matching">2. Matching</h2>
-<p>Each offering (an <code>offering.schema.json</code> object) is matched in this order; the first that applies decides.</p>
+<h2 id="3-results-related-services-labelled">3. Results: related services, labelled</h2>
+<p>A menu is a sample of what someone does, not the full list. A salon that lists Color correction but not Vivid
+color may well do vivid color, and what it does list is evidence. So a search returns the asked service and the
+services around it, each labelled with how it relates; <strong>the client decides what to show</strong>.</p>
 <table>
 <thead>
 <tr>
-<th>Result</th>
-<th>When</th>
+<th><code>relation</code></th>
+<th>The offered service, compared with the one asked for</th>
+<th>Asked: Vivid color <code>01.04.11</code></th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>not returned</td>
-<td>not placed (unclassified, reserved domain, out of scope); another code (or not under it when descendants are asked); a facet that contradicts the request; with a price limit: a price over <code>max</code>, in another currency, or not one visit's (per unit, hourly, on request; a package unless the request asks for <code>line: package</code>)</td>
-</tr>
 <tr>
 <td><code>exact</code></td>
-<td>the code itself (or a provider extension under it); every asked facet stated and equal; a price on the asked basis within <code>max</code></td>
+<td>the same concept</td>
+<td>Vivid color</td>
 </tr>
 <tr>
-<td><code>descendant</code></td>
-<td>as exact, for a concept under the asked code</td>
+<td><code>narrower</code></td>
+<td>a kind of it</td>
+<td>(a technique under it)</td>
 </tr>
 <tr>
-<td><code>uncertain</code></td>
-<td>nothing contradicts the request, but something it asks isn't known: a facet the line doesn't state, a price on another basis (a starting price when a set price was asked, or an unstated basis) at or under <code>max</code>, no price at all</td>
+<td><code>broader</code></td>
+<td>the level above it: a general line that may cover it</td>
+<td>a "Hair color" line, <code>01.04</code></td>
+</tr>
+<tr>
+<td><code>sibling</code></td>
+<td>the same family</td>
+<td>Color correction <code>01.04.12</code>, Balayage <code>01.04.06</code></td>
+</tr>
+<tr>
+<td><code>same_category</code></td>
+<td>elsewhere in the same category</td>
+<td>Haircut <code>01.01</code></td>
 </tr>
 </tbody>
 </table>
-<p>OBS is neutral about who and what is searched for: <strong>a facet the request doesn't ask is not a filter.</strong> A
-search for haircuts returns men's, women's and kids' cuts alike; an agent that wants adults' cuts asks
-<code>audience: any</code>, one that wants single visits asks <code>line: service</code>.</p>
-<p>An unknown facet value is never a wildcard: "Signature Sun-Kissed Balayage, from $185" doesn't say partial or
-long, so for a partial long-hair request under $250 it is uncertain, not exact. A full short-hair balayage at
-$245 contradicts the request and isn't returned.</p>
-<p>Results are ordered exact, descendant, uncertain; then by price. Each carries <code>match_status</code> and
-<code>match_notes</code> (what was unknown or assumed). A response says <code>"availability": "not_included"</code>: an offering is
-what a menu says, not an open appointment. Live availability, booking and payment are separate and out of
-scope; a provider returns availability only from its own booking system.</p>
-<h2 id="3-response">3. Response</h2>
-<p><code>search-response.schema.json</code>: <code>obs_version</code>, <code>registry_release</code>, <code>results</code>, <code>unsupported_facets</code>,
-<code>next_cursor</code>, <code>availability</code>; or <code>error</code>.</p>
-<pre><code class="language-json">{&quot;obs_version&quot;: &quot;0.9&quot;, &quot;registry_release&quot;: &quot;0.9.0&quot;,
- &quot;results&quot;: [{&quot;provider_id&quot;: &quot;juniper-row.example&quot;, &quot;offering_id&quot;: &quot;j1&quot;,
-   &quot;original_label&quot;: &quot;Partial Balayage – Long Hair&quot;, &quot;service_code&quot;: &quot;01.04.06&quot;,
-   &quot;concept_uri&quot;: &quot;https://openbeautystandard.org/concepts/01.04.06&quot;,
-   &quot;classification&quot;: {&quot;status&quot;: &quot;placed&quot;, &quot;via&quot;: &quot;line&quot;},
-   &quot;facets&quot;: {&quot;extent&quot;: &quot;partial&quot;, &quot;length&quot;: &quot;long&quot;},
-   &quot;price&quot;: {&quot;amount&quot;: 220, &quot;currency&quot;: &quot;USD&quot;, &quot;basis&quot;: &quot;fixed&quot;},
-   &quot;price_group&quot;: &quot;01.04.06|extent:partial|length:long&quot;,
+<p>Relations come from the registry, never from the digits. A sibling is never presented as the asked service:
+the label says what it is. A client that doesn't know a relation value reads it as <code>same_category</code>.</p>
+<p>Each result also has a <strong>fit</strong> for the asked variant and price:</p>
+<ul>
+<li><code>full</code>: every asked facet the concept has is stated and met, and the price is on the asked basis within <code>max</code>;</li>
+<li><code>partial</code>: something isn't known (a facet the line doesn't state, a starting price), or, for a related
+  service, differs (<code>extent: full, not partial</code>). <code>match_notes</code> say which.</li>
+</ul>
+<p>For the asked service itself (<code>exact</code>, <code>narrower</code>), a facet that contradicts the request removes the offering:
+a full short-hair balayage is not the partial long one asked for. For related services it only lowers the
+fit. A price over <code>max</code>, in another currency, or not one visit's price removes any offering.</p>
+<p>Results are ordered by relation (exact, narrower and broader, sibling, same category), then fit, then price.
+<code>match_status</code> (0.9.0's exact, descendant, uncertain, plus related) is kept for older clients.</p>
+<h2 id="4-response">4. Response</h2>
+<p><code>search-response.schema.json</code>: <code>obs_version</code>, <code>registry_release</code>, <code>answered_as</code> (the code the search used),
+<code>expand</code>, <code>results</code>, <code>notes</code>, <code>unsupported_facets</code>, <code>next_cursor</code>, <code>availability</code>; or <code>error</code>.</p>
+<pre><code class="language-json">{&quot;obs_version&quot;: &quot;0.9&quot;, &quot;registry_release&quot;: &quot;0.9.1&quot;, &quot;answered_as&quot;: &quot;01.04.11&quot;, &quot;expand&quot;: &quot;nearby&quot;,
+ &quot;results&quot;: [{&quot;provider_id&quot;: &quot;juniper-row.example&quot;, &quot;offering_id&quot;: &quot;j7&quot;, &quot;original_label&quot;: &quot;Color Correction&quot;,
+   &quot;service_code&quot;: &quot;01.04.12&quot;, &quot;relation&quot;: &quot;sibling&quot;, &quot;fit&quot;: &quot;full&quot;,
+   &quot;match_notes&quot;: [&quot;sibling: Color correction (01.04.12), not Vivid color (01.04.11)&quot;],
+   &quot;price&quot;: {&quot;amount&quot;: 300, &quot;currency&quot;: &quot;USD&quot;, &quot;basis&quot;: &quot;from&quot;},
    &quot;evidence&quot;: [{&quot;source_type&quot;: &quot;provider_menu&quot;, &quot;scope&quot;: &quot;business&quot;,
-                 &quot;source_url&quot;: &quot;https://juniper-row.example/menu&quot;, &quot;observed_at&quot;: &quot;2026-11-30&quot;}],
-   &quot;match_status&quot;: &quot;exact&quot;, &quot;match_notes&quot;: []}],
- &quot;unsupported_facets&quot;: [], &quot;next_cursor&quot;: null, &quot;availability&quot;: &quot;not_included&quot;}
+                 &quot;source_url&quot;: &quot;https://juniper-row.example/menu&quot;, &quot;observed_at&quot;: &quot;2026-11-30&quot;}]}],
+ &quot;notes&quot;: [], &quot;unsupported_facets&quot;: [], &quot;next_cursor&quot;: null, &quot;availability&quot;: &quot;not_included&quot;}
 </code></pre>
-<p>Providers keep their own ids (<code>provider_id</code>, <code>offering_id</code>); OBS assumes no shared entity ids. Evidence (source,
-date, business or a named professional) lets a client merge and deduplicate across providers, and judge
-freshness by <code>observed_at</code>.</p>
-<h2 id="4-errors-and-versions">4. Errors and versions</h2>
-<table>
-<thead>
-<tr>
-<th><code>error.code</code></th>
-<th>When</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>unsupported_version</code></td>
-<td><code>obs_version</code> isn't one the server supports; <code>supported_versions</code> lists them</td>
-</tr>
-<tr>
-<td><code>unknown_code</code></td>
-<td>the code isn't in the server's registry release</td>
-</tr>
-<tr>
-<td><code>deprecated_code</code></td>
-<td>the code is retired; <code>replaced_by</code> lists its replacements</td>
-</tr>
-<tr>
-<td><code>invalid_facet</code></td>
-<td>a facet or value OBS doesn't define</td>
-</tr>
-<tr>
-<td><code>invalid_request</code>, <code>unsupported_currency</code>, <code>internal</code></td>
-<td>as named</td>
-</tr>
-</tbody>
-</table>
-<p>Capabilities (<code>capabilities.schema.json</code>) say which OBS Core release and official extensions (<code>obs_core</code>,
-<code>extensions</code>), which OBS versions, registry release, levels, facets and
-currencies a server supports, whether it searches descendants, whether it has live availability, and where
-its self-test report is.</p>
+<p>An offering is what a menu says, not an open appointment (<code>"availability": "not_included"</code>); live
+availability, booking and payment are separate. Providers keep their own ids; evidence (source, date, business
+or a named professional) lets a client merge and deduplicate, and judge freshness. Capabilities
+(<code>capabilities.schema.json</code>) say which OBS Core release and extensions a server implements, the facets and
+currencies it supports, and whether it has live availability.</p>
 <h2 id="5-mcp-binding-optional">5. MCP binding (optional)</h2>
 <p><code>schema/mcp-tools.json</code> defines two tools with self-contained JSON Schemas, for MCP revisions that support
 <code>outputSchema</code> and <code>structuredContent</code> (2025-06-18 or later):</p>
@@ -188,17 +179,16 @@ its self-test report is.</p>
   goes in <code>structuredContent</code> (and, for older clients, as JSON text). Read-only.</li>
 <li><code>obs_capabilities</code>: no input; returns the capabilities.</li>
 </ul>
-<p>A server claiming the binding is tested with <code>conformance/run.py --mcp</code>. The binding adds nothing to the
+<p>A server offering the binding can check it with <code>conformance/run.py --mcp</code>. The binding adds nothing to the
 semantics: the same request gives the same answer over HTTP.</p>
-<p>REVELLE's own MCP server (<code>/mcp</code>, REVELLE's tools) doesn't offer these tools yet; it is planned as the first
-implementation, once it passes the tests.</p>
+<p>REVELLE's own MCP server (<code>/mcp</code>, REVELLE's tools) doesn't offer these tools yet; it is planned.</p>
 </article>
 
   </main>
   
   <nav class="toc" aria-label="On this page">
     <p class="side-title">On this page</p>
-    <a href="#1-search-request" class="lvl-2">1. Search request</a><a href="#2-matching" class="lvl-2">2. Matching</a><a href="#3-response" class="lvl-2">3. Response</a><a href="#4-errors-and-versions" class="lvl-2">4. Errors and versions</a><a href="#5-mcp-binding-optional" class="lvl-2">5. MCP binding (optional)</a>
+    <a href="#1-tolerant-by-design" class="lvl-2">1. Tolerant by design</a><a href="#2-search-request" class="lvl-2">2. Search request</a><a href="#3-results-related-services-labelled" class="lvl-2">3. Results: related services, labelled</a><a href="#4-response" class="lvl-2">4. Response</a><a href="#5-mcp-binding-optional" class="lvl-2">5. MCP binding (optional)</a>
   </nav>
   
 </div>
@@ -209,7 +199,7 @@ implementation, once it passes the tests.</p>
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 2d4c8e67</p>
+      <p class="quiet small">OBS 0.9.1 · public draft for comment · ontology d5836a549d02 · built from 00be382b</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -217,7 +207,7 @@ implementation, once it passes the tests.</p>
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=2d4c8e67"></script>
+<script src="/static/nav.js?v=00be382b"></script>
 
 </body>
 </html>

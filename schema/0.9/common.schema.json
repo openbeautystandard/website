@@ -5,7 +5,7 @@
  "$defs": {
   "obs_version": {
    "type": "string",
-   "const": "0.9"
+   "description": "informational: the OBS version the sender speaks (0.9); any value is accepted"
   },
   "code": {
    "type": "string",
@@ -18,112 +18,46 @@
   },
   "facets": {
    "type": "object",
-   "additionalProperties": false,
-   "description": "Facet values the line states. A facet left out is unstated, never a wildcard.",
+   "additionalProperties": {
+    "type": "string"
+   },
+   "description": "Facet values the line states. A facet left out is unstated, never a wildcard. Unknown facets or values are ignored, never an error.",
    "properties": {
     "line": {
-     "enum": [
-      "service",
-      "add_on",
-      "combo",
-      "package",
-      "membership",
-      "consultation",
-      "product",
-      "gift_card",
-      "fee",
-      "class"
-     ],
-     "description": "Kind of line"
+     "type": "string",
+     "description": "Kind of line; known values: service, add_on, combo, package, membership, consultation, product, gift_card, fee, class"
     },
     "visit": {
-     "enum": [
-      "full",
-      "fill",
-      "removal",
-      "repair",
-      "trial",
-      "follow_up"
-     ],
-     "description": "Visit"
+     "type": "string",
+     "description": "Visit; known values: full, fill, removal, repair, trial, follow_up"
     },
     "audience": {
-     "enum": [
-      "any",
-      "women",
-      "men",
-      "kids",
-      "teens",
-      "seniors"
-     ],
-     "description": "For"
+     "type": "string",
+     "description": "For; known values: any, women, men, kids, teens, seniors"
     },
     "client": {
-     "enum": [
-      "any",
-      "new",
-      "returning"
-     ],
-     "description": "Client"
+     "type": "string",
+     "description": "Client; known values: any, new, returning"
     },
     "extent": {
-     "enum": [
-      "unstated",
-      "full",
-      "partial",
-      "single"
-     ],
-     "description": "How much"
+     "type": "string",
+     "description": "How much; known values: unstated, full, partial, single"
     },
     "length": {
-     "enum": [
-      "unstated",
-      "short",
-      "medium",
-      "long",
-      "extra_long"
-     ],
-     "description": "Hair or nail length"
+     "type": "string",
+     "description": "Hair or nail length; known values: unstated, short, medium, long, extra_long"
     },
     "area": {
-     "enum": [
-      "unstated",
-      "brows",
-      "lip",
-      "chin",
-      "face",
-      "underarms",
-      "arms",
-      "legs",
-      "bikini",
-      "brazilian",
-      "back",
-      "chest",
-      "body"
-     ],
-     "description": "Area"
+     "type": "string",
+     "description": "Area; known values: unstated, brows, lip, chin, face, underarms, arms, legs, bikini, brazilian, back, chest, body"
     },
     "level": {
-     "enum": [
-      "unstated",
-      "junior",
-      "stylist",
-      "senior",
-      "master"
-     ],
-     "description": "Professional's level"
+     "type": "string",
+     "description": "Professional's level; known values: unstated, junior, stylist, senior, master"
     },
     "basis": {
-     "enum": [
-      "fixed",
-      "from",
-      "range",
-      "per_unit",
-      "hourly",
-      "free",
-      "on_request"
-     ],
-     "description": "Price is"
+     "type": "string",
+     "description": "Price is; known values: fixed, from, range, per_unit, hourly, free, on_request"
     }
    }
   },
@@ -134,10 +68,8 @@
   },
   "price": {
    "type": "object",
-   "additionalProperties": false,
    "required": [
-    "currency",
-    "basis"
+    "currency"
    ],
    "properties": {
     "amount": {
@@ -182,7 +114,6 @@
      "type": "array",
      "items": {
       "type": "object",
-      "additionalProperties": false,
       "required": [
        "label",
        "amount"
@@ -205,7 +136,6 @@
   },
   "provider_extension": {
    "type": "object",
-   "additionalProperties": false,
    "required": [
     "namespace",
     "code",
@@ -230,7 +160,6 @@
   },
   "evidence": {
    "type": "object",
-   "additionalProperties": false,
    "required": [
     "source_type",
     "scope",
@@ -274,22 +203,14 @@
   },
   "error": {
    "type": "object",
-   "additionalProperties": false,
    "required": [
     "code",
     "message"
    ],
    "properties": {
     "code": {
-     "enum": [
-      "unsupported_version",
-      "invalid_request",
-      "unknown_code",
-      "deprecated_code",
-      "invalid_facet",
-      "unsupported_currency",
-      "internal"
-     ]
+     "type": "string",
+     "description": "invalid_request (no usable service_code) or internal; anything else is a note, not an error"
     },
     "message": {
      "type": "string"

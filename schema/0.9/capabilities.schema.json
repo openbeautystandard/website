@@ -3,7 +3,6 @@
  "$id": "https://openbeautystandard.org/schema/0.9/capabilities.schema.json",
  "title": "OBS capabilities",
  "type": "object",
- "additionalProperties": false,
  "required": [
   "obs_core",
   "registry_release",

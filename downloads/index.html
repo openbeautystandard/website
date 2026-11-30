@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/downloads/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=2d4c8e67">
+<link rel="stylesheet" href="/static/obs.css?v=00be382b">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.1: public draft for comment">v0.9.1 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -36,7 +36,7 @@
     </details>
   </div>
 </header>
-<div class="shell">
+<div class="shell has-toc">
   <aside class="side" aria-label="All pages">
     
     <p class="side-title">Get started</p>
@@ -63,7 +63,9 @@
 <article class="doc">
 
 <h1 id="downloads">Downloads</h1>
-<p><strong>OBS 0.9.0, draft.</strong> Ontology <code>d5836a549d02</code>, built from commit <code>2d4c8e67</code>. The vocabulary is offered under CC BY 4.0 (proposed, see <a href="/license/">Licences</a>).</p>
+<p>Every release, as it was cut: the vocabulary (SKOS Turtle, JSON-LD, JSON), the code registry (YAML, JSON, CSV), a manifest and SHA-256 sums. A release's files never change. The vocabulary is offered under CC BY 4.0 (proposed, see <a href="/license/">Licences</a>). The newest release is named in <a href="/downloads/latest.json">latest.json</a>. Also: the <a href="/codes/chart/">code chart</a> as a <a href="/downloads/obs-codes-0.9.1.pdf">PDF</a>.</p>
+<h2 id="091">0.9.1</h2>
+<p>Public draft for comment, 2026-11-30. Ontology <code>d5836a549d02</code>; codes frozen.</p>
 <table>
 <thead>
 <tr>
@@ -74,42 +76,108 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="/downloads/0.9.0+d5836a549d02/obs.ttl">obs.ttl</a></td>
-<td>157,761 bytes</td>
-<td><code>ba68eb6158237f4cf0911a4a3eeed5642eb56c59334d1c365b0145c546b5a0e3</code></td>
+<td><a href="/downloads/0.9.1/SHA256SUMS">SHA256SUMS</a></td>
+<td>456 bytes</td>
+<td></td>
 </tr>
 <tr>
-<td><a href="/downloads/0.9.0+d5836a549d02/obs.jsonld">obs.jsonld</a></td>
-<td>366,495 bytes</td>
-<td><code>a3428340d4dab5e5ce0558e31721528fd4a47f7ca4c7ce5428464d5bbebf5af7</code></td>
+<td><a href="/downloads/0.9.1/codes.csv">codes.csv</a></td>
+<td>14,507 bytes</td>
+<td><code>06a49a0bc64c1a06bcd959a0c3f78c9b218a5d5b53b1e2f7384a81245af8fd6a</code></td>
 </tr>
 <tr>
-<td><a href="/downloads/0.9.0+d5836a549d02/obs.json">obs.json</a></td>
-<td>90,551 bytes</td>
-<td><code>9c442fe6547eef04108d95526a95db1717a4ff5341ad9cd457e98661bad86882</code></td>
-</tr>
-<tr>
-<td><a href="/downloads/0.9.0+d5836a549d02/codes.yaml">codes.yaml</a></td>
-<td>9,383 bytes</td>
-<td><code>3fc645aea570c9f7f3a2c271d42f5903f3d9f93b18aad4fa71b51a54a6ba1d50</code></td>
-</tr>
-<tr>
-<td><a href="/downloads/0.9.0+d5836a549d02/codes.json">codes.json</a></td>
+<td><a href="/downloads/0.9.1/codes.json">codes.json</a></td>
 <td>26,388 bytes</td>
 <td><code>d3d6bc5dabc1e5e071ffaba789bcc69982b02e6cddafe4d9c13e32e1f3330c91</code></td>
 </tr>
 <tr>
-<td><a href="/downloads/0.9.0+d5836a549d02/codes.csv">codes.csv</a></td>
-<td>14,642 bytes</td>
-<td><code>e5363e5eee3ef4e6a333ec49efcdcc7391d448c72b420588d17aed57b00901a9</code></td>
+<td><a href="/downloads/0.9.1/codes.yaml">codes.yaml</a></td>
+<td>9,383 bytes</td>
+<td><code>3fc645aea570c9f7f3a2c271d42f5903f3d9f93b18aad4fa71b51a54a6ba1d50</code></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.1/manifest.json">manifest.json</a></td>
+<td>1,017 bytes</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.1/obs.json">obs.json</a></td>
+<td>90,551 bytes</td>
+<td><code>2665077cb5d72f50b0d2a8ee08580311a1c8f73da1aeae0b2338004a1b8b9c6e</code></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.1/obs.jsonld">obs.jsonld</a></td>
+<td>366,495 bytes</td>
+<td><code>0d072da0431255b3a9ebb01218c3cf18b620b3c84fb156bbaea641def123a463</code></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.1/obs.ttl">obs.ttl</a></td>
+<td>157,761 bytes</td>
+<td><code>0fed12a7232f284526634b31d59ce17c8dd03cb0978c1f84119a713ceeb8a266</code></td>
 </tr>
 </tbody>
 </table>
-<p><a href="/downloads/0.9.0+d5836a549d02/manifest.json">manifest.json</a> · <a href="/downloads/0.9.0+d5836a549d02/SHA256SUMS">SHA256SUMS</a> · <a href="/downloads/latest.json">latest.json</a></p>
-<p><code>obs.ttl</code> and <code>obs.jsonld</code> are SKOS; <code>obs.json</code> is the same content for code. A released version's files never change; a correction is a new release.</p>
+<h2 id="090">0.9.0</h2>
+<p>Public draft for comment, 2026-11-30. Ontology <code>d5836a549d02</code>; codes proposed (not frozen).</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Size</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/downloads/0.9.0/SHA256SUMS">SHA256SUMS</a></td>
+<td>456 bytes</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.0/codes.csv">codes.csv</a></td>
+<td>14,507 bytes</td>
+<td><code>06a49a0bc64c1a06bcd959a0c3f78c9b218a5d5b53b1e2f7384a81245af8fd6a</code></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.0/codes.json">codes.json</a></td>
+<td>26,388 bytes</td>
+<td><code>d3d6bc5dabc1e5e071ffaba789bcc69982b02e6cddafe4d9c13e32e1f3330c91</code></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.0/codes.yaml">codes.yaml</a></td>
+<td>9,383 bytes</td>
+<td><code>3fc645aea570c9f7f3a2c271d42f5903f3d9f93b18aad4fa71b51a54a6ba1d50</code></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.0/manifest.json">manifest.json</a></td>
+<td>1,016 bytes</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.0/obs.json">obs.json</a></td>
+<td>90,551 bytes</td>
+<td><code>9c442fe6547eef04108d95526a95db1717a4ff5341ad9cd457e98661bad86882</code></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.0/obs.jsonld">obs.jsonld</a></td>
+<td>366,495 bytes</td>
+<td><code>74d8f0312b492359a4581bae28c172a2fc6d307a6153add258ed34002efdbc77</code></td>
+</tr>
+<tr>
+<td><a href="/downloads/0.9.0/obs.ttl">obs.ttl</a></td>
+<td>157,761 bytes</td>
+<td><code>ba68eb6158237f4cf0911a4a3eeed5642eb56c59334d1c365b0145c546b5a0e3</code></td>
+</tr>
+</tbody>
+</table>
 </article>
 
   </main>
+  
+  <nav class="toc" aria-label="On this page">
+    <p class="side-title">On this page</p>
+    <a href="#091" class="lvl-2">0.9.1</a><a href="#090" class="lvl-2">0.9.0</a>
+  </nav>
   
 </div>
 <footer class="foot">
@@ -119,7 +187,7 @@
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 2d4c8e67</p>
+      <p class="quiet small">OBS 0.9.1 · public draft for comment · ontology d5836a549d02 · built from 00be382b</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -127,7 +195,7 @@
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=2d4c8e67"></script>
+<script src="/static/nav.js?v=00be382b"></script>
 
 </body>
 </html>

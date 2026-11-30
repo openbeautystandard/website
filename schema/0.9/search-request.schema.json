@@ -3,9 +3,7 @@
  "$id": "https://openbeautystandard.org/schema/0.9/search-request.schema.json",
  "title": "OBS search request",
  "type": "object",
- "additionalProperties": false,
  "required": [
-  "obs_version",
   "service_code"
  ],
  "properties": {
@@ -15,17 +13,20 @@
   "service_code": {
    "$ref": "common.schema.json#/$defs/code"
   },
+  "expand": {
+   "type": "string",
+   "default": "nearby",
+   "description": "how far to look: exact | narrower | nearby (exact, narrower, broader, sibling) | category; unknown values are read as nearby"
+  },
   "include_descendants": {
    "type": "boolean",
-   "default": false,
-   "description": "also match concepts under service_code, by the registry, not by prefix"
+   "description": "0.9.0: true reads as expand narrower, false as exact; still accepted"
   },
   "facets": {
    "$ref": "common.schema.json#/$defs/facets"
   },
   "location": {
    "type": "object",
-   "additionalProperties": false,
    "properties": {
     "query": {
      "type": "string"
@@ -44,7 +45,6 @@
   },
   "price": {
    "type": "object",
-   "additionalProperties": false,
    "required": [
     "currency"
    ],
@@ -72,7 +72,6 @@
   },
   "page": {
    "type": "object",
-   "additionalProperties": false,
    "properties": {
     "size": {
      "type": "integer",

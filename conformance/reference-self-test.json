@@ -7,7 +7,7 @@
  "kind": "self-test, not a certification",
  "passed": true,
  "counts": {
-  "tests": 57,
+  "tests": 59,
   "failed": 0,
   "warnings": 0
  },
@@ -114,11 +114,6 @@
   },
   {
    "level": 2,
-   "id": "L2-schema-rejects-facet-value-not-in-obs",
-   "passed": true
-  },
-  {
-   "level": 2,
    "id": "L2-schema-rejects-extension-without-https-namespace",
    "passed": true
   },
@@ -133,8 +128,8 @@
    "passed": true
   },
   {
-   "level": 2,
-   "id": "L2-schema-rejects-no-evidence",
+   "level": 3,
+   "id": "L3-evidence-rejects-no-evidence",
    "passed": true
   },
   {
@@ -143,8 +138,8 @@
    "passed": true
   },
   {
-   "level": 2,
-   "id": "L2-schema-rejects-starting-price-without-basis",
+   "level": 3,
+   "id": "L3-price-group-rejects-price-without-basis-claims-a-group",
    "passed": true
   },
   {
@@ -224,17 +219,32 @@
   },
   {
    "level": 4,
-   "id": "L4-search-no-uncertain",
+   "id": "L4-search-exact-only",
    "passed": true
   },
   {
    "level": 4,
-   "id": "L4-search-descendants-by-registry",
+   "id": "L4-search-exact-only-full-fit",
    "passed": true
   },
   {
    "level": 4,
-   "id": "L4-search-no-descendants-unless-asked",
+   "id": "L4-search-not-on-the-menu-siblings-instead",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-whole-category",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-narrower-by-registry",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-legacy-include-descendants",
    "passed": true
   },
   {
@@ -245,11 +255,6 @@
   {
    "level": 4,
    "id": "L4-search-adults-when-asked",
-   "passed": true
-  },
-  {
-   "level": 4,
-   "id": "L4-search-kids-when-asked",
    "passed": true
   },
   {
@@ -274,26 +279,29 @@
   },
   {
    "level": 4,
-   "id": "L4-search-single-visits-when-asked",
+   "id": "L4-search-unknown-code-answers-as-parent",
    "passed": true
   },
   {
    "level": 4,
-   "id": "L4-search-unknown-code",
-   "passed": true,
-   "detail": "error 'unknown_code', expected 'unknown_code'"
+   "id": "L4-search-another-version-is-answered",
+   "passed": true
   },
   {
    "level": 4,
-   "id": "L4-search-unsupported-version",
-   "passed": true,
-   "detail": "error 'unsupported_version', expected 'unsupported_version'"
+   "id": "L4-search-unknown-facet-value-ignored",
+   "passed": true
   },
   {
    "level": 4,
-   "id": "L4-search-invalid-facet-value",
+   "id": "L4-search-unknown-fields-ignored",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-no-usable-code",
    "passed": true,
-   "detail": "error 'invalid_facet', expected 'invalid_facet'"
+   "detail": "error 'invalid_request', expected 'invalid_request'"
   },
   {
    "level": 4,

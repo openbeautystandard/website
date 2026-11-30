@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/specification/issues/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=2d4c8e67">
+<link rel="stylesheet" href="/static/obs.css?v=00be382b">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.1: public draft for comment">v0.9.1 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/" aria-current="page">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -61,7 +61,7 @@
   <main id="main" class="content">
   
 <article class="doc">
-<p class="kicker">OBS 0.9.0</p>
+<p class="kicker">OBS 0.9.1</p>
 <h1 id="obs-open-issues-before-10">OBS: open issues before 1.0</h1>
 <p><strong>Status: open, 30 November 2026.</strong> Decisions the specification needs before 1.0.0, found while revising
 the whitepaper (<em>The Language of Beauty</em>) and running the reference reader on the invented Alder &amp; Finch
@@ -181,7 +181,7 @@ each waits for a decision. "Before 1.0" means the release can't be approved with
 </tr>
 <tr>
 <td>OBS-18</td>
-<td>Code assignment (30 November 2026) follows the tree's order in <code>services.yaml</code>, so Hair color is <code>01.04</code> and Balayage <code>01.04.06</code>, not the addendum's illustrative <code>01.02</code> / <code>01.02.03</code>. Review the order once, before the first release freezes it; after that it never changes.</td>
+<td><strong>Decided 2026-11-30: keep the current order; codes frozen from 0.9.1.</strong> Was: code assignment (30 November 2026) follows the tree's order in <code>services.yaml</code>, so Hair color is <code>01.04</code> and Balayage <code>01.04.06</code>, not the addendum's illustrative <code>01.02</code> / <code>01.02.03</code>. Review the order once, before the first release freezes it; after that it never changes.</td>
 <td>codes</td>
 <td>yes</td>
 </tr>
@@ -281,6 +281,12 @@ each waits for a decision. "Before 1.0" means the release can't be approved with
 <td>reader</td>
 <td>no</td>
 </tr>
+<tr>
+<td>OBS-35</td>
+<td><strong>Decided 2026-11-30: relaxed compatibility.</strong> OBS only adds; receivers ignore what they don't know; <code>obs_version</code> is informational; unknown or retired codes degrade to a parent or replacement with a note; search returns related services (broader, sibling, same category) labelled, and the client decides what to show. Only a code's meaning is firm (agent spec 1, Core 11).</td>
+<td>spec</td>
+<td>done</td>
+</tr>
 </tbody>
 </table>
 </article>
@@ -295,7 +301,7 @@ each waits for a decision. "Before 1.0" means the release can't be approved with
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 2d4c8e67</p>
+      <p class="quiet small">OBS 0.9.1 · public draft for comment · ontology d5836a549d02 · built from 00be382b</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -303,7 +309,7 @@ each waits for a decision. "Before 1.0" means the release can't be approved with
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=2d4c8e67"></script>
+<script src="/static/nav.js?v=00be382b"></script>
 
 </body>
 </html>

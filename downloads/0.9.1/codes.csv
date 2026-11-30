@@ -1,0 +1,141 @@
+code,key,label,level,parent,uri
+01,hair,Hair,category,,https://openbeautystandard.org/concepts/01
+01.01,hair.cut,Haircut,service,01,https://openbeautystandard.org/concepts/01.01
+01.01.01,hair.cut.precision,Precision cut,technique,01.01,https://openbeautystandard.org/concepts/01.01.01
+01.01.02,hair.cut.curly,Curly cut,technique,01.01,https://openbeautystandard.org/concepts/01.01.02
+01.01.03,hair.cut.bob,Bob & pixie,technique,01.01,https://openbeautystandard.org/concepts/01.01.03
+01.01.04,hair.cut.bangs,Bang trim,technique,01.01,https://openbeautystandard.org/concepts/01.01.04
+01.01.05,hair.cut.men,Men's cut,technique,01.01,https://openbeautystandard.org/concepts/01.01.05
+01.01.06,hair.cut.kids,Kids' cut,technique,01.01,https://openbeautystandard.org/concepts/01.01.06
+01.02,hair.styling,Blowout & styling,service,01,https://openbeautystandard.org/concepts/01.02
+01.02.01,hair.styling.updo,Updo,technique,01.02,https://openbeautystandard.org/concepts/01.02.01
+01.02.02,hair.styling.curls,Waves & curls,technique,01.02,https://openbeautystandard.org/concepts/01.02.02
+01.03,hair.bridal,Bridal hair,service,01,https://openbeautystandard.org/concepts/01.03
+01.04,hair.color,Hair color,service,01,https://openbeautystandard.org/concepts/01.04
+01.04.01,hair.color.all_over,All-over color,technique,01.04,https://openbeautystandard.org/concepts/01.04.01
+01.04.02,hair.color.roots,Root touch-up,technique,01.04,https://openbeautystandard.org/concepts/01.04.02
+01.04.03,hair.color.root_smudge,Root smudge & shadow root,technique,01.04,https://openbeautystandard.org/concepts/01.04.03
+01.04.04,hair.color.highlights,Highlights,technique,01.04,https://openbeautystandard.org/concepts/01.04.04
+01.04.05,hair.color.lowlights,Lowlights,technique,01.04,https://openbeautystandard.org/concepts/01.04.05
+01.04.06,hair.color.balayage,Balayage,technique,01.04,https://openbeautystandard.org/concepts/01.04.06
+01.04.07,hair.color.lived_in,Lived-in color,technique,01.04,https://openbeautystandard.org/concepts/01.04.07
+01.04.08,hair.color.dimensional,Dimensional color,technique,01.04,https://openbeautystandard.org/concepts/01.04.08
+01.04.09,hair.color.blonding,Blonding,technique,01.04,https://openbeautystandard.org/concepts/01.04.09
+01.04.10,hair.color.gray,Gray coverage & blending,technique,01.04,https://openbeautystandard.org/concepts/01.04.10
+01.04.11,hair.color.vivid,Vivid color,technique,01.04,https://openbeautystandard.org/concepts/01.04.11
+01.04.12,hair.color.correction,Color correction,technique,01.04,https://openbeautystandard.org/concepts/01.04.12
+01.04.13,hair.color.gloss,Gloss & toner,technique,01.04,https://openbeautystandard.org/concepts/01.04.13
+01.04.14,hair.color.clean,Clean color,technique,01.04,https://openbeautystandard.org/concepts/01.04.14
+01.05,hair.texture,"Smoothing, perms & relaxers",service,01,https://openbeautystandard.org/concepts/01.05
+01.05.01,hair.texture.keratin,Keratin & smoothing,technique,01.05,https://openbeautystandard.org/concepts/01.05.01
+01.05.02,hair.texture.japanese,Japanese straightening,technique,01.05,https://openbeautystandard.org/concepts/01.05.02
+01.05.03,hair.texture.relaxer,Relaxer,technique,01.05,https://openbeautystandard.org/concepts/01.05.03
+01.05.04,hair.texture.perm,Perm,technique,01.05,https://openbeautystandard.org/concepts/01.05.04
+01.06,hair.treatment,Hair treatments,service,01,https://openbeautystandard.org/concepts/01.06
+01.06.01,hair.treatment.conditioning,Deep conditioning,technique,01.06,https://openbeautystandard.org/concepts/01.06.01
+01.06.02,hair.treatment.bond_repair,Bond repair,technique,01.06,https://openbeautystandard.org/concepts/01.06.02
+01.06.03,hair.treatment.scalp,Scalp care & head spa,technique,01.06,https://openbeautystandard.org/concepts/01.06.03
+01.07,hair.extensions,Extensions & wigs,service,01,https://openbeautystandard.org/concepts/01.07
+01.07.01,hair.extensions.tape_in,Tape-in,technique,01.07,https://openbeautystandard.org/concepts/01.07.01
+01.07.02,hair.extensions.hand_tied,Hand-tied & beaded rows,technique,01.07,https://openbeautystandard.org/concepts/01.07.02
+01.07.03,hair.extensions.k_tip,K-tip & fusion,technique,01.07,https://openbeautystandard.org/concepts/01.07.03
+01.07.04,hair.extensions.i_tip,I-tip,technique,01.07,https://openbeautystandard.org/concepts/01.07.04
+01.07.05,hair.extensions.sew_in,Sew-in & weave,technique,01.07,https://openbeautystandard.org/concepts/01.07.05
+01.07.06,hair.extensions.wigs,Wigs & toppers,technique,01.07,https://openbeautystandard.org/concepts/01.07.06
+01.07.07,hair.extensions.clip_in,Clip-ins,technique,01.07,https://openbeautystandard.org/concepts/01.07.07
+01.08,hair.braids,Braids,service,01,https://openbeautystandard.org/concepts/01.08
+01.08.01,hair.braids.knotless,Knotless,technique,01.08,https://openbeautystandard.org/concepts/01.08.01
+01.08.02,hair.braids.box,Box braids,technique,01.08,https://openbeautystandard.org/concepts/01.08.02
+01.08.03,hair.braids.cornrows,Stitch braids & cornrows,technique,01.08,https://openbeautystandard.org/concepts/01.08.03
+01.08.04,hair.braids.styles,Fulani,technique,01.08,https://openbeautystandard.org/concepts/01.08.04
+01.08.05,hair.braids.twists,Twists & crochet,technique,01.08,https://openbeautystandard.org/concepts/01.08.05
+01.09,hair.locs,Locs,service,01,https://openbeautystandard.org/concepts/01.09
+01.10,hair.natural,Natural hair care,service,01,https://openbeautystandard.org/concepts/01.10
+01.10.01,hair.natural.silk_press,Silk press,technique,01.10,https://openbeautystandard.org/concepts/01.10.01
+02,nails,Nails,category,,https://openbeautystandard.org/concepts/02
+02.01,nails.manicure,Manicure,service,02,https://openbeautystandard.org/concepts/02.01
+02.01.01,nails.manicure.classic,Classic manicure,technique,02.01,https://openbeautystandard.org/concepts/02.01.01
+02.01.02,nails.manicure.gel,Gel manicure,technique,02.01,https://openbeautystandard.org/concepts/02.01.02
+02.01.03,nails.manicure.russian,Russian manicure,technique,02.01,https://openbeautystandard.org/concepts/02.01.03
+02.01.04,nails.manicure.structured,Structured & builder gel,technique,02.01,https://openbeautystandard.org/concepts/02.01.04
+02.02,nails.pedicure,Pedicure,service,02,https://openbeautystandard.org/concepts/02.02
+02.02.01,nails.pedicure.classic,Classic pedicure,technique,02.02,https://openbeautystandard.org/concepts/02.02.01
+02.02.02,nails.pedicure.gel,Gel pedicure,technique,02.02,https://openbeautystandard.org/concepts/02.02.02
+02.02.03,nails.pedicure.spa,Spa pedicure,technique,02.02,https://openbeautystandard.org/concepts/02.02.03
+02.03,nails.enhancements,Nail extensions,service,02,https://openbeautystandard.org/concepts/02.03
+02.03.01,nails.enhancements.acrylic,Acrylic,technique,02.03,https://openbeautystandard.org/concepts/02.03.01
+02.03.02,nails.enhancements.gel_x,Gel-X,technique,02.03,https://openbeautystandard.org/concepts/02.03.02
+02.03.03,nails.enhancements.dip,Dip powder,technique,02.03,https://openbeautystandard.org/concepts/02.03.03
+02.03.04,nails.enhancements.hard_gel,Hard gel & polygel,technique,02.03,https://openbeautystandard.org/concepts/02.03.04
+02.04,nails.art,Nail art,service,02,https://openbeautystandard.org/concepts/02.04
+03,lashes,Lashes,category,,https://openbeautystandard.org/concepts/03
+03.01,lashes.extensions,Lash extensions,service,03,https://openbeautystandard.org/concepts/03.01
+03.01.01,lashes.extensions.classic,Classic,technique,03.01,https://openbeautystandard.org/concepts/03.01.01
+03.01.02,lashes.extensions.hybrid,Hybrid,technique,03.01,https://openbeautystandard.org/concepts/03.01.02
+03.01.03,lashes.extensions.volume,Volume,technique,03.01,https://openbeautystandard.org/concepts/03.01.03
+03.01.04,lashes.extensions.mega_volume,Mega volume,technique,03.01,https://openbeautystandard.org/concepts/03.01.04
+03.02,lashes.lift,Lash lift,service,03,https://openbeautystandard.org/concepts/03.02
+03.03,lashes.tint,Lash tint,service,03,https://openbeautystandard.org/concepts/03.03
+04,brows,Brows,category,,https://openbeautystandard.org/concepts/04
+04.01,brows.shaping,Brow shaping,service,04,https://openbeautystandard.org/concepts/04.01
+04.01.01,brows.shaping.wax,Brow wax,technique,04.01,https://openbeautystandard.org/concepts/04.01.01
+04.01.02,brows.shaping.thread,Brow threading,technique,04.01,https://openbeautystandard.org/concepts/04.01.02
+04.02,brows.tint,Brow tint & henna,service,04,https://openbeautystandard.org/concepts/04.02
+04.03,brows.lamination,Brow lamination,service,04,https://openbeautystandard.org/concepts/04.03
+05,hair_removal,Hair removal,category,,https://openbeautystandard.org/concepts/05
+05.01,hair_removal.wax,Waxing,service,05,https://openbeautystandard.org/concepts/05.01
+05.02,hair_removal.sugar,Sugaring,service,05,https://openbeautystandard.org/concepts/05.02
+05.03,hair_removal.thread,Threading,service,05,https://openbeautystandard.org/concepts/05.03
+05.04,hair_removal.laser,Laser hair removal,service,05,https://openbeautystandard.org/concepts/05.04
+05.05,hair_removal.electrolysis,Electrolysis,service,05,https://openbeautystandard.org/concepts/05.05
+06,skin,Skin & body,category,,https://openbeautystandard.org/concepts/06
+06.01,skin.facial,Facial,service,06,https://openbeautystandard.org/concepts/06.01
+06.01.01,skin.facial.hydrafacial,HydraFacial,technique,06.01,https://openbeautystandard.org/concepts/06.01.01
+06.01.02,skin.facial.acne,Acne facial,technique,06.01,https://openbeautystandard.org/concepts/06.01.02
+06.01.03,skin.facial.anti_aging,Anti-aging facial,technique,06.01,https://openbeautystandard.org/concepts/06.01.03
+06.01.04,skin.facial.brightening,Brightening facial,technique,06.01,https://openbeautystandard.org/concepts/06.01.04
+06.01.05,skin.facial.back,Back facial,technique,06.01,https://openbeautystandard.org/concepts/06.01.05
+06.01.06,skin.facial.dermaplaning,Dermaplaning,technique,06.01,https://openbeautystandard.org/concepts/06.01.06
+06.01.07,skin.facial.microderm,Microdermabrasion,technique,06.01,https://openbeautystandard.org/concepts/06.01.07
+06.01.08,skin.facial.extractions,Extractions,technique,06.01,https://openbeautystandard.org/concepts/06.01.08
+06.02,skin.peel,Chemical peel,service,06,https://openbeautystandard.org/concepts/06.02
+06.03,skin.microneedling,Microneedling,service,06,https://openbeautystandard.org/concepts/06.03
+06.04,skin.devices,"LED, microcurrent & high frequency",service,06,https://openbeautystandard.org/concepts/06.04
+06.05,skin.tightening,Skin tightening,service,06,https://openbeautystandard.org/concepts/06.05
+06.06,skin.laser,Laser & light,service,06,https://openbeautystandard.org/concepts/06.06
+06.07,skin.body,Body treatments & contouring,service,06,https://openbeautystandard.org/concepts/06.07
+06.08,skin.tanning,Spray tan,service,06,https://openbeautystandard.org/concepts/06.08
+07,makeup,Makeup,category,,https://openbeautystandard.org/concepts/07
+07.01,makeup.application,Makeup application,service,07,https://openbeautystandard.org/concepts/07.01
+07.01.01,makeup.application.airbrush,Airbrush makeup,technique,07.01,https://openbeautystandard.org/concepts/07.01.01
+07.01.02,makeup.application.hd,HD & camera-ready,technique,07.01,https://openbeautystandard.org/concepts/07.01.02
+07.01.03,makeup.application.sfx,Special effects,technique,07.01,https://openbeautystandard.org/concepts/07.01.03
+07.01.04,makeup.application.corrective,Corrective & camouflage,technique,07.01,https://openbeautystandard.org/concepts/07.01.04
+07.02,makeup.bridal,Bridal makeup,service,07,https://openbeautystandard.org/concepts/07.02
+07.03,makeup.lesson,Makeup lesson,service,07,https://openbeautystandard.org/concepts/07.03
+07.04,makeup.look,Makeup look,service,07,https://openbeautystandard.org/concepts/07.04
+07.04.01,makeup.look.natural,Natural,technique,07.04,https://openbeautystandard.org/concepts/07.04.01
+07.04.02,makeup.look.soft_glam,Soft glam,technique,07.04,https://openbeautystandard.org/concepts/07.04.02
+07.04.03,makeup.look.full_glam,Full glam,technique,07.04,https://openbeautystandard.org/concepts/07.04.03
+07.04.04,makeup.look.dewy,Dewy & glowy,technique,07.04,https://openbeautystandard.org/concepts/07.04.04
+07.04.05,makeup.look.matte,Matte,technique,07.04,https://openbeautystandard.org/concepts/07.04.05
+07.04.06,makeup.look.bold,Bold & creative,technique,07.04,https://openbeautystandard.org/concepts/07.04.06
+08,injectables,Injectables,category,,https://openbeautystandard.org/concepts/08
+08.01,injectables.neuromodulator,Botox & wrinkle relaxers,service,08,https://openbeautystandard.org/concepts/08.01
+08.01.01,injectables.neuromodulator.dysport,Dysport,technique,08.01,https://openbeautystandard.org/concepts/08.01.01
+08.01.02,injectables.neuromodulator.xeomin,Xeomin,technique,08.01,https://openbeautystandard.org/concepts/08.01.02
+08.01.03,injectables.neuromodulator.jeuveau,Jeuveau,technique,08.01,https://openbeautystandard.org/concepts/08.01.03
+08.01.04,injectables.neuromodulator.daxxify,Daxxify,technique,08.01,https://openbeautystandard.org/concepts/08.01.04
+08.01.05,injectables.neuromodulator.lip_flip,Lip flip,technique,08.01,https://openbeautystandard.org/concepts/08.01.05
+08.02,injectables.filler,Fillers,service,08,https://openbeautystandard.org/concepts/08.02
+08.02.01,injectables.filler.lips,Lip filler,technique,08.02,https://openbeautystandard.org/concepts/08.02.01
+08.02.02,injectables.filler.cheeks,Cheek filler,technique,08.02,https://openbeautystandard.org/concepts/08.02.02
+08.02.03,injectables.filler.chin,Chin filler,technique,08.02,https://openbeautystandard.org/concepts/08.02.03
+08.02.04,injectables.filler.jawline,Jawline filler,technique,08.02,https://openbeautystandard.org/concepts/08.02.04
+08.02.05,injectables.filler.under_eye,Under-eye filler,technique,08.02,https://openbeautystandard.org/concepts/08.02.05
+08.03,injectables.biostimulator,Biostimulators,service,08,https://openbeautystandard.org/concepts/08.03
+08.03.01,injectables.biostimulator.sculptra,Sculptra,technique,08.03,https://openbeautystandard.org/concepts/08.03.01
+08.03.02,injectables.biostimulator.radiesse,Radiesse,technique,08.03,https://openbeautystandard.org/concepts/08.03.02
+08.04,injectables.skin_booster,Skin boosters & PRP,service,08,https://openbeautystandard.org/concepts/08.04
+08.05,injectables.kybella,Kybella,service,08,https://openbeautystandard.org/concepts/08.05
+08.06,injectables.threads,Thread lift,service,08,https://openbeautystandard.org/concepts/08.06

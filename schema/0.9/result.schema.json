@@ -4,16 +4,11 @@
  "title": "OBS search result",
  "description": "One menu line, kept as written, with its OBS reading.",
  "type": "object",
- "additionalProperties": false,
  "required": [
-  "obs_version",
   "provider_id",
   "offering_id",
   "original_label",
-  "classification",
-  "facets",
-  "evidence",
-  "match_status",
+  "relation",
   "service_code"
  ],
  "properties": {
@@ -40,7 +35,6 @@
   },
   "classification": {
    "type": "object",
-   "additionalProperties": false,
    "required": [
     "status"
    ],
@@ -96,7 +90,6 @@
   },
   "duration": {
    "type": "object",
-   "additionalProperties": false,
    "properties": {
     "minutes": {
      "type": "integer",
@@ -155,17 +148,21 @@
   },
   "evidence": {
    "type": "array",
-   "minItems": 1,
    "items": {
     "$ref": "common.schema.json#/$defs/evidence"
    }
   },
+  "relation": {
+   "type": "string",
+   "description": "exact | narrower | broader | sibling | same_category; read an unknown value as same_category"
+  },
+  "fit": {
+   "type": "string",
+   "description": "full (every asked facet and the price known and met) | partial"
+  },
   "match_status": {
-   "enum": [
-    "exact",
-    "descendant",
-    "uncertain"
-   ]
+   "type": "string",
+   "description": "0.9.0: exact | descendant | uncertain | related; kept for older clients"
   },
   "match_notes": {
    "type": "array",

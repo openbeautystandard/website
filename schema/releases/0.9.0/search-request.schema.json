@@ -1,0 +1,89 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://openbeautystandard.org/schema/0.9/search-request.schema.json",
+ "title": "OBS search request",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "obs_version",
+  "service_code"
+ ],
+ "properties": {
+  "obs_version": {
+   "$ref": "common.schema.json#/$defs/obs_version"
+  },
+  "service_code": {
+   "$ref": "common.schema.json#/$defs/code"
+  },
+  "include_descendants": {
+   "type": "boolean",
+   "default": false,
+   "description": "also match concepts under service_code, by the registry, not by prefix"
+  },
+  "facets": {
+   "$ref": "common.schema.json#/$defs/facets"
+  },
+  "location": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "query": {
+     "type": "string"
+    },
+    "lat": {
+     "type": "number"
+    },
+    "lng": {
+     "type": "number"
+    },
+    "radius_km": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    }
+   }
+  },
+  "price": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "currency"
+   ],
+   "properties": {
+    "max": {
+     "type": "number",
+     "minimum": 0
+    },
+    "currency": {
+     "$ref": "common.schema.json#/$defs/currency"
+    },
+    "basis": {
+     "enum": [
+      "fixed",
+      "from",
+      "range"
+     ],
+     "default": "fixed"
+    }
+   }
+  },
+  "include_uncertain": {
+   "type": "boolean",
+   "default": true
+  },
+  "page": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "size": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100,
+     "default": 20
+    },
+    "cursor": {
+     "type": "string"
+    }
+   }
+  }
+ }
+}

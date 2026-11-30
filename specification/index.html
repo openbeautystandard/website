@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/specification/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=2d4c8e67">
+<link rel="stylesheet" href="/static/obs.css?v=00be382b">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.1: public draft for comment">v0.9.1 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/" aria-current="page">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -61,7 +61,7 @@
   <main id="main" class="content">
   
 <article class="doc">
-<p class="kicker">OBS 0.9.0 · draft</p>
+<p class="kicker">OBS 0.9.1 · draft</p>
 <h1 id="open-beauty-standard-obs-core-09-public-draft-for-comment">Open Beauty Standard (OBS) Core 0.9, public draft for comment</h1>
 <p><strong>Status: 0.9, a public draft for comment (beta); not approved.</strong> 30 November 2026. The path: 0.9
 (this draft, for comment), 0.9.1 (external feedback taken in), 1.0 (stable vocabulary, codes, schemas and
@@ -156,6 +156,8 @@ menu, and which comparisons it chooses to show, are its own decisions.</p>
 <li>Scope is explicit (section 1).</li>
 <li>Standardise the result, not the method: any way of reading menus conforms if its output does (section 8).</li>
 <li>Neutral about business models: OBS never decides which markets, prices or professionals deserve comparison.</li>
+<li>Tolerant by design: OBS only adds; anything a receiver doesn't know is ignored, never refused; a code never
+    changes meaning (section 11).</li>
 </ol>
 <h2 id="3-identifiers-keys-and-obs-codes">3. Identifiers: keys and OBS Codes</h2>
 <p>Every service concept has two permanent identifiers, generated from one registry: a <strong>key</strong> (<code>hair.color.balayage</code>)
@@ -171,8 +173,9 @@ short, language-neutral and the same in every system, while each business keeps 
 <li><code>00</code> is reserved at every level; segments are <code>01</code>-<code>99</code>. A parent is its own shorter code, never padded.
   A service with no techniques has a two-level code; no level is invented to fill a slot.</li>
 <li>1.0 has at most three levels. The largest branch today has 14 children of 99.</li>
-<li>The registry (<code>codes.yaml</code>) is append-only. A published code MUST NOT be reassigned, reused or removed, and
-  MUST NOT change meaning. A retired concept keeps its row, <code>status: deprecated</code>, and its <code>replaced_by</code> codes
+<li>The registry (<code>codes.yaml</code>) is append-only, and <strong>frozen release by release since 0.9.1</strong>: every release's
+  registry is kept in <code>codes/released/</code>, and the checks fail if a later registry changes or drops any code in
+  it. A released code MUST NOT be reassigned, reused or removed, and MUST NOT change meaning. A retired concept keeps its row, <code>status: deprecated</code>, and its <code>replaced_by</code> codes
   (several for a split; a split never silently points at one narrower concept).</li>
 <li>A new concept gets the next number under its parent that has never been used, never one derived from
   alphabetical order or a list position.</li>
@@ -504,19 +507,55 @@ highlights) and what is charged separately; a price's unit and quantity and any 
 whether a price is promotional. These are exchange fields; the reference reader doesn't extract them from
 menu text yet. The search contract and its optional MCP binding are in the <a href="/specification/agent/">agent specification</a>.</p>
 <h2 id="10-conformance">10. Conformance</h2>
-<p>An implementation declares the Core release and the extensions it implements, each with its release:</p>
-<pre><code class="language-json">{&quot;obs_core&quot;: &quot;0.9.0&quot;, &quot;extensions&quot;: {&quot;aesthetics&quot;: &quot;0.1.0&quot;}}
+<p>Conformance is a <strong>self-check, not a gate</strong>. The runner (<a href="/conformance/">conformance.md</a>) reports what an
+implementation supports, from using codes (identification), through facets and extensions, evidence and
+pricing, to answering searches, and an implementation may support as much or as little as is useful to it.
+An implementation declares the Core release and extensions it implements, each with its release:</p>
+<pre><code class="language-json">{&quot;obs_core&quot;: &quot;0.9.1&quot;, &quot;extensions&quot;: {&quot;aesthetics&quot;: &quot;0.1.0&quot;}}
 </code></pre>
-<p>Conformance is by cumulative level, per module,, defined with its tests in <a href="/conformance/">conformance.md</a>: Level 1
-identification, Level 2 structured services, Level 3 evidence and pricing, Level 4 agent interoperability.
-Conformance doesn't require REVELLE's reader; a reader built with rules or with a model may conform. A
-passing run is a self-test, not a certification.</p>
-<h2 id="11-versions">11. Versions</h2>
-<p>Proposed (semantic versioning): a patch corrects without changing meaning; a minor release adds words or
-concepts compatibly; a major release may remove or change meaning. Because a new word can change a
-reader's output, every release notes changes in classification even when nothing else changes. The
-ontology version (a hash of the files and the reader) is recorded with every stored reading; the reader's
-own version is kept apart and its compatibility stated.</p>
+<p>Conformance doesn't require REVELLE's reader or any REVELLE service; a reader built with rules or with a
+model is checked on its results. There is no certification.</p>
+<h2 id="11-versions-obs-only-adds">11. Versions: OBS only adds</h2>
+<p>Versions are kept relaxed so that software built against one release keeps working with the next, and the
+other way round.</p>
+<ul>
+<li><strong>Nothing is renamed or removed.</strong> New releases add codes, words, facet values, fields and relations. A
+  concept that has to go is retired, keeps its code, and points to what replaced it; a request using it is
+  answered as the replacement.</li>
+<li><strong>Ignore what you don't know.</strong> A receiver skips any field, value or code it doesn't recognise and carries
+  on; an unknown code is read as its nearest known parent.</li>
+<li><strong>A code never changes meaning.</strong> The one firm rule, and what makes the rest safe. Released registries are
+  kept in <code>codes/released/</code> (since 0.9.1), and the checks fail if a later registry changes or drops a code.</li>
+<li><strong>The number tells you what's new, not what breaks.</strong> 0.9.x are the public drafts for comment; 1.0 is the
+  first approved release; after it, 1.x releases keep adding the same way. A break would need a 2.0 served
+  beside 1.x, and OBS is designed never to need one.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Number</th>
+<th>Example</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Release</td>
+<td><code>0.9.1</code></td>
+<td>a published set of changes: archived at <code>/specification/&lt;version&gt;/</code> and <code>/downloads/&lt;version&gt;/</code>, tagged <code>v&lt;version&gt;</code>, never rewritten</td>
+</tr>
+<tr>
+<td><code>obs_version</code></td>
+<td><code>"0.9"</code></td>
+<td>informational, in requests and responses; any value is accepted</td>
+</tr>
+<tr>
+<td>Ontology</td>
+<td><code>d5836a549d02</code></td>
+<td>a hash of the vocabulary files and the reader, recorded with each reading, so a reading can be repeated</td>
+</tr>
+</tbody>
+</table>
 <h2 id="12-governance-and-licences">12. Governance and licences</h2>
 <p>Revelle LLC maintains the first releases and appoints the first maintainers, who disclose their affiliation.
 Core is kept deliberately stable. Each official extension has its own maintainers and may invite domain
@@ -533,7 +572,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
   
   <nav class="toc" aria-label="On this page">
     <p class="side-title">On this page</p>
-    <a href="#1-scope" class="lvl-2">1. Scope</a><a href="#2-principles" class="lvl-2">2. Principles</a><a href="#3-identifiers-keys-and-obs-codes" class="lvl-2">3. Identifiers: keys and OBS Codes</a><a href="#31-obs-codes" class="lvl-3">3.1 OBS Codes</a><a href="#32-provider-extensions" class="lvl-3">3.2 Provider extensions</a><a href="#33-addresses-proposed-issue-obs-8" class="lvl-3">3.3 Addresses (proposed, issue OBS-8)</a><a href="#4-the-services-tree" class="lvl-2">4. The services tree</a><a href="#5-expertise-occasions-and-salon-facts" class="lvl-2">5. Expertise, occasions and salon facts</a><a href="#6-facets" class="lvl-2">6. Facets</a><a href="#7-comparing-prices" class="lvl-2">7. Comparing prices</a><a href="#8-reading-a-line-and-evidence" class="lvl-2">8. Reading a line, and evidence</a><a href="#9-formats" class="lvl-2">9. Formats</a><a href="#10-conformance" class="lvl-2">10. Conformance</a><a href="#11-versions" class="lvl-2">11. Versions</a><a href="#12-governance-and-licences" class="lvl-2">12. Governance and licences</a>
+    <a href="#1-scope" class="lvl-2">1. Scope</a><a href="#2-principles" class="lvl-2">2. Principles</a><a href="#3-identifiers-keys-and-obs-codes" class="lvl-2">3. Identifiers: keys and OBS Codes</a><a href="#31-obs-codes" class="lvl-3">3.1 OBS Codes</a><a href="#32-provider-extensions" class="lvl-3">3.2 Provider extensions</a><a href="#33-addresses-proposed-issue-obs-8" class="lvl-3">3.3 Addresses (proposed, issue OBS-8)</a><a href="#4-the-services-tree" class="lvl-2">4. The services tree</a><a href="#5-expertise-occasions-and-salon-facts" class="lvl-2">5. Expertise, occasions and salon facts</a><a href="#6-facets" class="lvl-2">6. Facets</a><a href="#7-comparing-prices" class="lvl-2">7. Comparing prices</a><a href="#8-reading-a-line-and-evidence" class="lvl-2">8. Reading a line, and evidence</a><a href="#9-formats" class="lvl-2">9. Formats</a><a href="#10-conformance" class="lvl-2">10. Conformance</a><a href="#11-versions-obs-only-adds" class="lvl-2">11. Versions: OBS only adds</a><a href="#12-governance-and-licences" class="lvl-2">12. Governance and licences</a>
   </nav>
   
 </div>
@@ -544,7 +583,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 2d4c8e67</p>
+      <p class="quiet small">OBS 0.9.1 · public draft for comment · ontology d5836a549d02 · built from 00be382b</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -552,7 +591,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=2d4c8e67"></script>
+<script src="/static/nav.js?v=00be382b"></script>
 
 </body>
 </html>

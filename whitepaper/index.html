@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/whitepaper/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=4550c944">
+<link rel="stylesheet" href="/static/obs.css?v=57dff92a">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.4: public draft for comment">v0.9.4 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.5: public draft for comment">v0.9.5 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/" aria-current="page">Whitepaper</a>
     </nav>
@@ -152,8 +152,8 @@
 <h2 id="10-reading-a-menu-one-salon-worked-through">10. Reading a menu: one salon, worked through</h2>
 <p>OBS comes with a reader: a small program that takes one menu line, the heading it sits under and how it&#39;s priced, and returns OBS&#39;s terms. To show it end to end, here is one salon&#39;s whole menu. Alder &amp; Finch Beauty Studio is invented: a multidisciplinary studio in Minneapolis, with invented services and prices in US dollars. The salon&#39;s menu stays exactly as it wrote it; OBS reads it alongside.</p>
 <figure><img src="/whitepaper/figures/figure-08.png" alt="Figure 8 · from a branded menu to a common language (invented salon)" loading="lazy"><figcaption>Figure 8 · from a branded menu to a common language (invented salon)</figcaption></figure>
-<p>These are the reader&#39;s actual answers (OBS 0.9, ontology version <code>d5836a549d02</code>), including the two it gets wrong:</p>
-<table><thead><tr><th>#</th><th>Under</th><th>On the menu</th><th>Price</th><th>Read as</th><th>Price compared with</th></tr></thead><tbody><tr><td>1</td><td>Color</td><td>The Sunlit Edit — Partial Highlights, Long Hair</td><td>from $185</td><td>Highlights (01.04.04); partial; long; a starting price</td><td>partial highlights, long hair, starting prices</td></tr><tr><td>2</td><td>Color</td><td>The Blonde Reset — Full Foil, Long Hair</td><td>$260</td><td>Blonding (01.04.09) + Highlights (01.04.04), a combination; full; long</td><td>not compared. Wrong: &quot;Blonde&quot; in the name was read as a second service (issue OBS-1)</td></tr><tr><td>3</td><td>Color</td><td>Lived-In Balayage — Partial, Medium Hair</td><td>$195</td><td>Balayage (01.04.06); partial; medium</td><td>partial balayage, medium hair</td></tr><tr><td>4</td><td>Color</td><td>Back to Roots — Root Touch-Up</td><td>$95</td><td>Root touch-up (01.04.02); also area: back, which is wrong (issue OBS-2)</td><td>root touch-ups</td></tr><tr><td>5</td><td>Haircuts</td><td>The Signature Cut + Blowdry</td><td>$85</td><td>Haircut (01.01); the blowdry is part of the cut</td><td>haircuts</td></tr><tr><td>6</td><td>Haircuts</td><td>Little Finch — Kids Cut, 12 &amp; Under</td><td>$40</td><td>Kids&#39; cut (01.01.06); for kids</td><td>kids&#39; cuts, never adults&#39;</td></tr><tr><td>7</td><td>Nails</td><td>The Soft Sculpt — Gel-X Full Set</td><td>$95</td><td>Gel-X (02.03.02); a full set</td><td>Gel-X full sets</td></tr><tr><td>8</td><td>Lashes</td><td>The Velvet Volume — Volume Lash Full Set</td><td>$165</td><td>Volume lash extensions (03.01.03); a full set</td><td>volume full sets</td></tr><tr><td>9</td><td>Lashes</td><td>Volume 2 Week Fill</td><td>$85</td><td>Volume lash extensions (03.01.03); a fill (&quot;2 week&quot; kept as written: OBS has no interval facet)</td><td>volume fills</td></tr><tr><td>10</td><td>Waxing</td><td>Chin</td><td>$18</td><td>Waxing (05.01), from the heading; area: chin</td><td>chin waxes</td></tr><tr><td>11</td><td>Beauty Packages</td><td>Signature Haircut Trio — 3 Visits</td><td>$225</td><td>Haircut (01.01); a package</td><td>packages of three haircuts, once the number of visits is read (the reader doesn&#39;t yet)</td></tr><tr><td>12</td><td>Studio Rituals</td><td>Oxygen Glow Ritual</td><td>$110</td><td>nothing, no code: the reader abstains</td><td>not compared</td></tr></tbody></table>
+<p>These are the reader&#39;s actual answers (OBS 0.9, ontology version <code>d5836a549d02</code>), including the two it got wrong, both fixed in OBS 0.9.5:</p>
+<table><thead><tr><th>#</th><th>Under</th><th>On the menu</th><th>Price</th><th>Read as</th><th>Price compared with</th></tr></thead><tbody><tr><td>1</td><td>Color</td><td>The Sunlit Edit — Partial Highlights, Long Hair</td><td>from $185</td><td>Highlights (01.04.04); partial; long; a starting price</td><td>partial highlights, long hair, starting prices</td></tr><tr><td>2</td><td>Color</td><td>The Blonde Reset — Full Foil, Long Hair</td><td>$260</td><td>Blonding (01.04.09) + Highlights (01.04.04), a combination; full; long</td><td>not compared. Wrong: &quot;Blonde&quot; in the name was read as a second service (issue OBS-1). Fixed in 0.9.5: Highlights; full highlights, long hair</td></tr><tr><td>3</td><td>Color</td><td>Lived-In Balayage — Partial, Medium Hair</td><td>$195</td><td>Balayage (01.04.06); partial; medium</td><td>partial balayage, medium hair</td></tr><tr><td>4</td><td>Color</td><td>Back to Roots — Root Touch-Up</td><td>$95</td><td>Root touch-up (01.04.02); also area: back, which is wrong (issue OBS-2; fixed in 0.9.5: no area)</td><td>root touch-ups</td></tr><tr><td>5</td><td>Haircuts</td><td>The Signature Cut + Blowdry</td><td>$85</td><td>Haircut (01.01); the blowdry is part of the cut</td><td>haircuts</td></tr><tr><td>6</td><td>Haircuts</td><td>Little Finch — Kids Cut, 12 &amp; Under</td><td>$40</td><td>Kids&#39; cut (01.01.06); for kids</td><td>kids&#39; cuts, never adults&#39;</td></tr><tr><td>7</td><td>Nails</td><td>The Soft Sculpt — Gel-X Full Set</td><td>$95</td><td>Gel-X (02.03.02); a full set</td><td>Gel-X full sets</td></tr><tr><td>8</td><td>Lashes</td><td>The Velvet Volume — Volume Lash Full Set</td><td>$165</td><td>Volume lash extensions (03.01.03); a full set</td><td>volume full sets</td></tr><tr><td>9</td><td>Lashes</td><td>Volume 2 Week Fill</td><td>$85</td><td>Volume lash extensions (03.01.03); a fill (&quot;2 week&quot; kept as written: OBS has no interval facet)</td><td>volume fills</td></tr><tr><td>10</td><td>Waxing</td><td>Chin</td><td>$18</td><td>Waxing (05.01), from the heading; area: chin</td><td>chin waxes</td></tr><tr><td>11</td><td>Beauty Packages</td><td>Signature Haircut Trio — 3 Visits</td><td>$225</td><td>Haircut (01.01); a package</td><td>packages of three haircuts, once the number of visits is read (the reader doesn&#39;t yet)</td></tr><tr><td>12</td><td>Studio Rituals</td><td>Oxygen Glow Ritual</td><td>$110</td><td>nothing, no code: the reader abstains</td><td>not compared</td></tr></tbody></table>
 <figure><img src="/whitepaper/figures/figure-09.png" alt="Figure 9 · same concept, different price groups" loading="lazy"><figcaption>Figure 9 · same concept, different price groups</figcaption></figure>
 <p>In OBS a starting price (row 1) is its own price group, so &quot;from $185&quot; is never averaged with a set &quot;$260&quot;. The price group also keeps who it&#39;s for, the professional&#39;s level and the kind of line: kids&#39; cuts compare with kids&#39; cuts, packages with packages of the same number of visits. REVELLE&#39;s own stored readings still put starting and set prices together, and will follow the specification. An unknown facet is never assumed: a line that doesn&#39;t say its length is compared only with others that don&#39;t say it either.</p>
 <figure><img src="/whitepaper/figures/figure-10.png" alt="Figure 10 · evidence travels with the answer" loading="lazy"><figcaption>Figure 10 · evidence travels with the answer</figcaption></figure>
@@ -242,7 +242,7 @@
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.4 · public draft for comment · ontology c3cb62b3a4dc · built from 4550c944</p>
+      <p class="quiet small">OBS 0.9.5 · public draft for comment · ontology 892d853b382d · built from 57dff92a</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -250,7 +250,7 @@
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=4550c944"></script>
+<script src="/static/nav.js?v=57dff92a"></script>
 
 </body>
 </html>

@@ -385,6 +385,39 @@ def _services(tax: Taxonomy, text: str) -> tuple[list[str], list[Match]]:
     return _deepest(tax, keys), kept
 
 
+_DASH = re.compile(r'\s[-\u2013\u2014]\s|[\u2013\u2014]')
+
+
+def _without_name_words(tax: Taxonomy, text: str, keys: list[str],
+                        matches: list[Match]) -> tuple[list[str], list[Match]]:
+    """A line named before a dash and described after it ("The Blonde Reset — Full Foil, Long Hair"): when the
+    description names a service and the name is mostly other words, a service word in the name is part of the
+    name, not a second service (OBS-1). A name that is all service ("Balayage — Toner") keeps its service."""
+    parts = _DASH.split(text, maxsplit=1)
+    if len(parts) < 2:
+        return keys, matches
+    before, after = parts
+    after_keys = _services(tax, after)[0]
+    before_keys, before_matches = _services(tax, before)
+    if not after_keys or not before_keys:
+        return keys, matches
+    covered = {i for m in before_matches for i in range(m.start, m.end)}
+    if len(covered) * 2 >= len(tokens(before)):
+        return keys, matches
+    # only a word for the same service as the description's ("Blonde" beside highlights: both hair color), never
+    # another service ("Tox & Peel Membership - ... Peel", "Updo - No Braids") or a word that needs context ("Classic")
+    if all(m.size == 1 and m.words in tax.context_words for m in _services(tax, after)[1]):
+        return keys, matches
+    services_after = {tax.service_of(a) for a in after_keys}
+    drop = {k for k in before_keys if k not in after_keys and tax.service_of(k) in services_after
+            and not any(tax.is_under(a, k) or tax.is_under(k, a) for a in after_keys)}
+    if not drop:
+        return keys, matches
+    n = len(tokens(before))
+    return ([k for k in keys if k not in drop],
+            [m for m in matches if not (m.end <= n and set(m.keys) <= drop)])
+
+
 def classify_line(name: str, section: Optional[str] = None, description: Optional[str] = None,
                   kind: Optional[str] = None, price_type: Optional[str] = None,
                   price_unit: Optional[str] = None, tax: Optional[Taxonomy] = None) -> LineClass:
@@ -404,6 +437,7 @@ def classify_line(name: str, section: Optional[str] = None, description: Optiona
     if alone != text and _services(tax, alone)[0]:
         text = alone
     service_keys, service_matches = _services(tax, text)
+    service_keys, service_matches = _without_name_words(tax, text, service_keys, service_matches)
     service_spans = [(m.start, m.end) for m in service_matches]
     # Outside OBS (spec 1: surgery, medicine...), never a market's choice: REVELLE's is app/models/scope.py's
     if tax.scope_out(text, service_spans) or (
@@ -489,6 +523,15 @@ def classify_line(name: str, section: Optional[str] = None, description: Optiona
     elif service_keys and context and len(_category_of(tax, service_keys)) > 1:
         in_context = [k for k in service_keys if tax.terms[k].category in context]
         service_keys = in_context or service_keys
+    # One phrase that could be either of two services ("Soak Off": a manicure's or the enhancements'), under
+    # a section that names one of them ("Enhancements"): that one (OBS-34)
+    if section_keys and len(service_keys) > 1:
+        for m in service_matches:
+            if len(m.keys) > 1:
+                agree = [k for k in m.keys if any(k == s or tax.is_under(k, s) or tax.is_under(s, k)
+                                                  for s in section_keys)]
+                if agree:
+                    service_keys = [k for k in service_keys if k not in m.keys or k in agree]
     # A section that says more of the same service ("Lower Body" under Laser Hair Removal)
     service_keys = [next((s for s in section_keys if s != k and tax.is_under(s, k)), k) for k in service_keys]
     if service_keys:
@@ -505,6 +548,13 @@ def classify_line(name: str, section: Optional[str] = None, description: Optiona
         service_keys = ['brows.shaping.wax' if any(tax.is_under(k, 'hair_removal.wax') or k == 'hair_removal'
                                                   for k in service_keys) else 'brows.shaping']
     out.services = _without_included(tax, _deepest(tax, service_keys))
+    # An area only for services that have one: "Back to Roots" and "Middle of Back" say no area of a root
+    # touch-up or a colour (OBS-2). Several areas named ("Brow & Lip Wax", "Face, Neck & Chest") stay
+    # 'multiple': never one service's price.
+    if (out.services and out.area not in ('unstated', 'multiple')
+            and not any('area' in tax.facets_for(k) for k in out.services)):
+        out.area = 'unstated'
+        out.evidence = [e for e in out.evidence if not e.startswith('area:')]
     out.evidence += [m.words for m in service_matches if m.keys and set(m.keys) & set(out.services)] or (
         [f'section:{section}'] if out.via == 'section' else [])
     if len(out.services) > 1 and out.line == 'service':

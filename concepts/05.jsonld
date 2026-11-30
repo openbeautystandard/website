@@ -64,10 +64,10 @@
   ],
   "https://openbeautystandard.org/ns#hasFacet": [
    {
-    "@id": "https://openbeautystandard.org/facet/area"
+    "@id": "https://openbeautystandard.org/facets/area"
    },
    {
-    "@id": "https://openbeautystandard.org/facet/audience"
+    "@id": "https://openbeautystandard.org/facets/audience"
    }
   ],
   "https://openbeautystandard.org/ns#key": [

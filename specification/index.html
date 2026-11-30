@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/specification/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=00be382b">
+<link rel="stylesheet" href="/static/obs.css?v=d54c7bc0">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.1: public draft for comment">v0.9.1 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.2: public draft for comment">v0.9.2 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/" aria-current="page">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -61,7 +61,7 @@
   <main id="main" class="content">
   
 <article class="doc">
-<p class="kicker">OBS 0.9.1 · draft</p>
+<p class="kicker">OBS 0.9.2 · draft</p>
 <h1 id="open-beauty-standard-obs-core-09-public-draft-for-comment">Open Beauty Standard (OBS) Core 0.9, public draft for comment</h1>
 <p><strong>Status: 0.9, a public draft for comment (beta); not approved.</strong> 30 November 2026. The path: 0.9
 (this draft, for comment), 0.9.1 (external feedback taken in), 1.0 (stable vocabulary, codes, schemas and
@@ -207,9 +207,10 @@ never required at any conformance level.</p>
 <li>A provider keeps its own SKUs and booking ids separately; the 99 local codes per canonical code are for
   named offerings, not a limit on a menu.</li>
 <li>An extension never becomes a canonical code without the registry's review (section 12).</li>
+<li>An extension only names an offering: its facets and price belong to the offering, never to the extension (OBS-23).</li>
 </ul>
-<h3 id="33-addresses-proposed-issue-obs-8">3.3 Addresses (proposed, issue OBS-8)</h3>
-<p>Nothing has been published at these yet.</p>
+<h3 id="33-addresses">3.3 Addresses</h3>
+<p>Every address is a page on openbeautystandard.org, with the term's machine-readable form beside it (OBS-8).</p>
 <table>
 <thead>
 <tr>
@@ -224,11 +225,11 @@ never required at any conformance level.</p>
 </tr>
 <tr>
 <td>A facet / a facet value</td>
-<td><code>https://openbeautystandard.org/facet/{facet}</code> / <code>.../facet/{facet}/{value}</code></td>
+<td><code>https://openbeautystandard.org/facets/{facet}</code> / <code>.../facets/{facet}/{value}</code></td>
 </tr>
 <tr>
 <td>Expertise, occasion, salon fact</td>
-<td><code>https://openbeautystandard.org/expertise/{key}</code>, <code>/occasion/{key}</code>, <code>/salon-fact/{key}</code></td>
+<td><code>https://openbeautystandard.org/expertise/{key}</code>, <code>/occasions/{key}</code>, <code>/salon-facts/{key}</code></td>
 </tr>
 <tr>
 <td>OBS's own properties</td>
@@ -313,7 +314,7 @@ for a professional to pick; a reader MUST NOT assign them from menu text.</p>
 </tr>
 <tr>
 <td><code>mayInclude</code></td>
-<td>a line naming both is one line of the first: "Cut &amp; Blowdry" is a haircut. It does <strong>not</strong> mean every haircut includes a blowout (issue OBS-4).</td>
+<td>a line naming both is one line of the first: "Cut &amp; Blowdry" is a haircut. It does <strong>not</strong> mean every haircut includes a blowout (OBS-4). What a particular offering includes or charges separately is the provider's to say (<code>includes</code>, <code>charged_separately</code>), and that wins (OBS-29).</td>
 </tr>
 <tr>
 <td><code>notWith</code></td>
@@ -332,6 +333,10 @@ for a professional to pick; a reader MUST NOT assign them from menu text.</p>
 <p>A code identifies <strong>what service</strong>; facets say <strong>which variant</strong>. Variants are never encoded as codes:
 partial long-hair balayage and full short-hair balayage share <code>01.04.06</code> and are different price groups.</p>
 <p>Siblings are never merged: Balayage and Highlights are both kinds of Hair color, and neither is the other.</p>
+<p>Some concepts are booked by name although another dimension also describes them: Men's cut and Kids' cut
+(also an audience), Bridal hair and Bridal makeup (also the bridal occasion), Lived-in and Dimensional color
+(also a look). They stay concepts, because menus and people use them as services, and a reading SHOULD record the
+audience or occasion as well (OBS-31, OBS-32, OBS-33).</p>
 <h2 id="5-expertise-occasions-and-salon-facts">5. Expertise, occasions and salon facts</h2>
 <ul>
 <li><strong>Expertise</strong> (31, <code>exp.*</code>): what someone is good with that isn't a menu line (curly hair, sensitive skin,
@@ -402,6 +407,9 @@ expertise term as a judgement of quality.</p>
 </tr>
 </tbody>
 </table>
+<p>In 0.9 there is no interval facet: "Volume 2 Week Fill" keeps "2 week" in its words (OBS-5); "mini" reads as
+<code>extent: partial</code> (OBS-21); labels are English, and translations can be added later as further labels (OBS-12).
+Each can be added without breaking anything (section 11).</p>
 <p><strong>Stated versus unknown.</strong> In exchange, a facet a line doesn't state is left out, and left out means
 unknown: it MUST NOT be read as the default. An offering states <code>visit: full</code> when the line says "Full Set";
 an offering with no visit is unknown, not a full set. A price whose basis isn't known is <code>"basis":
@@ -489,13 +497,16 @@ reader gets there by context, longest-phrase matching and an abstain rule; those
 <p><strong>Evidence.</strong> A claim that a professional or a salon offers a concept MUST carry where it came from (the
 menu line, the page, the words). A salon's own menu is evidence about the salon; it MUST NOT by itself be
 presented as a named professional's claim. When a professional sets or removes a term on their own page,
-that choice MUST win over what was read, including after a re-read. The evidence record (source address,
-when it was read, explicit or inferred, how strong) is not yet specified (issue OBS-10).</p>
+that choice MUST win over what was read, including after a re-read. The evidence record (OBS-10) is the
+<code>evidence</code> object of OBS Schema: where it came from (<code>source_type</code>, <code>source_url</code>), when (<code>observed_at</code>), whose claim
+it is (<code>scope</code>: the business, or a named <code>professional_id</code>), the words as written (<code>text</code>), and <code>claim</code>: <code>explicit</code>
+(the source says it) or <code>inferred</code> (read from context, such as a heading). A provider's own data wins over
+anything read elsewhere; freshness is judged by <code>observed_at</code>, by the client.</p>
 <h2 id="9-formats">9. Formats</h2>
 <p>Each release is published from the YAML source as SKOS in Turtle and JSON-LD, and as YAML and JSON, with
 SHA-256 checksums and a manifest naming the release, the ontology version and the source commit
 (<code>scripts/build_exports.py</code>). Exports MUST NOT be edited by hand.</p>
-<p><strong>schema.org.</strong> A menu line SHOULD be published as an <code>Offer</code> whose <code>itemOffered</code> is a <code>Service</code> with
+<p><strong>schema.org</strong> (informative, OBS-9). A menu line MAY be published as an <code>Offer</code> whose <code>itemOffered</code> is a <code>Service</code> with
 <code>serviceType</code> = the concept's label, <code>additionalType</code> = the concept's address, and <code>category</code> = the facet
 values' addresses (proposed, issue OBS-9). A <code>from</code> price is a <code>minPrice</code>; a per-unit price a
 <code>UnitPriceSpecification</code>. A professional's <code>knowsAbout</code> MAY list the addresses of what they offer.</p>
@@ -572,7 +583,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
   
   <nav class="toc" aria-label="On this page">
     <p class="side-title">On this page</p>
-    <a href="#1-scope" class="lvl-2">1. Scope</a><a href="#2-principles" class="lvl-2">2. Principles</a><a href="#3-identifiers-keys-and-obs-codes" class="lvl-2">3. Identifiers: keys and OBS Codes</a><a href="#31-obs-codes" class="lvl-3">3.1 OBS Codes</a><a href="#32-provider-extensions" class="lvl-3">3.2 Provider extensions</a><a href="#33-addresses-proposed-issue-obs-8" class="lvl-3">3.3 Addresses (proposed, issue OBS-8)</a><a href="#4-the-services-tree" class="lvl-2">4. The services tree</a><a href="#5-expertise-occasions-and-salon-facts" class="lvl-2">5. Expertise, occasions and salon facts</a><a href="#6-facets" class="lvl-2">6. Facets</a><a href="#7-comparing-prices" class="lvl-2">7. Comparing prices</a><a href="#8-reading-a-line-and-evidence" class="lvl-2">8. Reading a line, and evidence</a><a href="#9-formats" class="lvl-2">9. Formats</a><a href="#10-conformance" class="lvl-2">10. Conformance</a><a href="#11-versions-obs-only-adds" class="lvl-2">11. Versions: OBS only adds</a><a href="#12-governance-and-licences" class="lvl-2">12. Governance and licences</a>
+    <a href="#1-scope" class="lvl-2">1. Scope</a><a href="#2-principles" class="lvl-2">2. Principles</a><a href="#3-identifiers-keys-and-obs-codes" class="lvl-2">3. Identifiers: keys and OBS Codes</a><a href="#31-obs-codes" class="lvl-3">3.1 OBS Codes</a><a href="#32-provider-extensions" class="lvl-3">3.2 Provider extensions</a><a href="#33-addresses" class="lvl-3">3.3 Addresses</a><a href="#4-the-services-tree" class="lvl-2">4. The services tree</a><a href="#5-expertise-occasions-and-salon-facts" class="lvl-2">5. Expertise, occasions and salon facts</a><a href="#6-facets" class="lvl-2">6. Facets</a><a href="#7-comparing-prices" class="lvl-2">7. Comparing prices</a><a href="#8-reading-a-line-and-evidence" class="lvl-2">8. Reading a line, and evidence</a><a href="#9-formats" class="lvl-2">9. Formats</a><a href="#10-conformance" class="lvl-2">10. Conformance</a><a href="#11-versions-obs-only-adds" class="lvl-2">11. Versions: OBS only adds</a><a href="#12-governance-and-licences" class="lvl-2">12. Governance and licences</a>
   </nav>
   
 </div>
@@ -583,7 +594,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.1 · public draft for comment · ontology d5836a549d02 · built from 00be382b</p>
+      <p class="quiet small">OBS 0.9.2 · public draft for comment · ontology d5836a549d02 · built from d54c7bc0</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -591,7 +602,7 @@ review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabu
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=00be382b"></script>
+<script src="/static/nav.js?v=d54c7bc0"></script>
 
 </body>
 </html>

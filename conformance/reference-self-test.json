@@ -7,7 +7,7 @@
  "kind": "self-test, not a certification",
  "passed": true,
  "counts": {
-  "tests": 59,
+  "tests": 61,
   "failed": 0,
   "warnings": 0
  },
@@ -213,6 +213,11 @@
    "passed": true
   },
   {
+   "level": 2,
+   "id": "R-picked-only-never-read",
+   "passed": true
+  },
+  {
    "level": 4,
    "id": "L4-search-partial-long-balayage-under-250",
    "passed": true
@@ -295,6 +300,11 @@
   {
    "level": 4,
    "id": "L4-search-unknown-fields-ignored",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-retired-code-answers-as-replacement",
    "passed": true
   },
   {

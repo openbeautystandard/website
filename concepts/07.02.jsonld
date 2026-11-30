@@ -62,7 +62,7 @@
   ],
   "https://openbeautystandard.org/ns#hasFacet": [
    {
-    "@id": "https://openbeautystandard.org/facet/visit"
+    "@id": "https://openbeautystandard.org/facets/visit"
    }
   ],
   "https://openbeautystandard.org/ns#key": [

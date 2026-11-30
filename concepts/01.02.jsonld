@@ -182,10 +182,10 @@
   ],
   "https://openbeautystandard.org/ns#hasFacet": [
    {
-    "@id": "https://openbeautystandard.org/facet/length"
+    "@id": "https://openbeautystandard.org/facets/length"
    },
    {
-    "@id": "https://openbeautystandard.org/facet/level"
+    "@id": "https://openbeautystandard.org/facets/level"
    }
   ],
   "https://openbeautystandard.org/ns#key": [

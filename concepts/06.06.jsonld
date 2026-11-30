@@ -130,7 +130,7 @@
   ],
   "https://openbeautystandard.org/ns#hasFacet": [
    {
-    "@id": "https://openbeautystandard.org/facet/area"
+    "@id": "https://openbeautystandard.org/facets/area"
    }
   ],
   "https://openbeautystandard.org/ns#key": [

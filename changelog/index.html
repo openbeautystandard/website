@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://openbeautystandard.org/changelog/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="/static/obs.css?v=00be382b">
+<link rel="stylesheet" href="/static/obs.css?v=d54c7bc0">
 
 </head>
 <body>
@@ -21,7 +21,7 @@
 <header class="top">
   <div class="top-row">
     <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
-    <a class="version" href="/releases/" title="Release 0.9.1: public draft for comment">v0.9.1 <span>beta</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.2: public draft for comment">v0.9.2 <span>beta</span></a>
     <nav aria-label="Sections" class="tabs">
       <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
     </nav>
@@ -63,6 +63,19 @@
 <article class="doc">
 
 <h1 id="changelog">Changelog</h1>
+<h2 id="092-2026-11-30">0.9.2 (2026-11-30)</h2>
+<p>Open issues decided in public: 25 of the 35 are closed on GitHub, each with its decision and reasoning; the rest say what's next.</p>
+<ul>
+<li><strong>Addresses</strong> (#8): every term's address is its page: <code>/facets/{facet}/{value}</code>, <code>/occasions/{key}</code>, <code>/salon-facts/{key}</code> (were <code>/facet/...</code>, <code>/occasion/...</code>, <code>/salon-fact/...</code>, which had no page); every facet and value has one now.</li>
+<li><strong>Evidence</strong> (#10): the evidence record is specified; new optional field <code>claim</code>: explicit or inferred.</li>
+<li><strong>Spec decisions written in</strong>: inclusions (#4, #29), keys (#6), extensions only name offerings (#23), concepts booked by name (#31-33), intervals, "mini" and languages deferred without breaking anything (#5, #21, #12), packages and combinations (#16), schema.org informative (#9).</li>
+<li><strong>Tests</strong>: a retired code answers as its replacement (#20); picked-only makeup terms are never read (#14).</li>
+<li><strong>Still open</strong>: reader fixes in progress (#1, #2, #25, #34); needs people (#15, #17, #19, #28); later (#26); proposal for comment (#30: where barbering and permanent makeup go).</li>
+<li>The spec's issue list is now a snapshot of GitHub Issues at each release.</li>
+<li>No change to the vocabulary, the reader or the codes.</li>
+</ul>
+<p>Codes: frozen, compared with 0.9.1.
+Ontology <code>d5836a549d02</code>. Specification: <a href="/specification/0.9.2/">/specification/0.9.2/</a>; downloads: <a href="/downloads/0.9.2/">/downloads/0.9.2/</a>.</p>
 <h2 id="091-2026-11-30">0.9.1 (2026-11-30)</h2>
 <p>Relaxed by design, and the codes are frozen.</p>
 <ul>
@@ -93,7 +106,7 @@ Ontology <code>d5836a549d02</code>. Specification: <a href="/specification/0.9.1
   
   <nav class="toc" aria-label="On this page">
     <p class="side-title">On this page</p>
-    <a href="#091-2026-11-30" class="lvl-2">0.9.1 (2026-11-30)</a><a href="#090-30-november-2026" class="lvl-2">0.9.0 (30 November 2026)</a>
+    <a href="#092-2026-11-30" class="lvl-2">0.9.2 (2026-11-30)</a><a href="#091-2026-11-30" class="lvl-2">0.9.1 (2026-11-30)</a><a href="#090-30-november-2026" class="lvl-2">0.9.0 (30 November 2026)</a>
   </nav>
   
 </div>
@@ -104,7 +117,7 @@ Ontology <code>d5836a549d02</code>. Specification: <a href="/specification/0.9.1
       <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">Revelle LLC</a>.</p>
       <p class="quiet small">Contact: <a href="mailto:support@hellorevelle.com">support@hellorevelle.com</a></p>
       <p class="quiet small">© 2026 Revelle LLC. OBS and Open Beauty Standard are names used by Revelle LLC.</p>
-      <p class="quiet small">OBS 0.9.1 · public draft for comment · ontology d5836a549d02 · built from 00be382b</p>
+      <p class="quiet small">OBS 0.9.2 · public draft for comment · ontology d5836a549d02 · built from d54c7bc0</p>
     </div>
     <nav aria-label="Footer" class="foot-links">
       <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
@@ -112,7 +125,7 @@ Ontology <code>d5836a549d02</code>. Specification: <a href="/specification/0.9.1
     </nav>
   </div>
 </footer>
-<script src="/static/nav.js?v=00be382b"></script>
+<script src="/static/nav.js?v=d54c7bc0"></script>
 
 </body>
 </html>

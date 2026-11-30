@@ -150,16 +150,16 @@
   ],
   "https://openbeautystandard.org/ns#hasFacet": [
    {
-    "@id": "https://openbeautystandard.org/facet/audience"
+    "@id": "https://openbeautystandard.org/facets/audience"
    },
    {
-    "@id": "https://openbeautystandard.org/facet/length"
+    "@id": "https://openbeautystandard.org/facets/length"
    },
    {
-    "@id": "https://openbeautystandard.org/facet/level"
+    "@id": "https://openbeautystandard.org/facets/level"
    },
    {
-    "@id": "https://openbeautystandard.org/facet/client"
+    "@id": "https://openbeautystandard.org/facets/client"
    }
   ],
   "https://openbeautystandard.org/ns#key": [

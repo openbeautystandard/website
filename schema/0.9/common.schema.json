@@ -198,6 +198,10 @@
     "text": {
      "type": "string",
      "description": "the words as written"
+    },
+    "claim": {
+     "type": "string",
+     "description": "explicit (the source says it) or inferred (read from context, such as a heading)"
     }
    }
   },

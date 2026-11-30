@@ -1,0 +1,109 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/03.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "lash extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "eyelash extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "lash full set"
+   },
+   {
+    "@language": "en",
+    "@value": "lash set"
+   },
+   {
+    "@language": "en",
+    "@value": "lash fill"
+   },
+   {
+    "@language": "en",
+    "@value": "lash refill"
+   },
+   {
+    "@language": "en",
+    "@value": "lash removal"
+   },
+   {
+    "@language": "en",
+    "@value": "lash"
+   },
+   {
+    "@language": "en",
+    "@value": "eyelash"
+   },
+   {
+    "@language": "en",
+    "@value": "eyelash fill"
+   },
+   {
+    "@language": "en",
+    "@value": "lash extension removal"
+   },
+   {
+    "@language": "en",
+    "@value": "eyelash extension removal"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.01.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.01.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.01.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.01.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "03.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Lash extensions"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/visit"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "lashes.extensions"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/04.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/04.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/04.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Brows"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "https://openbeautystandard.org/ns#doneBy": [
+   {
+    "@value": "lash_brow"
+   },
+   {
+    "@value": "esthetician"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "brows"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "category"
+   }
+  ]
+ }
+]

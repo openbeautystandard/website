@@ -1,0 +1,74 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.01.04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "brightening facial"
+   },
+   {
+    "@language": "en",
+    "@value": "vitamin c facial"
+   },
+   {
+    "@language": "en",
+    "@value": "pigmentation facial"
+   },
+   {
+    "@language": "en",
+    "@value": "hyperpigmentation treatments"
+   },
+   {
+    "@language": "en",
+    "@value": "hyperpigmentation"
+   },
+   {
+    "@language": "en",
+    "@value": "pigmentation treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "melasma treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "dark spot treatment"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.01.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Brightening facial"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.facial.brightening"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

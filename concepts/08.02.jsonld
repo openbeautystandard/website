@@ -1,0 +1,151 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/08.02",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "lip plump"
+   },
+   {
+    "@language": "en",
+    "@value": "mini lip plump"
+   },
+   {
+    "@language": "en",
+    "@value": "facial balancing"
+   },
+   {
+    "@language": "en",
+    "@value": "filler"
+   },
+   {
+    "@language": "en",
+    "@value": "dermal filler"
+   },
+   {
+    "@language": "en",
+    "@value": "juvederm"
+   },
+   {
+    "@language": "en",
+    "@value": "restylane"
+   },
+   {
+    "@language": "en",
+    "@value": "rha"
+   },
+   {
+    "@language": "en",
+    "@value": "versa"
+   },
+   {
+    "@language": "en",
+    "@value": "volbella"
+   },
+   {
+    "@language": "en",
+    "@value": "voluma"
+   },
+   {
+    "@language": "en",
+    "@value": "vollure"
+   },
+   {
+    "@language": "en",
+    "@value": "lip enhancement"
+   },
+   {
+    "@language": "en",
+    "@value": "lip fullness"
+   },
+   {
+    "@language": "en",
+    "@value": "bellafill"
+   },
+   {
+    "@language": "en",
+    "@value": "hylenex"
+   },
+   {
+    "@language": "en",
+    "@value": "thin lips"
+   },
+   {
+    "@language": "en",
+    "@value": "poly-l-lactic acid"
+   },
+   {
+    "@language": "en",
+    "@value": "calcium hydroxylapatite"
+   },
+   {
+    "@language": "en",
+    "@value": "fuller-looking lips"
+   },
+   {
+    "@language": "en",
+    "@value": "liquid facelift"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/08"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.02.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.02.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.02.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.02.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.02.05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "08.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Fillers"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/area"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/basis"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "injectables.filler"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

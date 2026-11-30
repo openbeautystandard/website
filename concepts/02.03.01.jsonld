@@ -1,0 +1,74 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/02.03.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "acrylic"
+   },
+   {
+    "@language": "en",
+    "@value": "pink and white"
+   },
+   {
+    "@language": "en",
+    "@value": "pink white"
+   },
+   {
+    "@language": "en",
+    "@value": "ombre nails"
+   },
+   {
+    "@language": "en",
+    "@value": "acrylic nails"
+   },
+   {
+    "@language": "en",
+    "@value": "acrylic full set"
+   },
+   {
+    "@language": "en",
+    "@value": "acrylic fill"
+   },
+   {
+    "@language": "en",
+    "@value": "acrylic set"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "02.03.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Acrylic"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "nails.enhancements.acrylic"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

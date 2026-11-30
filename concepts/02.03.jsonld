@@ -1,0 +1,188 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/02.03",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "nail extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "enhancements"
+   },
+   {
+    "@language": "en",
+    "@value": "nail enhancement"
+   },
+   {
+    "@language": "en",
+    "@value": "nail full set"
+   },
+   {
+    "@language": "en",
+    "@value": "liquid gel"
+   },
+   {
+    "@language": "en",
+    "@value": "gel powder"
+   },
+   {
+    "@language": "en",
+    "@value": "powder gel"
+   },
+   {
+    "@language": "en",
+    "@value": "gel builder"
+   },
+   {
+    "@language": "en",
+    "@value": "structure gel"
+   },
+   {
+    "@language": "en",
+    "@value": "tap gel"
+   },
+   {
+    "@language": "en",
+    "@value": "t.a.p gel"
+   },
+   {
+    "@language": "en",
+    "@value": "rubber base"
+   },
+   {
+    "@language": "en",
+    "@value": "ez gel"
+   },
+   {
+    "@language": "en",
+    "@value": "enhancement removal"
+   },
+   {
+    "@language": "en",
+    "@value": "gel or enhancements"
+   },
+   {
+    "@language": "en",
+    "@value": "gel and powder removal"
+   },
+   {
+    "@language": "en",
+    "@value": "artificial enhancements"
+   },
+   {
+    "@language": "en",
+    "@value": "lcn gel"
+   },
+   {
+    "@language": "en",
+    "@value": "gel application"
+   },
+   {
+    "@language": "en",
+    "@value": "gel enhancements"
+   },
+   {
+    "@language": "en",
+    "@value": "removing enhancements"
+   },
+   {
+    "@language": "en",
+    "@value": "crystal gel"
+   },
+   {
+    "@language": "en",
+    "@value": "nail fills / maintenance"
+   },
+   {
+    "@language": "en",
+    "@value": "nail fill"
+   },
+   {
+    "@language": "en",
+    "@value": "nail maintenance"
+   },
+   {
+    "@language": "en",
+    "@value": "rebalance"
+   },
+   {
+    "@language": "en",
+    "@value": "broken nail repair"
+   },
+   {
+    "@language": "en",
+    "@value": "nail fix"
+   },
+   {
+    "@language": "en",
+    "@value": "acrylic removal"
+   },
+   {
+    "@language": "en",
+    "@value": "gel removal"
+   },
+   {
+    "@language": "en",
+    "@value": "soak off"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.03.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.03.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.03.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.03.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "02.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Nail extensions"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/visit"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/length"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "nails.enhancements"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

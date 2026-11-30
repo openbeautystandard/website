@@ -1,0 +1,70 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/03.01.02",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "hybrid"
+   },
+   {
+    "@language": "en",
+    "@value": "hybrid lashes"
+   },
+   {
+    "@language": "en",
+    "@value": "hybrid set"
+   },
+   {
+    "@language": "en",
+    "@value": "hybrid fill"
+   },
+   {
+    "@language": "en",
+    "@value": "hybrid lash extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "hybrid lash set"
+   },
+   {
+    "@language": "en",
+    "@value": "hybrid full set"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "03.01.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Hybrid"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "lashes.extensions.hybrid"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

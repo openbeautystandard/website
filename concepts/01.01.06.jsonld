@@ -1,0 +1,66 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.01.06",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "kids cut"
+   },
+   {
+    "@language": "en",
+    "@value": "children's cut"
+   },
+   {
+    "@language": "en",
+    "@value": "child's haircut"
+   },
+   {
+    "@language": "en",
+    "@value": "kids haircut"
+   },
+   {
+    "@language": "en",
+    "@value": "children's haircut"
+   },
+   {
+    "@language": "en",
+    "@value": "child cut"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.01.06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Kids' cut"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.cut.kids"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

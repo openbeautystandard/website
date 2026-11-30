@@ -1,0 +1,72 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/07.04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "makeup look"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/07"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.04.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.04.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.04.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.04.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.04.05"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.04.06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "07.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Makeup look"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "makeup.look"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ],
+  "https://openbeautystandard.org/ns#readFromMenus": [
+   {
+    "@type": "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value": false
+   }
+  ]
+ }
+]

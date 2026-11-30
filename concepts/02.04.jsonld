@@ -1,0 +1,147 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/02.04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "nail art"
+   },
+   {
+    "@language": "en",
+    "@value": "nail design"
+   },
+   {
+    "@language": "en",
+    "@value": "french"
+   },
+   {
+    "@language": "en",
+    "@value": "french tip"
+   },
+   {
+    "@language": "en",
+    "@value": "chrome"
+   },
+   {
+    "@language": "en",
+    "@value": "cat eye"
+   },
+   {
+    "@language": "en",
+    "@value": "rhinestones"
+   },
+   {
+    "@language": "en",
+    "@value": "3d art"
+   },
+   {
+    "@language": "en",
+    "@value": "hand painted design"
+   },
+   {
+    "@language": "en",
+    "@value": "3d nail"
+   },
+   {
+    "@language": "en",
+    "@value": "hand painted nail"
+   },
+   {
+    "@language": "en",
+    "@value": "french manicure"
+   },
+   {
+    "@language": "en",
+    "@value": "nail charms"
+   },
+   {
+    "@language": "en",
+    "@value": "white tip"
+   },
+   {
+    "@language": "en",
+    "@value": "marble"
+   },
+   {
+    "@language": "en",
+    "@value": "decals"
+   },
+   {
+    "@language": "en",
+    "@value": "charms"
+   },
+   {
+    "@language": "en",
+    "@value": "3d designs"
+   },
+   {
+    "@language": "en",
+    "@value": "3d sculpting"
+   },
+   {
+    "@language": "en",
+    "@value": "blooming gel"
+   },
+   {
+    "@language": "en",
+    "@value": "hand-painted nail art"
+   },
+   {
+    "@language": "en",
+    "@value": "freehand nail art"
+   },
+   {
+    "@language": "en",
+    "@value": "3d nail art"
+   },
+   {
+    "@language": "en",
+    "@value": "charms nail art"
+   },
+   {
+    "@language": "en",
+    "@value": "sculpted nail art"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "02.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Nail art"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/extent"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "nails.art"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

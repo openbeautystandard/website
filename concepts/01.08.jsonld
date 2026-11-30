@@ -1,0 +1,103 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.08",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "braid"
+   },
+   {
+    "@language": "en",
+    "@value": "braider"
+   },
+   {
+    "@language": "en",
+    "@value": "braided"
+   },
+   {
+    "@language": "en",
+    "@value": "plait"
+   },
+   {
+    "@language": "en",
+    "@value": "protective style"
+   },
+   {
+    "@language": "en",
+    "@value": "protective styling"
+   },
+   {
+    "@language": "en",
+    "@value": "braiding"
+   },
+   {
+    "@language": "en",
+    "@value": "knotless braids"
+   },
+   {
+    "@language": "en",
+    "@value": "feed-in braids"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.08.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.08.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.08.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.08.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.08.05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.08"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Braids"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/length"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/extent"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.braids"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

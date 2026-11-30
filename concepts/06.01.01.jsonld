@@ -1,0 +1,70 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.01.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "hydrafacial"
+   },
+   {
+    "@language": "en",
+    "@value": "hydra facial"
+   },
+   {
+    "@language": "en",
+    "@value": "hydradermabrasion"
+   },
+   {
+    "@language": "en",
+    "@value": "hydrodermabrasion"
+   },
+   {
+    "@language": "en",
+    "@value": "diamond glow"
+   },
+   {
+    "@language": "en",
+    "@value": "diamondglow"
+   },
+   {
+    "@language": "en",
+    "@value": "aquafacial"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.01.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "HydraFacial"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.facial.hydrafacial"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

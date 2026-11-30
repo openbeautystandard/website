@@ -1,0 +1,74 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.08.05",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "twist"
+   },
+   {
+    "@language": "en",
+    "@value": "passion twist"
+   },
+   {
+    "@language": "en",
+    "@value": "senegalese"
+   },
+   {
+    "@language": "en",
+    "@value": "marley twist"
+   },
+   {
+    "@language": "en",
+    "@value": "kinky twist"
+   },
+   {
+    "@language": "en",
+    "@value": "crochet"
+   },
+   {
+    "@language": "en",
+    "@value": "two strand"
+   },
+   {
+    "@language": "en",
+    "@value": "twists & crochet"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.08"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.08.05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Twists & crochet"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.braids.twists"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

@@ -4,39 +4,158 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open Beauty Standard</title>
-<meta name="description" content="The Open Beauty Standard (OBS) is a proposed open standard for describing, discovering and comparing beauty services across menus, software and AI agents. Coming soon.">
+<meta name="description" content="The Open Beauty Standard (OBS) is an open ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
 <link rel="canonical" href="https://openbeautystandard.org/">
-<style>
-:root { --bg: #fbfaf7; --ink: #1c1b19; --quiet: #5d5a54; --rule: #e4e0d8; --accent: #6b2e4a; }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
-main { max-width: 680px; margin: 0 auto; padding: 72px 16px 48px; }
-.mark { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 1.5rem; letter-spacing: 0.04em; }
-h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-size: 2.6rem; line-height: 1.15; margin: 32px 0 16px; }
-.lead { font-size: 1.2rem; color: var(--quiet); }
-.soon { display: inline-block; margin-top: 8px; padding: 4px 12px; border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; font-size: 0.9rem; }
-ul { padding-left: 1.2em; }
-li { margin: 6px 0; }
-code { background: #f1eee8; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
-a { color: var(--accent); }
-footer { border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px; font-size: 0.9rem; color: var(--quiet); }
-@media (max-width: 600px) { h1 { font-size: 2rem; } main { padding-top: 40px; } }
-</style>
+
+<meta property="og:title" content="Open Beauty Standard">
+<meta property="og:description" content="An open ontology for describing, discovering and comparing beauty services.">
+<meta property="og:url" content="https://openbeautystandard.org/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/static/obs.css">
+
 </head>
 <body>
-<main>
-  <div class="mark">OBS</div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" aria-hidden="true"><span>Beta</span></div>
+<header class="top">
+  <div class="top-row">
+    <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <nav aria-label="Sections" class="tabs">
+      <a href="/" aria-current="page">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
+    </nav>
+    <a class="gh" href="https://github.com/openbeautystandard">GitHub</a>
+    <details class="menu">
+      <summary aria-label="Menu">Menu</summary>
+      <nav aria-label="All pages, small screens" class="menu-panel">
+        <p class="menu-group">Get started</p><a href="/" aria-current="page">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><p class="menu-group">Specification</p><a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+        <p class="menu-group">Elsewhere</p><a href="https://github.com/openbeautystandard">GitHub</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<div class="shell">
+  <aside class="side" aria-label="All pages">
+    
+    <p class="side-title">Get started</p>
+    <a href="/" aria-current="page">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a>
+    
+    <p class="side-title">Specification</p>
+    <a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a>
+    
+    <p class="side-title">Vocabulary</p>
+    <a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
+    
+    <p class="side-title">Developers</p>
+    <a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a>
+    
+    <p class="side-title">Releases</p>
+    <a href="/releases/">Releases</a><a href="/changelog/">Changelog</a>
+    
+    <p class="side-title">Community</p>
+    <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+    
+  </aside>
+  <main id="main" class="content">
+  
+<section class="hero">
+  <span class="badge"><b>v0.9.0</b> Public draft for comment</span>
   <h1>A common language for beauty services.</h1>
-  <p class="lead">The Open Beauty Standard (OBS) is a proposed open standard for describing, discovering and comparing beauty services across menus, software and AI agents.</p>
-  <p class="soon">Coming soon</p>
-  <ul>
-    <li><strong>Permanent codes for services.</strong> Balayage is <code>01.04.06</code>, whatever a menu calls it.</li>
-    <li><strong>Facets for the variant.</strong> Partial or full, short or long, a full set or a fill: prices compared like for like.</li>
-    <li><strong>Open schemas.</strong> For sharing and searching services, over any API or AI assistant.</li>
-  </ul>
-  <p>Businesses keep their own menus, names and systems. A public draft for comment, OBS 0.9, is being prepared.</p>
-  <p><a href="https://github.com/openbeautystandard">Follow on GitHub</a></p>
-  <footer>An open industry initiative founded and maintained by <a href="https://hellorevelle.com">REVELLE</a>.</footer>
-</main>
+  <p class="lead">The Open Beauty Standard (OBS) is an open ontology for describing, discovering and comparing beauty services across menus, software and AI agents. Businesses keep their own words; OBS gives every service a permanent code and says which prices are like for like.</p>
+  <p class="cta"><a class="button" href="/specification/">Read the specification</a> <a class="button ghost" href="/whitepaper/">Read the whitepaper</a></p>
+</section>
+
+<div class="cards">
+  <a class="card" href="/specification/"><h3>Specification</h3><p>OBS Core 0.9: codes, facets, price comparison, evidence and exchange.</p></a>
+  <a class="card" href="/codes/"><h3>Codes</h3><p>Every service with its permanent code. Balayage is <code>01.04.06</code>.</p></a>
+  <a class="card" href="/playground/"><h3>Playground</h3><p>Paste a menu and see each line read into OBS, in your browser.</p></a>
+  <a class="card" href="/developers/"><h3>Developers</h3><p>Schemas, the search contract, the MCP binding and downloads.</p></a>
+  <a class="card" href="/conformance/"><h3>Conformance</h3><p>Four levels and a test runner. Self-tests, not certification.</p></a>
+  <a class="card" href="/whitepaper/"><h3>Whitepaper</h3><p><em>The Language of Beauty</em>: the problem, the evidence and the design.</p></a>
+</div>
+
+<section aria-labelledby="h-example">
+  <h2 id="h-example">Three names, one service</h2>
+  <p>Salons name services for their brand. OBS leaves every name as it is and reads it into one concept, keeping what else the line says as facets. These are the reference reader's actual answers on invented menu lines.</p>
+  <div class="example">
+    <ol class="names">
+      <li><span class="num">1</span><span class="line">The Sunlit Edit — Partial Highlights, Long Hair</span><span class="under">under “Color”</span></li><li><span class="num">2</span><span class="line">Partial Foil</span><span class="under">under “Color Services”</span></li><li><span class="num">3</span><span class="line">Full Head Foils (Long Hair)</span><span class="under">under “Color”</span></li>
+    </ol>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="concept-card">
+      <p class="kicker">Concept</p>
+      <p class="concept-name"><a href="/concepts/01.04.04/">Highlights</a></p>
+      <p><code>01.04.04</code> <code>hair.color.highlights</code></p>
+      <ul class="facet-rows">
+        <li><span class="num">1</span><span class="chip">extent: partial</span><span class="chip">length: long</span><span class="chip">basis: from</span><span class="group">price group: <code>hair.color.highlights|extent:partial|length:long</code></span></li><li><span class="num">2</span><span class="chip">extent: partial</span><span class="group">price group: <code>hair.color.highlights|extent:partial|length:unstated</code></span></li><li><span class="num">3</span><span class="chip">extent: full</span><span class="chip">length: long</span><span class="group">price group: <code>hair.color.highlights|extent:full|length:long</code></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-defines">
+  <h2 id="h-defines">What OBS defines</h2>
+  <table>
+    <thead><tr><th scope="col">Part</th><th scope="col">What it says</th><th scope="col">In 0.9.0</th></tr></thead>
+    <tbody>
+      <tr><td><a href="/codes/">Services and codes</a></td><td>What someone books, as a tree: category, service, technique, each with a permanent code (Balayage is <code>01.04.06</code>)</td><td>8 categories, 43 services, 89 techniques</td></tr>
+      <tr><td><a href="/facets/">Facets</a></td><td>What else a line says: how much, length, area, visit, for whom, level, how it's priced. They decide which prices can be compared.</td><td>9 facets</td></tr>
+      <tr><td><a href="/expertise/">Expertise</a></td><td>What someone is good with that isn't a menu line: curly hair, sensitive skin</td><td>31 terms</td></tr>
+      <tr><td><a href="/occasions/">Occasions</a></td><td>Who or what a service is for: brides, prom, a first visit</td><td>16 terms</td></tr>
+      <tr><td><a href="/salon-facts/">Salon facts</a></td><td>How a place works: walk-ins, parking, languages spoken</td><td>15 terms</td></tr>
+      <tr><td><a href="/specification/#4-the-services-tree">Relationships</a></td><td>Is a kind of, may include, is not, has facet; and evidence behind every claim about a professional</td><td>in the specification</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="two" aria-labelledby="h-why">
+  <div>
+    <h2 id="h-why">Why it exists</h2>
+    <p>In a sample of 231,605 menu lines from US salons and independent professionals, REVELLE counted 120,782 distinct service names; 88% of them appeared only once in the sample (REVELLE's index, 30 November 2026; <a href="/research/">the founding paper</a> has the method). People work around that. Search engines, booking platforms and AI agents can't.</p>
+  </div>
+  <div>
+    <h2>Who can implement it</h2>
+    <p>Booking platforms and salon software, directories and search engines, AI assistants and agent developers, educators and researchers. Anyone may implement OBS, commercially or not, without asking and without any REVELLE service. Conformance is defined in the <a href="/specification/#10-conformance">specification</a>; there is no certification.</p>
+  </div>
+</section>
+
+<section class="two" aria-labelledby="h-contribute">
+  <div>
+    <h2 id="h-contribute">How to contribute</h2>
+    <p>Propose a concept, a word menus use, or a correction. Working stylists, nail techs, estheticians, lash artists and injectors are exactly who we want to hear from. <a href="/contribute/">How proposals work</a>.</p>
+  </div>
+  <div>
+    <h2>The founding paper</h2>
+    <p><em>The Language of Beauty: An open ontology for menus, matching and AI agents</em>. REVELLE Research, Whitepaper 001. <a href="/research/">About the paper</a>.</p>
+  </div>
+</section>
+
+<section aria-labelledby="h-status">
+  <h2 id="h-status">Status</h2>
+  <table>
+    <thead><tr><th scope="col">Release</th><th scope="col">Status</th><th scope="col">Ontology</th></tr></thead>
+    <tbody><tr><td>0.9.0</td><td>Draft for review. Not approved; open issues are listed in the <a href="/specification/issues/">issue list</a>.</td><td><code>d5836a549d02</code></td></tr></tbody>
+  </table>
+</section>
+
+  </main>
+  
+</div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">OBS <span>Open Beauty Standard</span></p>
+      <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">REVELLE</a>.</p>
+      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 82767295</p>
+    </div>
+    <nav aria-label="Footer" class="foot-links">
+      <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
+      <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/privacy/">Privacy</a><a href="https://github.com/openbeautystandard">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script src="/static/nav.js"></script>
+
 </body>
 </html>

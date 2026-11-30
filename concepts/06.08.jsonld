@@ -1,0 +1,128 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.08",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "spray tan"
+   },
+   {
+    "@language": "en",
+    "@value": "spray tanning"
+   },
+   {
+    "@language": "en",
+    "@value": "airbrush tan"
+   },
+   {
+    "@language": "en",
+    "@value": "sunless tan"
+   },
+   {
+    "@language": "en",
+    "@value": "sunless tanning"
+   },
+   {
+    "@language": "en",
+    "@value": "tan"
+   },
+   {
+    "@language": "en",
+    "@value": "tanning"
+   },
+   {
+    "@language": "en",
+    "@value": "sun-free tan"
+   },
+   {
+    "@language": "en",
+    "@value": "sunless bronzing"
+   },
+   {
+    "@language": "en",
+    "@value": "sun-free bronzing"
+   },
+   {
+    "@language": "en",
+    "@value": "custom spray tan"
+   },
+   {
+    "@language": "en",
+    "@value": "airbrush tanning"
+   },
+   {
+    "@language": "en",
+    "@value": "airbrush spray tan"
+   },
+   {
+    "@language": "en",
+    "@value": "mobile spray tanning"
+   },
+   {
+    "@language": "en",
+    "@value": "mobile spray tan"
+   },
+   {
+    "@language": "en",
+    "@value": "mobile tanning"
+   },
+   {
+    "@language": "en",
+    "@value": "in-home spray tan"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.08"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Spray tan"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.tanning"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ],
+  "https://openbeautystandard.org/ns#notWith": [
+   {
+    "@language": "en",
+    "@value": "de tan"
+   },
+   {
+    "@language": "en",
+    "@value": "detan"
+   },
+   {
+    "@language": "en",
+    "@value": "de-tan"
+   },
+   {
+    "@language": "en",
+    "@value": "tan removal"
+   }
+  ]
+ }
+]

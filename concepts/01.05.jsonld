@@ -1,0 +1,97 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.05",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "straightening"
+   },
+   {
+    "@language": "en",
+    "@value": "smoothing"
+   },
+   {
+    "@language": "en",
+    "@value": "hair straightening"
+   },
+   {
+    "@language": "en",
+    "@value": "relaxed"
+   },
+   {
+    "@language": "en",
+    "@value": "permanent waving"
+   },
+   {
+    "@language": "en",
+    "@value": "chemical texturizing"
+   },
+   {
+    "@language": "en",
+    "@value": "smoothing, perms & relaxers"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.05.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.05.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.05.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.05.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Smoothing, perms & relaxers"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/length"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.texture"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ],
+  "https://openbeautystandard.org/ns#mayInclude": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.06"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.02"
+   }
+  ]
+ }
+]

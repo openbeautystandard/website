@@ -1,0 +1,147 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.06",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "ipl"
+   },
+   {
+    "@language": "en",
+    "@value": "photofacial"
+   },
+   {
+    "@language": "en",
+    "@value": "photo facial"
+   },
+   {
+    "@language": "en",
+    "@value": "bbl"
+   },
+   {
+    "@language": "en",
+    "@value": "broadband light"
+   },
+   {
+    "@language": "en",
+    "@value": "laser facial"
+   },
+   {
+    "@language": "en",
+    "@value": "laser resurfacing"
+   },
+   {
+    "@language": "en",
+    "@value": "co2"
+   },
+   {
+    "@language": "en",
+    "@value": "fraxel"
+   },
+   {
+    "@language": "en",
+    "@value": "moxi"
+   },
+   {
+    "@language": "en",
+    "@value": "halo"
+   },
+   {
+    "@language": "en",
+    "@value": "clear and brilliant"
+   },
+   {
+    "@language": "en",
+    "@value": "clear + brilliant"
+   },
+   {
+    "@language": "en",
+    "@value": "laser genesis"
+   },
+   {
+    "@language": "en",
+    "@value": "pico"
+   },
+   {
+    "@language": "en",
+    "@value": "picosure"
+   },
+   {
+    "@language": "en",
+    "@value": "laser treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "laser skin"
+   },
+   {
+    "@language": "en",
+    "@value": "laser"
+   },
+   {
+    "@language": "en",
+    "@value": "microlaserpeel"
+   },
+   {
+    "@language": "en",
+    "@value": "intense pulsed light"
+   },
+   {
+    "@language": "en",
+    "@value": "profractional"
+   },
+   {
+    "@language": "en",
+    "@value": "dpl"
+   },
+   {
+    "@language": "en",
+    "@value": "plasma resurfacing"
+   },
+   {
+    "@language": "en",
+    "@value": "laser & light"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Laser & light"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/area"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.laser"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/03.01.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "classic lashes"
+   },
+   {
+    "@language": "en",
+    "@value": "classic full set"
+   },
+   {
+    "@language": "en",
+    "@value": "classic set"
+   },
+   {
+    "@language": "en",
+    "@value": "classic fill"
+   },
+   {
+    "@language": "en",
+    "@value": "classic lash extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "classic lash set"
+   },
+   {
+    "@language": "en",
+    "@value": "classic"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "03.01.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Classic"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "lashes.extensions.classic"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

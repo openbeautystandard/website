@@ -1,0 +1,78 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/02.03.04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "hard gel"
+   },
+   {
+    "@language": "en",
+    "@value": "polygel"
+   },
+   {
+    "@language": "en",
+    "@value": "poly gel"
+   },
+   {
+    "@language": "en",
+    "@value": "gel extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "sculpted gel"
+   },
+   {
+    "@language": "en",
+    "@value": "hard gel nails"
+   },
+   {
+    "@language": "en",
+    "@value": "hard gel extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "hard gel overlay"
+   },
+   {
+    "@language": "en",
+    "@value": "hard gel & polygel"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "02.03.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Hard gel & polygel"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "nails.enhancements.hard_gel"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

@@ -1,0 +1,81 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/07.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "makeup"
+   },
+   {
+    "@language": "en",
+    "@value": "make up"
+   },
+   {
+    "@language": "en",
+    "@value": "makeup application"
+   },
+   {
+    "@language": "en",
+    "@value": "glam"
+   },
+   {
+    "@language": "en",
+    "@value": "everyday makeup"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/07"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.01.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.01.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.01.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.01.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "07.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Makeup application"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/visit"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "makeup.application"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

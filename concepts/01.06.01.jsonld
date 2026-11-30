@@ -1,0 +1,66 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.06.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "deep conditioning"
+   },
+   {
+    "@language": "en",
+    "@value": "conditioning treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "hair mask"
+   },
+   {
+    "@language": "en",
+    "@value": "moisture treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "protein treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "hydration treatment"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.06.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Deep conditioning"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.treatment.conditioning"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

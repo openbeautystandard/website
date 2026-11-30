@@ -1,0 +1,90 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/08.04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "prp"
+   },
+   {
+    "@language": "en",
+    "@value": "prf"
+   },
+   {
+    "@language": "en",
+    "@value": "platelet rich plasma"
+   },
+   {
+    "@language": "en",
+    "@value": "vampire facial"
+   },
+   {
+    "@language": "en",
+    "@value": "skinvive"
+   },
+   {
+    "@language": "en",
+    "@value": "profhilo"
+   },
+   {
+    "@language": "en",
+    "@value": "exosomes"
+   },
+   {
+    "@language": "en",
+    "@value": "polynucleotides"
+   },
+   {
+    "@language": "en",
+    "@value": "skin boosters"
+   },
+   {
+    "@language": "en",
+    "@value": "prp injections"
+   },
+   {
+    "@language": "en",
+    "@value": "prp facial"
+   },
+   {
+    "@language": "en",
+    "@value": "skin boosters & prp"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/08"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "08.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Skin boosters & PRP"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "injectables.skin_booster"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

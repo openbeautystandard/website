@@ -1,0 +1,82 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/02.01.04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "builder gel"
+   },
+   {
+    "@language": "en",
+    "@value": "structured manicure"
+   },
+   {
+    "@language": "en",
+    "@value": "structured gel"
+   },
+   {
+    "@language": "en",
+    "@value": "biab"
+   },
+   {
+    "@language": "en",
+    "@value": "gel overlay"
+   },
+   {
+    "@language": "en",
+    "@value": "overlay"
+   },
+   {
+    "@language": "en",
+    "@value": "structured gel manicure"
+   },
+   {
+    "@language": "en",
+    "@value": "builder gel overlay"
+   },
+   {
+    "@language": "en",
+    "@value": "builder in a bottle"
+   },
+   {
+    "@language": "en",
+    "@value": "structured & builder gel"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "02.01.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Structured & builder gel"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "nails.manicure.structured"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

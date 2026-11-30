@@ -1,0 +1,121 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/02.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "manicure"
+   },
+   {
+    "@language": "en",
+    "@value": "soak off"
+   },
+   {
+    "@language": "en",
+    "@value": "gel removal"
+   },
+   {
+    "@language": "en",
+    "@value": "power polish"
+   },
+   {
+    "@language": "en",
+    "@value": "long-wear polish"
+   },
+   {
+    "@language": "en",
+    "@value": "dazzle dry"
+   },
+   {
+    "@language": "en",
+    "@value": "cuticle work"
+   },
+   {
+    "@language": "en",
+    "@value": "cuticle cleaning"
+   },
+   {
+    "@language": "en",
+    "@value": "ibx"
+   },
+   {
+    "@language": "en",
+    "@value": "chipped polish"
+   },
+   {
+    "@language": "en",
+    "@value": "nail polish"
+   },
+   {
+    "@language": "en",
+    "@value": "long-lasting polish"
+   },
+   {
+    "@language": "en",
+    "@value": "chip-resistant polish"
+   },
+   {
+    "@language": "en",
+    "@value": "dazzle dry polish"
+   },
+   {
+    "@language": "en",
+    "@value": "minicure"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.01.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.01.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.01.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.01.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "02.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Manicure"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/visit"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "nails.manicure"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

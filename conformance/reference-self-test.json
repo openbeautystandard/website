@@ -1,0 +1,305 @@
+{
+ "obs_version": "0.9",
+ "registry_release": "0.9.0",
+ "profile": "obs-0.9-l4",
+ "implementation": "OBS reference implementation",
+ "tested_on": "2026-11-30",
+ "kind": "self-test, not a certification",
+ "passed": true,
+ "counts": {
+  "tests": 57,
+  "failed": 0,
+  "warnings": 0
+ },
+ "tests": [
+  {
+   "level": 1,
+   "id": "L1-registry",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-rejects-duplicate-code",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-rejects-reserved-zero",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-rejects-no-leading-zero",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-rejects-three-digit-segment",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-rejects-too-deep",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-rejects-number-not-string",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-rejects-active-in-reserved-range",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-rejects-reassigned-after-release",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-rejects-dropped-after-release",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-code-active",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-concept-uri",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "L2-schema",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "L2-extension-base",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "L2-extension-unique",
+   "passed": true
+  },
+  {
+   "level": 3,
+   "id": "L3-abstain",
+   "passed": true
+  },
+  {
+   "level": 3,
+   "id": "L3-price-group",
+   "passed": true
+  },
+  {
+   "level": 3,
+   "id": "L3-evidence",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-code-active-rejects-code-not-in-registry",
+   "passed": true
+  },
+  {
+   "level": 1,
+   "id": "L1-concept-uri-rejects-wrong-concept-uri",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "L2-schema-rejects-facet-value-not-in-obs",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "L2-schema-rejects-extension-without-https-namespace",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "L2-schema-rejects-extension-three-digits",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "L2-extension-unique-rejects-extension-collision",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "L2-schema-rejects-no-evidence",
+   "passed": true
+  },
+  {
+   "level": 3,
+   "id": "L3-price-group-rejects-package-claims-a-price-group",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "L2-schema-rejects-starting-price-without-basis",
+   "passed": true
+  },
+  {
+   "level": 3,
+   "id": "L3-abstain-rejects-unclassified-with-a-code",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-brazilian-blowout",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-brazilian-wax",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-chin-under-waxing",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-chin-no-heading",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-volume-lash-fill",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-acrylic-fill",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-combination",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-cut-includes-styling",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-package",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-mens-cut",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-kids-cut",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-partial-long",
+   "passed": true
+  },
+  {
+   "level": 2,
+   "id": "R-unknown",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-partial-long-balayage-under-250",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-no-uncertain",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-descendants-by-registry",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-no-descendants-unless-asked",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-audience-not-asked-is-no-filter",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-adults-when-asked",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-kids-when-asked",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-heading-gives-the-service",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-lash-fill-not-full-set",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-other-currency",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-unsupported-facet-ignored",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-single-visits-when-asked",
+   "passed": true
+  },
+  {
+   "level": 4,
+   "id": "L4-search-unknown-code",
+   "passed": true,
+   "detail": "error 'unknown_code', expected 'unknown_code'"
+  },
+  {
+   "level": 4,
+   "id": "L4-search-unsupported-version",
+   "passed": true,
+   "detail": "error 'unsupported_version', expected 'unsupported_version'"
+  },
+  {
+   "level": 4,
+   "id": "L4-search-invalid-facet-value",
+   "passed": true,
+   "detail": "error 'invalid_facet', expected 'invalid_facet'"
+  },
+  {
+   "level": 4,
+   "id": "L4-mcp-binding",
+   "passed": true
+  }
+ ],
+ "warnings": []
+}

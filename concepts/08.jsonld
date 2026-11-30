@@ -1,0 +1,127 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/08",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "injectable"
+   },
+   {
+    "@language": "en",
+    "@value": "cosmetic injections"
+   },
+   {
+    "@language": "en",
+    "@value": "aesthetic injections"
+   },
+   {
+    "@language": "en",
+    "@value": "injections"
+   },
+   {
+    "@language": "en",
+    "@value": "injector"
+   },
+   {
+    "@language": "en",
+    "@value": "mesotherapy"
+   },
+   {
+    "@language": "en",
+    "@value": "aesthetic medicine"
+   },
+   {
+    "@language": "en",
+    "@value": "medical aesthetics"
+   },
+   {
+    "@language": "en",
+    "@value": "aesthetic nursing"
+   },
+   {
+    "@language": "en",
+    "@value": "cosmetic medicine"
+   },
+   {
+    "@language": "en",
+    "@value": "injection services"
+   },
+   {
+    "@language": "en",
+    "@value": "injection treatments"
+   },
+   {
+    "@language": "en",
+    "@value": "nurse injection"
+   },
+   {
+    "@language": "en",
+    "@value": "injection specialist"
+   },
+   {
+    "@language": "en",
+    "@value": "injection techniques"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.05"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "08"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Injectables"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "https://openbeautystandard.org/ns#doneBy": [
+   {
+    "@value": "medical"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "injectables"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "category"
+   }
+  ]
+ }
+]

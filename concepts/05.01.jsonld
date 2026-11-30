@@ -1,0 +1,90 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/05.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "wax"
+   },
+   {
+    "@language": "en",
+    "@value": "waxing"
+   },
+   {
+    "@language": "en",
+    "@value": "brazilian wax"
+   },
+   {
+    "@language": "en",
+    "@value": "bikini wax"
+   },
+   {
+    "@language": "en",
+    "@value": "body wax"
+   },
+   {
+    "@language": "en",
+    "@value": "wax services"
+   },
+   {
+    "@language": "en",
+    "@value": "brazilian waxing"
+   },
+   {
+    "@language": "en",
+    "@value": "body waxing"
+   },
+   {
+    "@language": "en",
+    "@value": "leg wax"
+   },
+   {
+    "@language": "en",
+    "@value": "underarm wax"
+   },
+   {
+    "@language": "en",
+    "@value": "facial waxing"
+   },
+   {
+    "@language": "en",
+    "@value": "lip wax"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "05.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Waxing"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair_removal.wax"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

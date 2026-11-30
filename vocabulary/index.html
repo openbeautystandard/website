@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocabulary · Open Beauty Standard</title>
+<meta name="description" content="The Open Beauty Standard (OBS) is an open ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
+<link rel="canonical" href="https://openbeautystandard.org/vocabulary/">
+
+<meta property="og:title" content="Vocabulary">
+<meta property="og:description" content="An open ontology for describing, discovering and comparing beauty services.">
+<meta property="og:url" content="https://openbeautystandard.org/vocabulary/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/static/obs.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" aria-hidden="true"><span>Beta</span></div>
+<header class="top">
+  <div class="top-row">
+    <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <nav aria-label="Sections" class="tabs">
+      <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
+    </nav>
+    <a class="gh" href="https://github.com/openbeautystandard">GitHub</a>
+    <details class="menu">
+      <summary aria-label="Menu">Menu</summary>
+      <nav aria-label="All pages, small screens" class="menu-panel">
+        <p class="menu-group">Get started</p><a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><p class="menu-group">Specification</p><a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/vocabulary/" aria-current="page">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+        <p class="menu-group">Elsewhere</p><a href="https://github.com/openbeautystandard">GitHub</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<div class="shell">
+  <aside class="side" aria-label="All pages">
+    
+    <p class="side-title">Get started</p>
+    <a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a>
+    
+    <p class="side-title">Specification</p>
+    <a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a>
+    
+    <p class="side-title">Vocabulary</p>
+    <a href="/codes/">Codes</a><a href="/vocabulary/" aria-current="page">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
+    
+    <p class="side-title">Developers</p>
+    <a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a>
+    
+    <p class="side-title">Releases</p>
+    <a href="/releases/">Releases</a><a href="/changelog/">Changelog</a>
+    
+    <p class="side-title">Community</p>
+    <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+    
+  </aside>
+  <main id="main" class="content wide">
+  
+<h1>Vocabulary</h1>
+<p class="lead">Every service concept in OBS 0.9.0: 8 categories, 43 services and 89 techniques. Each has a permanent code, a key and its own page. Words are the ways menus write it.</p>
+<form class="search" role="search" onsubmit="return false">
+  <label for="q">Search labels, codes, keys and words</label>
+  <input id="q" type="search" placeholder="balayage, 01.04, lash fill…" autocomplete="off">
+  <label for="cat">Category</label>
+  <select id="cat"><option value="">All</option><option value="hair">Hair</option><option value="nails">Nails</option><option value="lashes">Lashes</option><option value="brows">Brows</option><option value="hair_removal">Hair removal</option><option value="skin">Skin &amp; body</option><option value="makeup">Makeup</option><option value="injectables">Injectables</option></select>
+  <p id="count" class="quiet" aria-live="polite"></p>
+</form>
+<div class="tree">
+
+<details class="cat" data-cat="hair" open>
+  <summary><a href="/concepts/01/">Hair</a> <code>01</code> <code>hair</code></summary>
+  <ul>
+  
+    <li class="term" data-cat="hair" data-find="01.01 hair.cut haircut haircut hair cut cut trim cut and style clipper cut neck trim layers shape up cutting haircutting hair cutting clipper cutting dry cutting precision haircutting shag mullet women&#39;s haircut undercut layering texturizing hair trimming bang trimming women&#39;s cuts new client womens haircut 01.01.01 hair.cut.precision precision cut precision cut razor cut razor cutting precision cutting 01.01.02 hair.cut.curly curly cut curly cut curl cut devacut deva cut rezo rezo cut dry cut ouidad curl by curl 01.01.03 hair.cut.bob bob &amp; pixie bob lob pixie pixie cut bobs and lobs bob &amp; pixie 01.01.04 hair.cut.bangs bang trim bang trim bangs fringe bangs and fringe 01.01.05 hair.cut.men men&#39;s cut men&#39;s haircut men&#39;s cut gents cut gentleman&#39;s cut men&#39;s detail fade 01.01.06 hair.cut.kids kids&#39; cut kids cut children&#39;s cut child&#39;s haircut kids haircut children&#39;s haircut child cut"><a href="/concepts/01.01/">Haircut</a> <code>01.01</code> <code>hair.cut</code>
+      <ul><li class="term" data-cat="hair" data-find="01.01.01 hair.cut.precision precision cut precision cut razor cut razor cutting precision cutting"><a href="/concepts/01.01.01/">Precision cut</a> <code>01.01.01</code> <code>hair.cut.precision</code></li><li class="term" data-cat="hair" data-find="01.01.02 hair.cut.curly curly cut curly cut curl cut devacut deva cut rezo rezo cut dry cut ouidad curl by curl"><a href="/concepts/01.01.02/">Curly cut</a> <code>01.01.02</code> <code>hair.cut.curly</code></li><li class="term" data-cat="hair" data-find="01.01.03 hair.cut.bob bob &amp; pixie bob lob pixie pixie cut bobs and lobs bob &amp; pixie"><a href="/concepts/01.01.03/">Bob &amp; pixie</a> <code>01.01.03</code> <code>hair.cut.bob</code></li><li class="term" data-cat="hair" data-find="01.01.04 hair.cut.bangs bang trim bang trim bangs fringe bangs and fringe"><a href="/concepts/01.01.04/">Bang trim</a> <code>01.01.04</code> <code>hair.cut.bangs</code></li><li class="term" data-cat="hair" data-find="01.01.05 hair.cut.men men&#39;s cut men&#39;s haircut men&#39;s cut gents cut gentleman&#39;s cut men&#39;s detail fade"><a href="/concepts/01.01.05/">Men&#39;s cut</a> <code>01.01.05</code> <code>hair.cut.men</code></li><li class="term" data-cat="hair" data-find="01.01.06 hair.cut.kids kids&#39; cut kids cut children&#39;s cut child&#39;s haircut kids haircut children&#39;s haircut child cut"><a href="/concepts/01.01.06/">Kids&#39; cut</a> <code>01.01.06</code> <code>hair.cut.kids</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="hair" data-find="01.02 hair.styling blowout &amp; styling shampoo shampoo and blow dry shampoo blow dry blowout blow out blow dry blowdry shampoo and style wash and style shampoo style wash style style styling flat iron curling iron hair styling event hair formal styling special occasion hair special occasion styling event styling roller set rod set ballet bun sculpted bun flat ironing up dos half up upstyle blow drying wash and set shampoo and set diffusing wash and press vintage styles blowout &amp; styling 01.02.01 hair.styling.updo updo updo up-do formal style special occasion style ponytail 01.02.02 hair.styling.curls waves &amp; curls beach waves curls waves hollywood waves waves and curls"><a href="/concepts/01.02/">Blowout &amp; styling</a> <code>01.02</code> <code>hair.styling</code>
+      <ul><li class="term" data-cat="hair" data-find="01.02.01 hair.styling.updo updo updo up-do formal style special occasion style ponytail"><a href="/concepts/01.02.01/">Updo</a> <code>01.02.01</code> <code>hair.styling.updo</code></li><li class="term" data-cat="hair" data-find="01.02.02 hair.styling.curls waves &amp; curls beach waves curls waves hollywood waves waves and curls"><a href="/concepts/01.02.02/">Waves &amp; curls</a> <code>01.02.02</code> <code>hair.styling.curls</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="hair" data-find="01.03 hair.bridal bridal hair bridal bride bridesmaid wedding hair bridal party bridal trial bridal hair wedding bridal styling "><a href="/concepts/01.03/">Bridal hair</a> <code>01.03</code> <code>hair.bridal</code>
+      
+    </li>
+  
+    <li class="term" data-cat="hair" data-find="01.04 hair.color hair color hair color coloring tint dye colorist retouch brunette reds red hair redhead rich reds vibrant reds custom reds going darker natural tones unwanted tones tone and shine 01.04.01 hair.color.all_over all-over color all over color single process single color base color global color one process permanent color demi permanent semi permanent color retouch process color color 01.04.02 hair.color.roots root touch-up root touch-up root touch-ups root retouch root coverage root maintenance regrowth touch-up root smudging shadow rooting color melt colormelt root touchup root color roots 01.04.03 hair.color.root_smudge root smudge &amp; shadow root root smudge shadow root root melt root shadow root tap root smudge &amp; shadow root 01.04.04 hair.color.highlights highlights highlight foil foiling babylights baby lights teasylights partial foil full foil partial highlight full highlight low lights hi/lo lights teasy lights microfoil peekaboo dimensional brunettes brightness and dimension foil highlights 01.04.05 hair.color.lowlights lowlights lowlight 01.04.06 hair.color.balayage balayage ombre sombre foilayage balayage lived in hand painted foilyage hair painting hand painting foilage foliage foiliage paint between air touch airtouch bayalage pintura hand painted color hand-painted highlights 01.04.07 hair.color.lived_in lived-in color lived-in color lived in blonde low maintenance color 01.04.08 hair.color.dimensional dimensional color dimension dimensional dimensional color dimensional blonde 01.04.09 hair.color.blonding blonding double process bleach and tone lightening platinum blonde blonding blond bleach bleach wash bleach work lightener glazing base break lightened looks bronde 01.04.10 hair.color.gray gray coverage &amp; blending grey blending grey coverage gray blend silver gray coverage &amp; blending 01.04.11 hair.color.vivid vivid color vivid fashion color creative color pastel fashion shades vivid color 01.04.12 hair.color.correction color correction color correction corrective color 01.04.13 hair.color.gloss gloss &amp; toner gloss glaze toner tone toning glossing toning and gloss gloss &amp; toner 01.04.14 hair.color.clean clean color clean color ammonia free color organic color"><a href="/concepts/01.04/">Hair color</a> <code>01.04</code> <code>hair.color</code>
+      <ul><li class="term" data-cat="hair" data-find="01.04.01 hair.color.all_over all-over color all over color single process single color base color global color one process permanent color demi permanent semi permanent color retouch process color color"><a href="/concepts/01.04.01/">All-over color</a> <code>01.04.01</code> <code>hair.color.all_over</code></li><li class="term" data-cat="hair" data-find="01.04.02 hair.color.roots root touch-up root touch-up root touch-ups root retouch root coverage root maintenance regrowth touch-up root smudging shadow rooting color melt colormelt root touchup root color roots"><a href="/concepts/01.04.02/">Root touch-up</a> <code>01.04.02</code> <code>hair.color.roots</code></li><li class="term" data-cat="hair" data-find="01.04.03 hair.color.root_smudge root smudge &amp; shadow root root smudge shadow root root melt root shadow root tap root smudge &amp; shadow root"><a href="/concepts/01.04.03/">Root smudge &amp; shadow root</a> <code>01.04.03</code> <code>hair.color.root_smudge</code></li><li class="term" data-cat="hair" data-find="01.04.04 hair.color.highlights highlights highlight foil foiling babylights baby lights teasylights partial foil full foil partial highlight full highlight low lights hi/lo lights teasy lights microfoil peekaboo dimensional brunettes brightness and dimension foil highlights"><a href="/concepts/01.04.04/">Highlights</a> <code>01.04.04</code> <code>hair.color.highlights</code></li><li class="term" data-cat="hair" data-find="01.04.05 hair.color.lowlights lowlights lowlight"><a href="/concepts/01.04.05/">Lowlights</a> <code>01.04.05</code> <code>hair.color.lowlights</code></li><li class="term" data-cat="hair" data-find="01.04.06 hair.color.balayage balayage ombre sombre foilayage balayage lived in hand painted foilyage hair painting hand painting foilage foliage foiliage paint between air touch airtouch bayalage pintura hand painted color hand-painted highlights"><a href="/concepts/01.04.06/">Balayage</a> <code>01.04.06</code> <code>hair.color.balayage</code></li><li class="term" data-cat="hair" data-find="01.04.07 hair.color.lived_in lived-in color lived-in color lived in blonde low maintenance color"><a href="/concepts/01.04.07/">Lived-in color</a> <code>01.04.07</code> <code>hair.color.lived_in</code></li><li class="term" data-cat="hair" data-find="01.04.08 hair.color.dimensional dimensional color dimension dimensional dimensional color dimensional blonde"><a href="/concepts/01.04.08/">Dimensional color</a> <code>01.04.08</code> <code>hair.color.dimensional</code></li><li class="term" data-cat="hair" data-find="01.04.09 hair.color.blonding blonding double process bleach and tone lightening platinum blonde blonding blond bleach bleach wash bleach work lightener glazing base break lightened looks bronde"><a href="/concepts/01.04.09/">Blonding</a> <code>01.04.09</code> <code>hair.color.blonding</code></li><li class="term" data-cat="hair" data-find="01.04.10 hair.color.gray gray coverage &amp; blending grey blending grey coverage gray blend silver gray coverage &amp; blending"><a href="/concepts/01.04.10/">Gray coverage &amp; blending</a> <code>01.04.10</code> <code>hair.color.gray</code></li><li class="term" data-cat="hair" data-find="01.04.11 hair.color.vivid vivid color vivid fashion color creative color pastel fashion shades vivid color"><a href="/concepts/01.04.11/">Vivid color</a> <code>01.04.11</code> <code>hair.color.vivid</code></li><li class="term" data-cat="hair" data-find="01.04.12 hair.color.correction color correction color correction corrective color"><a href="/concepts/01.04.12/">Color correction</a> <code>01.04.12</code> <code>hair.color.correction</code></li><li class="term" data-cat="hair" data-find="01.04.13 hair.color.gloss gloss &amp; toner gloss glaze toner tone toning glossing toning and gloss gloss &amp; toner"><a href="/concepts/01.04.13/">Gloss &amp; toner</a> <code>01.04.13</code> <code>hair.color.gloss</code></li><li class="term" data-cat="hair" data-find="01.04.14 hair.color.clean clean color clean color ammonia free color organic color"><a href="/concepts/01.04.14/">Clean color</a> <code>01.04.14</code> <code>hair.color.clean</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="hair" data-find="01.05 hair.texture smoothing, perms &amp; relaxers straightening smoothing hair straightening relaxed permanent waving chemical texturizing smoothing, perms &amp; relaxers 01.05.01 hair.texture.keratin keratin &amp; smoothing brazilian blowout keratin smoothing treatment keratin complex cezanne express blowout treatment keratin treatment keratin smoothing keratin &amp; smoothing 01.05.02 hair.texture.japanese japanese straightening japanese straightening 01.05.03 hair.texture.relaxer relaxer relaxer texturizer 01.05.04 hair.texture.perm perm perm permanent wave spiral perm body wave"><a href="/concepts/01.05/">Smoothing, perms &amp; relaxers</a> <code>01.05</code> <code>hair.texture</code>
+      <ul><li class="term" data-cat="hair" data-find="01.05.01 hair.texture.keratin keratin &amp; smoothing brazilian blowout keratin smoothing treatment keratin complex cezanne express blowout treatment keratin treatment keratin smoothing keratin &amp; smoothing"><a href="/concepts/01.05.01/">Keratin &amp; smoothing</a> <code>01.05.01</code> <code>hair.texture.keratin</code></li><li class="term" data-cat="hair" data-find="01.05.02 hair.texture.japanese japanese straightening japanese straightening"><a href="/concepts/01.05.02/">Japanese straightening</a> <code>01.05.02</code> <code>hair.texture.japanese</code></li><li class="term" data-cat="hair" data-find="01.05.03 hair.texture.relaxer relaxer relaxer texturizer"><a href="/concepts/01.05.03/">Relaxer</a> <code>01.05.03</code> <code>hair.texture.relaxer</code></li><li class="term" data-cat="hair" data-find="01.05.04 hair.texture.perm perm perm permanent wave spiral perm body wave"><a href="/concepts/01.05.04/">Perm</a> <code>01.05.04</code> <code>hair.texture.perm</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="hair" data-find="01.06 hair.treatment hair treatments hair treatment deep conditioner wellaplex fusio dose hair elixir split end gloss treatment shine treatment reconstructor reconstructing treatment deep condition malibu treatment malibu clarifying treatment scalp exfoliation hair health hot oil treatment metal detox demineralizing treatment bonding treatment bond-building treatment chelating treatment clarifying wash repair treatment keravive hydrascalp curl detox hair detox clarifying shampoo hair clarifying deep oiling 01.06.01 hair.treatment.conditioning deep conditioning deep conditioning conditioning treatment hair mask moisture treatment protein treatment hydration treatment 01.06.02 hair.treatment.bond_repair bond repair olaplex k18 bond repair bond builder bond building 01.06.03 hair.treatment.scalp scalp care &amp; head spa head spa scalp treatment scalp massage scalp facial scalp detox scalp care scalp care &amp; head spa"><a href="/concepts/01.06/">Hair treatments</a> <code>01.06</code> <code>hair.treatment</code>
+      <ul><li class="term" data-cat="hair" data-find="01.06.01 hair.treatment.conditioning deep conditioning deep conditioning conditioning treatment hair mask moisture treatment protein treatment hydration treatment"><a href="/concepts/01.06.01/">Deep conditioning</a> <code>01.06.01</code> <code>hair.treatment.conditioning</code></li><li class="term" data-cat="hair" data-find="01.06.02 hair.treatment.bond_repair bond repair olaplex k18 bond repair bond builder bond building"><a href="/concepts/01.06.02/">Bond repair</a> <code>01.06.02</code> <code>hair.treatment.bond_repair</code></li><li class="term" data-cat="hair" data-find="01.06.03 hair.treatment.scalp scalp care &amp; head spa head spa scalp treatment scalp massage scalp facial scalp detox scalp care scalp care &amp; head spa"><a href="/concepts/01.06.03/">Scalp care &amp; head spa</a> <code>01.06.03</code> <code>hair.treatment.scalp</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="hair" data-find="01.07 hair.extensions extensions &amp; wigs extension tapein handtied k tip ktip itip fusion sewin clip in hair replacement sew ins tape ins weft installation hair tinsel tinsel microlinks mesh integration hair system hairpiece custom hairpieces alternative hair added length adding length bring their own hair bringing their own hair micro point links hair strips weaving hair weaving hair additions hair pieces long-wear installs hair extensions hand-tied extensions extension install extensions &amp; wigs 01.07.01 hair.extensions.tape_in tape-in tape-in 01.07.02 hair.extensions.hand_tied hand-tied &amp; beaded rows hand tied beaded rows weft nbr invisible bead hand-tied and beaded rows 01.07.03 hair.extensions.k_tip k-tip &amp; fusion k-tip and fusion 01.07.04 hair.extensions.i_tip i-tip i-tip 01.07.05 hair.extensions.sew_in sew-in &amp; weave sew in weave quick weave closure frontal sew-in and weaves 01.07.06 hair.extensions.wigs wigs &amp; toppers wig wig install unit install topper wigs and toppers 01.07.07 hair.extensions.clip_in clip-ins clip-ins"><a href="/concepts/01.07/">Extensions &amp; wigs</a> <code>01.07</code> <code>hair.extensions</code>
+      <ul><li class="term" data-cat="hair" data-find="01.07.01 hair.extensions.tape_in tape-in tape-in"><a href="/concepts/01.07.01/">Tape-in</a> <code>01.07.01</code> <code>hair.extensions.tape_in</code></li><li class="term" data-cat="hair" data-find="01.07.02 hair.extensions.hand_tied hand-tied &amp; beaded rows hand tied beaded rows weft nbr invisible bead hand-tied and beaded rows"><a href="/concepts/01.07.02/">Hand-tied &amp; beaded rows</a> <code>01.07.02</code> <code>hair.extensions.hand_tied</code></li><li class="term" data-cat="hair" data-find="01.07.03 hair.extensions.k_tip k-tip &amp; fusion k-tip and fusion"><a href="/concepts/01.07.03/">K-tip &amp; fusion</a> <code>01.07.03</code> <code>hair.extensions.k_tip</code></li><li class="term" data-cat="hair" data-find="01.07.04 hair.extensions.i_tip i-tip i-tip"><a href="/concepts/01.07.04/">I-tip</a> <code>01.07.04</code> <code>hair.extensions.i_tip</code></li><li class="term" data-cat="hair" data-find="01.07.05 hair.extensions.sew_in sew-in &amp; weave sew in weave quick weave closure frontal sew-in and weaves"><a href="/concepts/01.07.05/">Sew-in &amp; weave</a> <code>01.07.05</code> <code>hair.extensions.sew_in</code></li><li class="term" data-cat="hair" data-find="01.07.06 hair.extensions.wigs wigs &amp; toppers wig wig install unit install topper wigs and toppers"><a href="/concepts/01.07.06/">Wigs &amp; toppers</a> <code>01.07.06</code> <code>hair.extensions.wigs</code></li><li class="term" data-cat="hair" data-find="01.07.07 hair.extensions.clip_in clip-ins clip-ins"><a href="/concepts/01.07.07/">Clip-ins</a> <code>01.07.07</code> <code>hair.extensions.clip_in</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="hair" data-find="01.08 hair.braids braids braid braider braided plait protective style protective styling braiding knotless braids feed-in braids 01.08.01 hair.braids.knotless knotless knotless 01.08.02 hair.braids.box box braids box braid jumbo braid micro braid individual braid single braid poetic justice 01.08.03 hair.braids.cornrows stitch braids &amp; cornrows stitch braid stitch feed in feedin cornrow straight back braid down braided ponytail corn rows stitch braids &amp; cornrows 01.08.04 hair.braids.styles fulani fulani tribal braid lemonade braid goddess braid boho bohemian ghana braid 01.08.05 hair.braids.twists twists &amp; crochet twist passion twist senegalese marley twist kinky twist crochet two strand twists &amp; crochet"><a href="/concepts/01.08/">Braids</a> <code>01.08</code> <code>hair.braids</code>
+      <ul><li class="term" data-cat="hair" data-find="01.08.01 hair.braids.knotless knotless knotless"><a href="/concepts/01.08.01/">Knotless</a> <code>01.08.01</code> <code>hair.braids.knotless</code></li><li class="term" data-cat="hair" data-find="01.08.02 hair.braids.box box braids box braid jumbo braid micro braid individual braid single braid poetic justice"><a href="/concepts/01.08.02/">Box braids</a> <code>01.08.02</code> <code>hair.braids.box</code></li><li class="term" data-cat="hair" data-find="01.08.03 hair.braids.cornrows stitch braids &amp; cornrows stitch braid stitch feed in feedin cornrow straight back braid down braided ponytail corn rows stitch braids &amp; cornrows"><a href="/concepts/01.08.03/">Stitch braids &amp; cornrows</a> <code>01.08.03</code> <code>hair.braids.cornrows</code></li><li class="term" data-cat="hair" data-find="01.08.04 hair.braids.styles fulani fulani tribal braid lemonade braid goddess braid boho bohemian ghana braid"><a href="/concepts/01.08.04/">Fulani</a> <code>01.08.04</code> <code>hair.braids.styles</code></li><li class="term" data-cat="hair" data-find="01.08.05 hair.braids.twists twists &amp; crochet twist passion twist senegalese marley twist kinky twist crochet two strand twists &amp; crochet"><a href="/concepts/01.08.05/">Twists &amp; crochet</a> <code>01.08.05</code> <code>hair.braids.twists</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="hair" data-find="01.09 hair.locs locs loc retwist re-twist starter locs interlocking sisterlocks microlocs loc maintenance faux locs loctician dreadlock interlock dread dread upkeep faux locks interlocs retightening palm roll comb coil "><a href="/concepts/01.09/">Locs</a> <code>01.09</code> <code>hair.locs</code>
+      
+    </li>
+  
+    <li class="term" data-cat="hair" data-find="01.10 hair.natural natural hair care wash and go twist out detangle detangling natural hair natural hair care textured hair texture coily curly hair 4c finger coils bantu knots miracle knots 01.10.01 hair.natural.silk_press silk press silk press press and curl silk out"><a href="/concepts/01.10/">Natural hair care</a> <code>01.10</code> <code>hair.natural</code>
+      <ul><li class="term" data-cat="hair" data-find="01.10.01 hair.natural.silk_press silk press silk press press and curl silk out"><a href="/concepts/01.10.01/">Silk press</a> <code>01.10.01</code> <code>hair.natural.silk_press</code></li></ul>
+    </li>
+  
+  </ul>
+</details>
+
+<details class="cat" data-cat="nails" open>
+  <summary><a href="/concepts/02/">Nails</a> <code>02</code> <code>nails</code></summary>
+  <ul>
+  
+    <li class="term" data-cat="nails" data-find="02.01 nails.manicure manicure manicure soak off gel removal power polish long-wear polish dazzle dry cuticle work cuticle cleaning ibx chipped polish nail polish long-lasting polish chip-resistant polish dazzle dry polish minicure 02.01.01 nails.manicure.classic classic manicure polish change regular polish basic manicure regular manicure classic manicure polish manicure natural nail care natural nails natural nail manicure nail health cuticle care 02.01.02 nails.manicure.gel gel manicure gel polish gel color gel manicure shellac gel polish change gel polish manicure shellac manicure 02.01.03 nails.manicure.russian russian manicure russian manicure e-file manicure dry manicure efile manicure 02.01.04 nails.manicure.structured structured &amp; builder gel builder gel structured manicure structured gel biab gel overlay overlay structured gel manicure builder gel overlay builder in a bottle structured &amp; builder gel"><a href="/concepts/02.01/">Manicure</a> <code>02.01</code> <code>nails.manicure</code>
+      <ul><li class="term" data-cat="nails" data-find="02.01.01 nails.manicure.classic classic manicure polish change regular polish basic manicure regular manicure classic manicure polish manicure natural nail care natural nails natural nail manicure nail health cuticle care"><a href="/concepts/02.01.01/">Classic manicure</a> <code>02.01.01</code> <code>nails.manicure.classic</code></li><li class="term" data-cat="nails" data-find="02.01.02 nails.manicure.gel gel manicure gel polish gel color gel manicure shellac gel polish change gel polish manicure shellac manicure"><a href="/concepts/02.01.02/">Gel manicure</a> <code>02.01.02</code> <code>nails.manicure.gel</code></li><li class="term" data-cat="nails" data-find="02.01.03 nails.manicure.russian russian manicure russian manicure e-file manicure dry manicure efile manicure"><a href="/concepts/02.01.03/">Russian manicure</a> <code>02.01.03</code> <code>nails.manicure.russian</code></li><li class="term" data-cat="nails" data-find="02.01.04 nails.manicure.structured structured &amp; builder gel builder gel structured manicure structured gel biab gel overlay overlay structured gel manicure builder gel overlay builder in a bottle structured &amp; builder gel"><a href="/concepts/02.01.04/">Structured &amp; builder gel</a> <code>02.01.04</code> <code>nails.manicure.structured</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="nails" data-find="02.02 nails.pedicure pedicure pedicure foot care callus treatment callus removal callus care paraffin treatment sugar scrub sea salt scrub sea salt soak foot scrub medical pedicure 02.02.01 nails.pedicure.classic classic pedicure classic pedicure basic pedicure regular pedicure 02.02.02 nails.pedicure.gel gel pedicure gel pedicure pedicure gel gel polish pedicure pedicure with gel gel toes 02.02.03 nails.pedicure.spa spa pedicure spa pedicure deluxe pedicure jelly pedicure luxury pedicure signature pedicure hot stone pedicure volcano pedicure"><a href="/concepts/02.02/">Pedicure</a> <code>02.02</code> <code>nails.pedicure</code>
+      <ul><li class="term" data-cat="nails" data-find="02.02.01 nails.pedicure.classic classic pedicure classic pedicure basic pedicure regular pedicure"><a href="/concepts/02.02.01/">Classic pedicure</a> <code>02.02.01</code> <code>nails.pedicure.classic</code></li><li class="term" data-cat="nails" data-find="02.02.02 nails.pedicure.gel gel pedicure gel pedicure pedicure gel gel polish pedicure pedicure with gel gel toes"><a href="/concepts/02.02.02/">Gel pedicure</a> <code>02.02.02</code> <code>nails.pedicure.gel</code></li><li class="term" data-cat="nails" data-find="02.02.03 nails.pedicure.spa spa pedicure spa pedicure deluxe pedicure jelly pedicure luxury pedicure signature pedicure hot stone pedicure volcano pedicure"><a href="/concepts/02.02.03/">Spa pedicure</a> <code>02.02.03</code> <code>nails.pedicure.spa</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="nails" data-find="02.03 nails.enhancements nail extensions nail extensions enhancements nail enhancement nail full set liquid gel gel powder powder gel gel builder structure gel tap gel t.a.p gel rubber base ez gel enhancement removal gel or enhancements gel and powder removal artificial enhancements lcn gel gel application gel enhancements removing enhancements crystal gel nail fills / maintenance nail fill nail maintenance rebalance broken nail repair nail fix acrylic removal gel removal soak off 02.03.01 nails.enhancements.acrylic acrylic acrylic pink and white pink white ombre nails acrylic nails acrylic full set acrylic fill acrylic set 02.03.02 nails.enhancements.gel_x gel-x gel-x gelx soft gel extensions apres soft gel gel-x extensions gel-x nails soft gel tips 02.03.03 nails.enhancements.dip dip powder dip dip powder dipping powder sns dipping dip powder nails sns nails dip manicure 02.03.04 nails.enhancements.hard_gel hard gel &amp; polygel hard gel polygel poly gel gel extensions sculpted gel hard gel nails hard gel extensions hard gel overlay hard gel &amp; polygel"><a href="/concepts/02.03/">Nail extensions</a> <code>02.03</code> <code>nails.enhancements</code>
+      <ul><li class="term" data-cat="nails" data-find="02.03.01 nails.enhancements.acrylic acrylic acrylic pink and white pink white ombre nails acrylic nails acrylic full set acrylic fill acrylic set"><a href="/concepts/02.03.01/">Acrylic</a> <code>02.03.01</code> <code>nails.enhancements.acrylic</code></li><li class="term" data-cat="nails" data-find="02.03.02 nails.enhancements.gel_x gel-x gel-x gelx soft gel extensions apres soft gel gel-x extensions gel-x nails soft gel tips"><a href="/concepts/02.03.02/">Gel-X</a> <code>02.03.02</code> <code>nails.enhancements.gel_x</code></li><li class="term" data-cat="nails" data-find="02.03.03 nails.enhancements.dip dip powder dip dip powder dipping powder sns dipping dip powder nails sns nails dip manicure"><a href="/concepts/02.03.03/">Dip powder</a> <code>02.03.03</code> <code>nails.enhancements.dip</code></li><li class="term" data-cat="nails" data-find="02.03.04 nails.enhancements.hard_gel hard gel &amp; polygel hard gel polygel poly gel gel extensions sculpted gel hard gel nails hard gel extensions hard gel overlay hard gel &amp; polygel"><a href="/concepts/02.03.04/">Hard gel &amp; polygel</a> <code>02.03.04</code> <code>nails.enhancements.hard_gel</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="nails" data-find="02.04 nails.art nail art nail art nail design french french tip chrome cat eye rhinestones 3d art hand painted design 3d nail hand painted nail french manicure nail charms white tip marble decals charms 3d designs 3d sculpting blooming gel hand-painted nail art freehand nail art 3d nail art charms nail art sculpted nail art "><a href="/concepts/02.04/">Nail art</a> <code>02.04</code> <code>nails.art</code>
+      
+    </li>
+  
+  </ul>
+</details>
+
+<details class="cat" data-cat="lashes" open>
+  <summary><a href="/concepts/03/">Lashes</a> <code>03</code> <code>lashes</code></summary>
+  <ul>
+  
+    <li class="term" data-cat="lashes" data-find="03.01 lashes.extensions lash extensions lash extensions eyelash extensions lash full set lash set lash fill lash refill lash removal lash eyelash eyelash fill lash extension removal eyelash extension removal 03.01.01 lashes.extensions.classic classic classic lashes classic full set classic set classic fill classic lash extensions classic lash set classic 03.01.02 lashes.extensions.hybrid hybrid hybrid hybrid lashes hybrid set hybrid fill hybrid lash extensions hybrid lash set hybrid full set 03.01.03 lashes.extensions.volume volume volume lashes volume set volume fill russian volume wispy wet set anime lashes volume volume lash extensions volume lash set volume full set 03.01.04 lashes.extensions.mega_volume mega volume mega volume lashes mega volume mega volume lash extensions mega volume set"><a href="/concepts/03.01/">Lash extensions</a> <code>03.01</code> <code>lashes.extensions</code>
+      <ul><li class="term" data-cat="lashes" data-find="03.01.01 lashes.extensions.classic classic classic lashes classic full set classic set classic fill classic lash extensions classic lash set classic"><a href="/concepts/03.01.01/">Classic</a> <code>03.01.01</code> <code>lashes.extensions.classic</code></li><li class="term" data-cat="lashes" data-find="03.01.02 lashes.extensions.hybrid hybrid hybrid hybrid lashes hybrid set hybrid fill hybrid lash extensions hybrid lash set hybrid full set"><a href="/concepts/03.01.02/">Hybrid</a> <code>03.01.02</code> <code>lashes.extensions.hybrid</code></li><li class="term" data-cat="lashes" data-find="03.01.03 lashes.extensions.volume volume volume lashes volume set volume fill russian volume wispy wet set anime lashes volume volume lash extensions volume lash set volume full set"><a href="/concepts/03.01.03/">Volume</a> <code>03.01.03</code> <code>lashes.extensions.volume</code></li><li class="term" data-cat="lashes" data-find="03.01.04 lashes.extensions.mega_volume mega volume mega volume lashes mega volume mega volume lash extensions mega volume set"><a href="/concepts/03.01.04/">Mega volume</a> <code>03.01.04</code> <code>lashes.extensions.mega_volume</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="lashes" data-find="03.02 lashes.lift lash lift lash lift lash perm eyelash lift keratin lash lift korean lash lift korean lash lash lifting lift and tint lash lift &amp; tint lash lift tint lash lift with tint "><a href="/concepts/03.02/">Lash lift</a> <code>03.02</code> <code>lashes.lift</code>
+      
+    </li>
+  
+    <li class="term" data-cat="lashes" data-find="03.03 lashes.tint lash tint lash tint eyelash tint lash tinting eyelash tinting "><a href="/concepts/03.03/">Lash tint</a> <code>03.03</code> <code>lashes.tint</code>
+      
+    </li>
+  
+  </ul>
+</details>
+
+<details class="cat" data-cat="brows" open>
+  <summary><a href="/concepts/04/">Brows</a> <code>04</code> <code>brows</code></summary>
+  <ul>
+  
+    <li class="term" data-cat="brows" data-find="04.01 brows.shaping brow shaping brow shaping eyebrow shaping brow design brow mapping brow clean up brow cleanup brows eyebrows tweezing brow shape brow sculpting brow service 04.01.01 brows.shaping.wax brow wax brow wax eyebrow wax brow waxing eyebrow waxing 04.01.02 brows.shaping.thread brow threading brow threading eyebrow threading brow thread eyebrow thread"><a href="/concepts/04.01/">Brow shaping</a> <code>04.01</code> <code>brows.shaping</code>
+      <ul><li class="term" data-cat="brows" data-find="04.01.01 brows.shaping.wax brow wax brow wax eyebrow wax brow waxing eyebrow waxing"><a href="/concepts/04.01.01/">Brow wax</a> <code>04.01.01</code> <code>brows.shaping.wax</code></li><li class="term" data-cat="brows" data-find="04.01.02 brows.shaping.thread brow threading brow threading eyebrow threading brow thread eyebrow thread"><a href="/concepts/04.01.02/">Brow threading</a> <code>04.01.02</code> <code>brows.shaping.thread</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="brows" data-find="04.02 brows.tint brow tint &amp; henna brow tint eyebrow tint brow tinting brow henna henna brows eyebrow tinting brow color henna brow tint brow tint &amp; henna "><a href="/concepts/04.02/">Brow tint &amp; henna</a> <code>04.02</code> <code>brows.tint</code>
+      
+    </li>
+  
+    <li class="term" data-cat="brows" data-find="04.03 brows.lamination brow lamination brow lamination eyebrow lamination brow lift laminated brows "><a href="/concepts/04.03/">Brow lamination</a> <code>04.03</code> <code>brows.lamination</code>
+      
+    </li>
+  
+  </ul>
+</details>
+
+<details class="cat" data-cat="hair_removal" open>
+  <summary><a href="/concepts/05/">Hair removal</a> <code>05</code> <code>hair_removal</code></summary>
+  <ul>
+  
+    <li class="term" data-cat="hair_removal" data-find="05.01 hair_removal.wax waxing wax waxing brazilian wax bikini wax body wax wax services brazilian waxing body waxing leg wax underarm wax facial waxing lip wax "><a href="/concepts/05.01/">Waxing</a> <code>05.01</code> <code>hair_removal.wax</code>
+      
+    </li>
+  
+    <li class="term" data-cat="hair_removal" data-find="05.02 hair_removal.sugar sugaring sugaring sugar wax sugar waxing body sugaring brazilian sugaring "><a href="/concepts/05.02/">Sugaring</a> <code>05.02</code> <code>hair_removal.sugar</code>
+      
+    </li>
+  
+    <li class="term" data-cat="hair_removal" data-find="05.03 hair_removal.thread threading threading thread face threading facial threading lip threading upper lip threading "><a href="/concepts/05.03/">Threading</a> <code>05.03</code> <code>hair_removal.thread</code>
+      
+    </li>
+  
+    <li class="term" data-cat="hair_removal" data-find="05.04 hair_removal.laser laser hair removal laser hair removal lhr laser hair reduction "><a href="/concepts/05.04/">Laser hair removal</a> <code>05.04</code> <code>hair_removal.laser</code>
+      
+    </li>
+  
+    <li class="term" data-cat="hair_removal" data-find="05.05 hair_removal.electrolysis electrolysis electrolysis electrolysis hair removal "><a href="/concepts/05.05/">Electrolysis</a> <code>05.05</code> <code>hair_removal.electrolysis</code>
+      
+    </li>
+  
+  </ul>
+</details>
+
+<details class="cat" data-cat="skin" open>
+  <summary><a href="/concepts/06/">Skin &amp; body</a> <code>06</code> <code>skin</code></summary>
+  <ul>
+  
+    <li class="term" data-cat="skin" data-find="06.01 skin.facial facial facial signature facial custom facial customized facial european facial express facial glow facial oxygen facial mini facial gua sha lymphatic drainage enzyme exfoliation enzyme treatment exfoliation double cleanse hydrojelly mask collagen mask dermablading skin care skincare hydrofacial glo2facial oxygen treatment oxygen therapy oxygen rx enzyme therapy deep cleansing double cleansing deep cleanse nano infusion nanoinfusion nano needling nanoneedling dermaflash diamond dermabrasion jade rolling vajacial dermabrasion ultrasonic scrubber ultrasonic scrubbing ultrasonic blade ultrasonic cleanse ice globes cold globes hydro glow face mapping classic facial 06.01.01 skin.facial.hydrafacial hydrafacial hydrafacial hydra facial hydradermabrasion hydrodermabrasion diamond glow diamondglow aquafacial 06.01.02 skin.facial.acne acne facial acne facial acne treatment clarifying facial teen facial purifying facial acne breakout blemish acne clearing 06.01.03 skin.facial.anti_aging anti-aging facial anti-aging facial age defying facial rejuvenating facial lifting facial anti-aging treatments anti aging antiaging facial 06.01.04 skin.facial.brightening brightening facial brightening facial vitamin c facial pigmentation facial hyperpigmentation treatments hyperpigmentation pigmentation treatment melasma treatment dark spot treatment 06.01.05 skin.facial.back back facial back facial backcial back treatment 06.01.06 skin.facial.dermaplaning dermaplaning dermaplaning dermaplane derma planing dermaplaning facial 06.01.07 skin.facial.microderm microdermabrasion microdermabrasion microderm diamond microdermabrasion 06.01.08 skin.facial.extractions extractions extractions extraction facial blackhead extraction deep pore cleansing"><a href="/concepts/06.01/">Facial</a> <code>06.01</code> <code>skin.facial</code>
+      <ul><li class="term" data-cat="skin" data-find="06.01.01 skin.facial.hydrafacial hydrafacial hydrafacial hydra facial hydradermabrasion hydrodermabrasion diamond glow diamondglow aquafacial"><a href="/concepts/06.01.01/">HydraFacial</a> <code>06.01.01</code> <code>skin.facial.hydrafacial</code></li><li class="term" data-cat="skin" data-find="06.01.02 skin.facial.acne acne facial acne facial acne treatment clarifying facial teen facial purifying facial acne breakout blemish acne clearing"><a href="/concepts/06.01.02/">Acne facial</a> <code>06.01.02</code> <code>skin.facial.acne</code></li><li class="term" data-cat="skin" data-find="06.01.03 skin.facial.anti_aging anti-aging facial anti-aging facial age defying facial rejuvenating facial lifting facial anti-aging treatments anti aging antiaging facial"><a href="/concepts/06.01.03/">Anti-aging facial</a> <code>06.01.03</code> <code>skin.facial.anti_aging</code></li><li class="term" data-cat="skin" data-find="06.01.04 skin.facial.brightening brightening facial brightening facial vitamin c facial pigmentation facial hyperpigmentation treatments hyperpigmentation pigmentation treatment melasma treatment dark spot treatment"><a href="/concepts/06.01.04/">Brightening facial</a> <code>06.01.04</code> <code>skin.facial.brightening</code></li><li class="term" data-cat="skin" data-find="06.01.05 skin.facial.back back facial back facial backcial back treatment"><a href="/concepts/06.01.05/">Back facial</a> <code>06.01.05</code> <code>skin.facial.back</code></li><li class="term" data-cat="skin" data-find="06.01.06 skin.facial.dermaplaning dermaplaning dermaplaning dermaplane derma planing dermaplaning facial"><a href="/concepts/06.01.06/">Dermaplaning</a> <code>06.01.06</code> <code>skin.facial.dermaplaning</code></li><li class="term" data-cat="skin" data-find="06.01.07 skin.facial.microderm microdermabrasion microdermabrasion microderm diamond microdermabrasion"><a href="/concepts/06.01.07/">Microdermabrasion</a> <code>06.01.07</code> <code>skin.facial.microderm</code></li><li class="term" data-cat="skin" data-find="06.01.08 skin.facial.extractions extractions extractions extraction facial blackhead extraction deep pore cleansing"><a href="/concepts/06.01.08/">Extractions</a> <code>06.01.08</code> <code>skin.facial.extractions</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="skin" data-find="06.02 skin.peel chemical peel peel chemical peel vi peel glycolic peel lactic peel jessner tca peel perfect derma peel enzyme peel biorepeel glycolic acid salicylic acid lactic acid kojic acid micropeel exfoliating acids propeel jessner peel "><a href="/concepts/06.02/">Chemical peel</a> <code>06.02</code> <code>skin.peel</code>
+      
+    </li>
+  
+    <li class="term" data-cat="skin" data-find="06.03 skin.microneedling microneedling microneedling micro needling skinpen collagen induction rf microneedling morpheus8 potenza vivace microchanneling procell exosome therapy pdrn platelet-rich fibrin prfm microchannel dermapen microinfusion collagen induction therapy "><a href="/concepts/06.03/">Microneedling</a> <code>06.03</code> <code>skin.microneedling</code>
+      
+    </li>
+  
+    <li class="term" data-cat="skin" data-find="06.04 skin.devices led, microcurrent &amp; high frequency led led light led therapy red light light therapy microcurrent high frequency nuface led light therapy red light therapy oxygen infusion galvanic current electroporation ultrasound ultrasonic treatment micro current blue light galvanic phototherapy infrared light led facial led, microcurrent &amp; high frequency "><a href="/concepts/06.04/">LED, microcurrent &amp; high frequency</a> <code>06.04</code> <code>skin.devices</code>
+      
+    </li>
+  
+    <li class="term" data-cat="skin" data-find="06.05 skin.tightening skin tightening skin tightening radiofrequency radio frequency rf skin ultherapy hifu sofwave thermage exilis emface vivace rf plasma pen plasma iq fibroblast pdo thread lift non-surgical lift silhouette instalift endymed xerf dual-frequency rf pdo smooth threads radiofrequency facial rf skin tightening tightening facial "><a href="/concepts/06.05/">Skin tightening</a> <code>06.05</code> <code>skin.tightening</code>
+      
+    </li>
+  
+    <li class="term" data-cat="skin" data-find="06.06 skin.laser laser &amp; light ipl photofacial photo facial bbl broadband light laser facial laser resurfacing co2 fraxel moxi halo clear and brilliant clear + brilliant laser genesis pico picosure laser treatment laser skin laser microlaserpeel intense pulsed light profractional dpl plasma resurfacing laser &amp; light "><a href="/concepts/06.06/">Laser &amp; light</a> <code>06.06</code> <code>skin.laser</code>
+      
+    </li>
+  
+    <li class="term" data-cat="skin" data-find="06.07 skin.body body treatments &amp; contouring body treatment body scrub body polish body wrap salt glow body contouring emsculpt coolsculpting cool sculpting cellulite sculpting body sculpting body contour coolsculpting elite cryolipolysis emsculpt neo ultrasonic cavitation cavitation wood therapy vacuum therapy dry brushing lymphatic therapy bodytite plasmasculpt hifem renasculpt lymph drainage body shaping body exfoliation detox wrap seaweed wrap mud wrap body treatments &amp; contouring "><a href="/concepts/06.07/">Body treatments &amp; contouring</a> <code>06.07</code> <code>skin.body</code>
+      
+    </li>
+  
+    <li class="term" data-cat="skin" data-find="06.08 skin.tanning spray tan spray tan spray tanning airbrush tan sunless tan sunless tanning tan tanning sun-free tan sunless bronzing sun-free bronzing custom spray tan airbrush tanning airbrush spray tan mobile spray tanning mobile spray tan mobile tanning in-home spray tan "><a href="/concepts/06.08/">Spray tan</a> <code>06.08</code> <code>skin.tanning</code>
+      
+    </li>
+  
+  </ul>
+</details>
+
+<details class="cat" data-cat="makeup" open>
+  <summary><a href="/concepts/07/">Makeup</a> <code>07</code> <code>makeup</code></summary>
+  <ul>
+  
+    <li class="term" data-cat="makeup" data-find="07.01 makeup.application makeup application makeup make up makeup application glam everyday makeup 07.01.01 makeup.application.airbrush airbrush makeup airbrush makeup airbrush foundation 07.01.02 makeup.application.hd hd &amp; camera-ready hd / camera-ready makeup hd makeup camera-ready makeup hd &amp; camera-ready 07.01.03 makeup.application.sfx special effects special effects makeup sfx makeup special effects 07.01.04 makeup.application.corrective corrective &amp; camouflage corrective / camouflage makeup corrective makeup camouflage makeup complexion &amp; color matching color matching shade matching mature skin makeup corrective &amp; camouflage"><a href="/concepts/07.01/">Makeup application</a> <code>07.01</code> <code>makeup.application</code>
+      <ul><li class="term" data-cat="makeup" data-find="07.01.01 makeup.application.airbrush airbrush makeup airbrush makeup airbrush foundation"><a href="/concepts/07.01.01/">Airbrush makeup</a> <code>07.01.01</code> <code>makeup.application.airbrush</code></li><li class="term" data-cat="makeup" data-find="07.01.02 makeup.application.hd hd &amp; camera-ready hd / camera-ready makeup hd makeup camera-ready makeup hd &amp; camera-ready"><a href="/concepts/07.01.02/">HD &amp; camera-ready</a> <code>07.01.02</code> <code>makeup.application.hd</code> <span class="tag">picked only</span></li><li class="term" data-cat="makeup" data-find="07.01.03 makeup.application.sfx special effects special effects makeup sfx makeup special effects"><a href="/concepts/07.01.03/">Special effects</a> <code>07.01.03</code> <code>makeup.application.sfx</code> <span class="tag">picked only</span></li><li class="term" data-cat="makeup" data-find="07.01.04 makeup.application.corrective corrective &amp; camouflage corrective / camouflage makeup corrective makeup camouflage makeup complexion &amp; color matching color matching shade matching mature skin makeup corrective &amp; camouflage"><a href="/concepts/07.01.04/">Corrective &amp; camouflage</a> <code>07.01.04</code> <code>makeup.application.corrective</code> <span class="tag">picked only</span></li></ul>
+    </li>
+  
+    <li class="term" data-cat="makeup" data-find="07.02 makeup.bridal bridal makeup bridal makeup bride makeup wedding makeup bridesmaid makeup bridal party makeup bridal trial makeup bridal makeup trial wedding day makeup "><a href="/concepts/07.02/">Bridal makeup</a> <code>07.02</code> <code>makeup.bridal</code>
+      
+    </li>
+  
+    <li class="term" data-cat="makeup" data-find="07.03 makeup.lesson makeup lesson makeup lesson makeup class "><a href="/concepts/07.03/">Makeup lesson</a> <code>07.03</code> <code>makeup.lesson</code>
+      
+    </li>
+  
+    <li class="term" data-cat="makeup" data-find="07.04 makeup.look makeup look makeup look 07.04.01 makeup.look.natural natural natural / no-makeup makeup natural makeup no-makeup makeup natural 07.04.02 makeup.look.soft_glam soft glam soft glam 07.04.03 makeup.look.full_glam full glam full glam classic glam 07.04.04 makeup.look.dewy dewy &amp; glowy dewy / glowy makeup dewy makeup glowy makeup dewy &amp; glowy 07.04.05 makeup.look.matte matte matte makeup matte 07.04.06 makeup.look.bold bold &amp; creative bold / colorful makeup bold makeup colorful makeup creative / avant-garde makeup creative makeup avant-garde makeup bold &amp; creative"><a href="/concepts/07.04/">Makeup look</a> <code>07.04</code> <code>makeup.look</code>
+      <ul><li class="term" data-cat="makeup" data-find="07.04.01 makeup.look.natural natural natural / no-makeup makeup natural makeup no-makeup makeup natural"><a href="/concepts/07.04.01/">Natural</a> <code>07.04.01</code> <code>makeup.look.natural</code> <span class="tag">picked only</span></li><li class="term" data-cat="makeup" data-find="07.04.02 makeup.look.soft_glam soft glam soft glam"><a href="/concepts/07.04.02/">Soft glam</a> <code>07.04.02</code> <code>makeup.look.soft_glam</code> <span class="tag">picked only</span></li><li class="term" data-cat="makeup" data-find="07.04.03 makeup.look.full_glam full glam full glam classic glam"><a href="/concepts/07.04.03/">Full glam</a> <code>07.04.03</code> <code>makeup.look.full_glam</code> <span class="tag">picked only</span></li><li class="term" data-cat="makeup" data-find="07.04.04 makeup.look.dewy dewy &amp; glowy dewy / glowy makeup dewy makeup glowy makeup dewy &amp; glowy"><a href="/concepts/07.04.04/">Dewy &amp; glowy</a> <code>07.04.04</code> <code>makeup.look.dewy</code> <span class="tag">picked only</span></li><li class="term" data-cat="makeup" data-find="07.04.05 makeup.look.matte matte matte makeup matte"><a href="/concepts/07.04.05/">Matte</a> <code>07.04.05</code> <code>makeup.look.matte</code> <span class="tag">picked only</span></li><li class="term" data-cat="makeup" data-find="07.04.06 makeup.look.bold bold &amp; creative bold / colorful makeup bold makeup colorful makeup creative / avant-garde makeup creative makeup avant-garde makeup bold &amp; creative"><a href="/concepts/07.04.06/">Bold &amp; creative</a> <code>07.04.06</code> <code>makeup.look.bold</code> <span class="tag">picked only</span></li></ul>
+    </li>
+  
+  </ul>
+</details>
+
+<details class="cat" data-cat="injectables" open>
+  <summary><a href="/concepts/08/">Injectables</a> <code>08</code> <code>injectables</code></summary>
+  <ul>
+  
+    <li class="term" data-cat="injectables" data-find="08.01 injectables.neuromodulator botox &amp; wrinkle relaxers forehead lines frown lines glabella glabellar lines crow&#39;s feet bunny lines gummy smile chin dimpling masseter jaw slimming trap tox traptox hyperhidrosis treatment botox neurotoxin neuromodulator tox wrinkle relaxer baby botox masseter treatment letybo botox &amp; wrinkle relaxers 08.01.01 injectables.neuromodulator.dysport dysport dysport 08.01.02 injectables.neuromodulator.xeomin xeomin xeomin 08.01.03 injectables.neuromodulator.jeuveau jeuveau jeuveau newtox 08.01.04 injectables.neuromodulator.daxxify daxxify daxxify 08.01.05 injectables.neuromodulator.lip_flip lip flip lip flip botox lip flip"><a href="/concepts/08.01/">Botox &amp; wrinkle relaxers</a> <code>08.01</code> <code>injectables.neuromodulator</code>
+      <ul><li class="term" data-cat="injectables" data-find="08.01.01 injectables.neuromodulator.dysport dysport dysport"><a href="/concepts/08.01.01/">Dysport</a> <code>08.01.01</code> <code>injectables.neuromodulator.dysport</code></li><li class="term" data-cat="injectables" data-find="08.01.02 injectables.neuromodulator.xeomin xeomin xeomin"><a href="/concepts/08.01.02/">Xeomin</a> <code>08.01.02</code> <code>injectables.neuromodulator.xeomin</code></li><li class="term" data-cat="injectables" data-find="08.01.03 injectables.neuromodulator.jeuveau jeuveau jeuveau newtox"><a href="/concepts/08.01.03/">Jeuveau</a> <code>08.01.03</code> <code>injectables.neuromodulator.jeuveau</code></li><li class="term" data-cat="injectables" data-find="08.01.04 injectables.neuromodulator.daxxify daxxify daxxify"><a href="/concepts/08.01.04/">Daxxify</a> <code>08.01.04</code> <code>injectables.neuromodulator.daxxify</code></li><li class="term" data-cat="injectables" data-find="08.01.05 injectables.neuromodulator.lip_flip lip flip lip flip botox lip flip"><a href="/concepts/08.01.05/">Lip flip</a> <code>08.01.05</code> <code>injectables.neuromodulator.lip_flip</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="injectables" data-find="08.02 injectables.filler fillers lip plump mini lip plump facial balancing filler dermal filler juvederm restylane rha versa volbella voluma vollure lip enhancement lip fullness bellafill hylenex thin lips poly-l-lactic acid calcium hydroxylapatite fuller-looking lips liquid facelift 08.02.01 injectables.filler.lips lip filler lip fillers lip augmentation lip injections 08.02.02 injectables.filler.cheeks cheek filler cheek fillers cheek augmentation 08.02.03 injectables.filler.chin chin filler chin fillers chin augmentation 08.02.04 injectables.filler.jawline jawline filler jawline fillers jawline contouring jaw filler 08.02.05 injectables.filler.under_eye under-eye filler under-eye fillers tear trough filler"><a href="/concepts/08.02/">Fillers</a> <code>08.02</code> <code>injectables.filler</code>
+      <ul><li class="term" data-cat="injectables" data-find="08.02.01 injectables.filler.lips lip filler lip fillers lip augmentation lip injections"><a href="/concepts/08.02.01/">Lip filler</a> <code>08.02.01</code> <code>injectables.filler.lips</code></li><li class="term" data-cat="injectables" data-find="08.02.02 injectables.filler.cheeks cheek filler cheek fillers cheek augmentation"><a href="/concepts/08.02.02/">Cheek filler</a> <code>08.02.02</code> <code>injectables.filler.cheeks</code></li><li class="term" data-cat="injectables" data-find="08.02.03 injectables.filler.chin chin filler chin fillers chin augmentation"><a href="/concepts/08.02.03/">Chin filler</a> <code>08.02.03</code> <code>injectables.filler.chin</code></li><li class="term" data-cat="injectables" data-find="08.02.04 injectables.filler.jawline jawline filler jawline fillers jawline contouring jaw filler"><a href="/concepts/08.02.04/">Jawline filler</a> <code>08.02.04</code> <code>injectables.filler.jawline</code></li><li class="term" data-cat="injectables" data-find="08.02.05 injectables.filler.under_eye under-eye filler under-eye fillers tear trough filler"><a href="/concepts/08.02.05/">Under-eye filler</a> <code>08.02.05</code> <code>injectables.filler.under_eye</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="injectables" data-find="08.03 injectables.biostimulator biostimulators biostimulator collagen stimulator 08.03.01 injectables.biostimulator.sculptra sculptra sculptra 08.03.02 injectables.biostimulator.radiesse radiesse radiesse"><a href="/concepts/08.03/">Biostimulators</a> <code>08.03</code> <code>injectables.biostimulator</code>
+      <ul><li class="term" data-cat="injectables" data-find="08.03.01 injectables.biostimulator.sculptra sculptra sculptra"><a href="/concepts/08.03.01/">Sculptra</a> <code>08.03.01</code> <code>injectables.biostimulator.sculptra</code></li><li class="term" data-cat="injectables" data-find="08.03.02 injectables.biostimulator.radiesse radiesse radiesse"><a href="/concepts/08.03.02/">Radiesse</a> <code>08.03.02</code> <code>injectables.biostimulator.radiesse</code></li></ul>
+    </li>
+  
+    <li class="term" data-cat="injectables" data-find="08.04 injectables.skin_booster skin boosters &amp; prp prp prf platelet rich plasma vampire facial skinvive profhilo exosomes polynucleotides skin boosters prp injections prp facial skin boosters &amp; prp "><a href="/concepts/08.04/">Skin boosters &amp; PRP</a> <code>08.04</code> <code>injectables.skin_booster</code>
+      
+    </li>
+  
+    <li class="term" data-cat="injectables" data-find="08.05 injectables.kybella kybella kybella deoxycholic acid double chin injection "><a href="/concepts/08.05/">Kybella</a> <code>08.05</code> <code>injectables.kybella</code>
+      
+    </li>
+  
+    <li class="term" data-cat="injectables" data-find="08.06 injectables.threads thread lift pdo threads thread lift "><a href="/concepts/08.06/">Thread lift</a> <code>08.06</code> <code>injectables.threads</code>
+      
+    </li>
+  
+  </ul>
+</details>
+
+</div>
+
+  </main>
+  
+</div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">OBS <span>Open Beauty Standard</span></p>
+      <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">REVELLE</a>.</p>
+      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 82767295</p>
+    </div>
+    <nav aria-label="Footer" class="foot-links">
+      <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
+      <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/privacy/">Privacy</a><a href="https://github.com/openbeautystandard">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script src="/static/nav.js"></script>
+<script src="/static/vocab.js"></script>
+</body>
+</html>

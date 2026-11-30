@@ -1,0 +1,138 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.05",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "skin tightening"
+   },
+   {
+    "@language": "en",
+    "@value": "radiofrequency"
+   },
+   {
+    "@language": "en",
+    "@value": "radio frequency"
+   },
+   {
+    "@language": "en",
+    "@value": "rf skin"
+   },
+   {
+    "@language": "en",
+    "@value": "ultherapy"
+   },
+   {
+    "@language": "en",
+    "@value": "hifu"
+   },
+   {
+    "@language": "en",
+    "@value": "sofwave"
+   },
+   {
+    "@language": "en",
+    "@value": "thermage"
+   },
+   {
+    "@language": "en",
+    "@value": "exilis"
+   },
+   {
+    "@language": "en",
+    "@value": "emface"
+   },
+   {
+    "@language": "en",
+    "@value": "vivace rf"
+   },
+   {
+    "@language": "en",
+    "@value": "plasma pen"
+   },
+   {
+    "@language": "en",
+    "@value": "plasma iq"
+   },
+   {
+    "@language": "en",
+    "@value": "fibroblast"
+   },
+   {
+    "@language": "en",
+    "@value": "pdo thread lift"
+   },
+   {
+    "@language": "en",
+    "@value": "non-surgical lift"
+   },
+   {
+    "@language": "en",
+    "@value": "silhouette instalift"
+   },
+   {
+    "@language": "en",
+    "@value": "endymed"
+   },
+   {
+    "@language": "en",
+    "@value": "xerf"
+   },
+   {
+    "@language": "en",
+    "@value": "dual-frequency rf"
+   },
+   {
+    "@language": "en",
+    "@value": "pdo smooth threads"
+   },
+   {
+    "@language": "en",
+    "@value": "radiofrequency facial"
+   },
+   {
+    "@language": "en",
+    "@value": "rf skin tightening"
+   },
+   {
+    "@language": "en",
+    "@value": "tightening facial"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Skin tightening"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.tightening"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

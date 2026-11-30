@@ -1,0 +1,119 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.03",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "microneedling"
+   },
+   {
+    "@language": "en",
+    "@value": "micro needling"
+   },
+   {
+    "@language": "en",
+    "@value": "skinpen"
+   },
+   {
+    "@language": "en",
+    "@value": "collagen induction"
+   },
+   {
+    "@language": "en",
+    "@value": "rf microneedling"
+   },
+   {
+    "@language": "en",
+    "@value": "morpheus8"
+   },
+   {
+    "@language": "en",
+    "@value": "potenza"
+   },
+   {
+    "@language": "en",
+    "@value": "vivace"
+   },
+   {
+    "@language": "en",
+    "@value": "microchanneling"
+   },
+   {
+    "@language": "en",
+    "@value": "procell"
+   },
+   {
+    "@language": "en",
+    "@value": "exosome therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "pdrn"
+   },
+   {
+    "@language": "en",
+    "@value": "platelet-rich fibrin"
+   },
+   {
+    "@language": "en",
+    "@value": "prfm"
+   },
+   {
+    "@language": "en",
+    "@value": "microchannel"
+   },
+   {
+    "@language": "en",
+    "@value": "dermapen"
+   },
+   {
+    "@language": "en",
+    "@value": "microinfusion"
+   },
+   {
+    "@language": "en",
+    "@value": "collagen induction therapy"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Microneedling"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/area"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.microneedling"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

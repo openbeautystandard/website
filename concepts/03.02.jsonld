@@ -1,0 +1,91 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/03.02",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "lash lift"
+   },
+   {
+    "@language": "en",
+    "@value": "lash perm"
+   },
+   {
+    "@language": "en",
+    "@value": "eyelash lift"
+   },
+   {
+    "@language": "en",
+    "@value": "keratin lash lift"
+   },
+   {
+    "@language": "en",
+    "@value": "korean lash lift"
+   },
+   {
+    "@language": "en",
+    "@value": "korean lash"
+   },
+   {
+    "@language": "en",
+    "@value": "lash lifting"
+   },
+   {
+    "@language": "en",
+    "@value": "lift and tint"
+   },
+   {
+    "@language": "en",
+    "@value": "lash lift & tint"
+   },
+   {
+    "@language": "en",
+    "@value": "lash lift tint"
+   },
+   {
+    "@language": "en",
+    "@value": "lash lift with tint"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "03.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Lash lift"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "lashes.lift"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ],
+  "https://openbeautystandard.org/ns#mayInclude": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.03"
+   }
+  ]
+ }
+]

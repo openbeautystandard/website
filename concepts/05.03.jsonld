@@ -1,0 +1,66 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/05.03",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "threading"
+   },
+   {
+    "@language": "en",
+    "@value": "thread"
+   },
+   {
+    "@language": "en",
+    "@value": "face threading"
+   },
+   {
+    "@language": "en",
+    "@value": "facial threading"
+   },
+   {
+    "@language": "en",
+    "@value": "lip threading"
+   },
+   {
+    "@language": "en",
+    "@value": "upper lip threading"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "05.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Threading"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair_removal.thread"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

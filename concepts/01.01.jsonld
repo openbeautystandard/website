@@ -1,0 +1,181 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "haircut"
+   },
+   {
+    "@language": "en",
+    "@value": "hair cut"
+   },
+   {
+    "@language": "en",
+    "@value": "cut"
+   },
+   {
+    "@language": "en",
+    "@value": "trim"
+   },
+   {
+    "@language": "en",
+    "@value": "cut and style"
+   },
+   {
+    "@language": "en",
+    "@value": "clipper cut"
+   },
+   {
+    "@language": "en",
+    "@value": "neck trim"
+   },
+   {
+    "@language": "en",
+    "@value": "layers"
+   },
+   {
+    "@language": "en",
+    "@value": "shape up"
+   },
+   {
+    "@language": "en",
+    "@value": "cutting"
+   },
+   {
+    "@language": "en",
+    "@value": "haircutting"
+   },
+   {
+    "@language": "en",
+    "@value": "hair cutting"
+   },
+   {
+    "@language": "en",
+    "@value": "clipper cutting"
+   },
+   {
+    "@language": "en",
+    "@value": "dry cutting"
+   },
+   {
+    "@language": "en",
+    "@value": "precision haircutting"
+   },
+   {
+    "@language": "en",
+    "@value": "shag"
+   },
+   {
+    "@language": "en",
+    "@value": "mullet"
+   },
+   {
+    "@language": "en",
+    "@value": "women's haircut"
+   },
+   {
+    "@language": "en",
+    "@value": "undercut"
+   },
+   {
+    "@language": "en",
+    "@value": "layering"
+   },
+   {
+    "@language": "en",
+    "@value": "texturizing"
+   },
+   {
+    "@language": "en",
+    "@value": "hair trimming"
+   },
+   {
+    "@language": "en",
+    "@value": "bang trimming"
+   },
+   {
+    "@language": "en",
+    "@value": "women's cuts"
+   },
+   {
+    "@language": "en",
+    "@value": "new client womens haircut"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.01.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.01.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.01.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.01.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.01.05"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.01.06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Haircut"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/audience"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/length"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/level"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/client"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.cut"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ],
+  "https://openbeautystandard.org/ns#mayInclude": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.02"
+   }
+  ]
+ }
+]

@@ -1,0 +1,581 @@
+line:
+  label: Kind of line
+  default: service
+  about: Only `service` lines are one visit's price; every other kind is kept, shown
+    on the menu, never compared.
+  values:
+    service:
+      label: Service
+    add_on:
+      label: Add-on
+      words:
+      - add on
+      - add-on
+      - addon
+      - add ons
+      - add-ons
+      - upgrade
+      - enhancement add
+      - boost
+      - booster add
+    combo:
+      label: Combination
+      about: Two services or more in one line (Haircut & Highlight). Set by the classifier,
+        no words.
+    package:
+      label: Package or series
+      words:
+      - package
+      - packages
+      - series
+      - bundle
+      - trio
+      - trios
+      - pre-paid
+      - prepaid
+      - punch card
+      - sessions of
+      - pack of
+      - 3 pack
+      - 3pk
+      - 4 pack
+      - 5 pack
+      - 6 pack
+      - 3 pk
+      - 4 pk
+      - 6 pk
+      - pk
+    membership:
+      label: Membership
+      words:
+      - membership
+      - memberships
+      - monthly membership
+      - member pricing
+      - subscription
+    consultation:
+      label: Consultation
+      words:
+      - consultation
+      - consult
+      - consults
+      - consultations
+      - assessment
+      - evaluation
+      - skin analysis
+    product:
+      label: Product sold
+      words:
+      - serum
+      - serums
+      - towels
+      - pads
+      - kit
+      - kits
+      - shampoo bottle
+      - conditioner bottle
+      - product
+      - products
+      - retail
+      - take home
+    gift_card:
+      label: Gift card
+      words:
+      - gift card
+      - gift cards
+      - gift certificate
+      - e-gift
+    fee:
+      label: Fee or deposit
+      words:
+      - deposit
+      - fee
+      - cancellation
+      - no show
+      - no-show
+      - travel fee
+      - late fee
+      - booking fee
+    class:
+      label: Class or training
+      words:
+      - class
+      - course
+      - training
+      - certification
+      - workshop
+      - education
+      - academy
+visit:
+  label: Visit
+  default: full
+  values:
+    full:
+      label: Full service
+      words:
+      - full set
+      - new set
+      - full application
+      - install
+      - installation
+    fill:
+      label: Fill or maintenance
+      words:
+      - fill
+      - fills
+      - refill
+      - refills
+      - fill-in
+      - rebalance
+      - maintenance
+      - touch up
+      - touch-up
+      - touchup
+      - retouch
+      - retwist
+      - move up
+      - move-up
+      - tighten
+      - tightening
+    removal:
+      label: Removal
+      words:
+      - removal
+      - remove
+      - soak off
+      - soak-off
+      - take down
+      - takedown
+      - take off
+      - take-out
+    repair:
+      label: Repair
+      words:
+      - repair
+      - fix
+      - nail fix
+      - broken nail
+      - single nail
+    trial:
+      label: Trial
+      words:
+      - trial
+      - preview
+      - test run
+    follow_up:
+      label: Follow-up
+      words:
+      - follow up
+      - follow-up
+      - touch up visit
+      - two week touch up
+audience:
+  label: For
+  default: any
+  about: A line for women says so rarely; `any` and `women` are compared together,
+    `men` and `kids` apart.
+  values:
+    any:
+      label: Anyone
+    women:
+      label: Women
+      words:
+      - women
+      - women's
+      - womens
+      - ladies
+      - female
+      - ladies'
+    men:
+      label: Men
+      words:
+      - men
+      - men's
+      - mens
+      - male
+      - gents
+      - gent's
+      - gentlemen
+      - guys
+      - beard
+    kids:
+      label: Kids
+      words:
+      - kids
+      - kid
+      - kid's
+      - child
+      - child's
+      - children
+      - children's
+      - boys
+      - girls
+      - toddler
+      - little ones
+      - junior
+      - under 12
+      - under 10
+      - 12 and under
+      - 10 and under
+    teens:
+      label: Teens
+      words:
+      - teen
+      - teens
+      - teenager
+      - student
+      - students
+      - prom
+    seniors:
+      label: Seniors
+      words:
+      - senior
+      - seniors
+      - senior citizen
+      - 65 and over
+      - 65 and up
+      - 65 plus
+      - 60 and over
+      - 62 and over
+client:
+  label: Client
+  default: any
+  values:
+    any:
+      label: Anyone
+    new:
+      label: New client
+      words:
+      - new client
+      - new clients
+      - new guest
+      - new guests
+      - first visit
+      - first time
+      - first-time
+      - intro
+      - introductory
+    returning:
+      label: Returning client
+      words:
+      - returning client
+      - returning guest
+      - existing client
+      - current client
+      - regular client
+extent:
+  label: How much
+  default: unstated
+  values:
+    unstated:
+      label: ''
+    full:
+      label: Full
+      words:
+      - full
+      - full head
+      - whole head
+      - complete
+    partial:
+      label: Partial
+      words:
+      - partial
+      - half head
+      - half
+      - mini
+      - quarter
+      - face frame
+      - face-frame
+      - face framing
+      - money piece
+      - t-section
+      - t section
+      - peekaboo
+      - accent
+    single:
+      label: Single
+      words:
+      - single
+      - one
+      - per foil
+      - per row
+      - each
+length:
+  label: Hair or nail length
+  default: unstated
+  values:
+    unstated:
+      label: ''
+    short:
+      label: Short
+      words:
+      - short
+      - short hair
+      - chin length
+      - above shoulder
+      - ear length
+    medium:
+      label: Medium
+      words:
+      - medium
+      - medium length
+      - shoulder length
+      - mid length
+      - mid-length
+    long:
+      label: Long
+      words:
+      - long
+      - long hair
+      - below shoulder
+      - past shoulder
+      - bra strap
+      - mid back
+    extra_long:
+      label: Extra long
+      words:
+      - extra long
+      - xl
+      - xxl
+      - extra-long
+      - waist length
+      - butt length
+      - very long
+      - thick and long
+area:
+  label: Area
+  default: unstated
+  about: For waxing, laser, microneedling, injectables and body treatments. A line
+    naming only an area ("Chin", "Full Legs") takes its service from its menu section.
+  values:
+    unstated:
+      label: ''
+    brows:
+      label: Brows
+      words:
+      - brow
+      - brows
+      - eyebrow
+      - eyebrows
+    lip:
+      label: Lip
+      words:
+      - lip
+      - lips
+      - upper lip
+      - lower lip
+    chin:
+      label: Chin
+      words:
+      - chin
+      - chin and neck
+      - chin & neck
+    face:
+      label: Full face
+      words:
+      - full face
+      - face
+      - sideburns
+      - side burns
+      - cheeks
+      - cheek
+      - nose
+      - ears
+      - ear
+      - forehead
+      - hairline
+      - jawline
+      - jaw
+      - neck
+      - face and neck
+      - face & neck
+      - nostrils
+    underarms:
+      label: Underarms
+      words:
+      - underarm
+      - underarms
+      - under arm
+      - under arms
+      - armpit
+      - armpits
+    arms:
+      label: Arms
+      words:
+      - arm
+      - arms
+      - full arm
+      - full arms
+      - half arm
+      - half arms
+      - forearm
+      - forearms
+      - hands
+      - hand
+      - fingers
+      - shoulders
+      - shoulder
+    legs:
+      label: Legs
+      words:
+      - leg
+      - legs
+      - full leg
+      - full legs
+      - half leg
+      - half legs
+      - lower leg
+      - lower legs
+      - upper leg
+      - upper legs
+      - thigh
+      - thighs
+      - inner thigh
+      - toes
+      - toe
+      - feet
+      - foot
+      - knees
+    bikini:
+      label: Bikini
+      words:
+      - bikini
+      - bikini line
+      - extended bikini
+      - full bikini
+    brazilian:
+      label: Brazilian
+      words:
+      - brazilian
+      - brazillian
+      - butt strip
+      - buttocks
+      - butt
+      - glutes
+    back:
+      label: Back
+      words:
+      - back
+      - full back
+      - lower back
+      - upper back
+      - mid back
+    chest:
+      label: Chest and stomach
+      words:
+      - chest
+      - chest strip
+      - stomach
+      - stomach strip
+      - abdomen
+      - belly
+      - happy trail
+      - nipples
+      - nipple
+      - areola
+    body:
+      label: Full body
+      words:
+      - full body
+      - body
+level:
+  label: Professional's level
+  default: unstated
+  about: 'Salons price the same service by who does it: an apprentice''s cut is not
+    compared with a master''s.'
+  values:
+    unstated:
+      label: ''
+    junior:
+      label: New talent
+      words:
+      - apprentice
+      - junior
+      - new talent
+      - associate
+      - emerging
+      - level 1
+      - level i
+      - entry level
+    stylist:
+      label: Stylist
+      words:
+      - stylist level
+      - level 2
+      - level ii
+      - designer
+    senior:
+      label: Senior
+      words:
+      - senior stylist
+      - senior designer
+      - senior artist
+      - senior colorist
+      - senior level
+      - level 3
+      - level iii
+      - advanced stylist
+    master:
+      label: Master
+      words:
+      - master
+      - master stylist
+      - director
+      - artistic director
+      - educator
+      - owner
+      - creative director
+      - level 4
+      - level iv
+      - level 5
+basis:
+  label: Price is
+  default: fixed
+  about: From the line's price_type and price_unit (read off the menu), else these
+    words. Only fixed, from and range are a visit's price.
+  values:
+    fixed:
+      label: A set price
+    from:
+      label: From
+    range:
+      label: A range
+    per_unit:
+      label: Per unit
+      words:
+      - per unit
+      - units
+      - unit
+      - per syringe
+      - syringe
+      - syringes
+      - per area
+      - per vial
+      - vial
+      - per ml
+      - per row
+      - per braid
+    hourly:
+      label: By the hour
+      words:
+      - per hour
+      - hourly
+      - an hour
+      - /hr
+      - /hour
+      - hour rate
+    free:
+      label: Free
+      words:
+      - free
+      - complimentary
+      - no charge
+    on_request:
+      label: On request
+      words:
+      - price on consultation
+      - priced at consultation
+      - call for pricing
+      - varies
+      - by quote
+      - quote

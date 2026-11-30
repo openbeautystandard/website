@@ -1,0 +1,58 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/03.01.04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "mega volume lashes"
+   },
+   {
+    "@language": "en",
+    "@value": "mega volume"
+   },
+   {
+    "@language": "en",
+    "@value": "mega volume lash extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "mega volume set"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "03.01.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Mega volume"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "lashes.extensions.mega_volume"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

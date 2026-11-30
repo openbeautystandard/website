@@ -1,5 +1,5 @@
 # openbeautystandard.org
 
-The website of the Open Beauty Standard. For now, a coming-soon page (`index.html`), served by GitHub Pages
-at https://openbeautystandard.org (`CNAME`). The full site, built from a tagged release of
-[openbeautystandard/obs](https://github.com/openbeautystandard/obs), replaces it when OBS 0.9 is published.
+The website of the Open Beauty Standard (OBS), served by GitHub Pages at https://openbeautystandard.org
+(`CNAME`). These are built files: the site is generated from the OBS sources (vocabulary, codes, spec,
+schemas, conformance) and the whitepaper, and replaced on each release. Edit the sources, not these files.

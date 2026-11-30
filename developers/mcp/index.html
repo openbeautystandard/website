@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBS over MCP · Open Beauty Standard</title>
+<meta name="description" content="The Open Beauty Standard (OBS) is an open ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
+<link rel="canonical" href="https://openbeautystandard.org/developers/mcp/">
+
+<meta property="og:title" content="OBS over MCP">
+<meta property="og:description" content="An open ontology for describing, discovering and comparing beauty services.">
+<meta property="og:url" content="https://openbeautystandard.org/developers/mcp/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/static/obs.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" aria-hidden="true"><span>Beta</span></div>
+<header class="top">
+  <div class="top-row">
+    <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <nav aria-label="Sections" class="tabs">
+      <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/" aria-current="page">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
+    </nav>
+    <a class="gh" href="https://github.com/openbeautystandard">GitHub</a>
+    <details class="menu">
+      <summary aria-label="Menu">Menu</summary>
+      <nav aria-label="All pages, small screens" class="menu-panel">
+        <p class="menu-group">Get started</p><a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><p class="menu-group">Specification</p><a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/" aria-current="page">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+        <p class="menu-group">Elsewhere</p><a href="https://github.com/openbeautystandard">GitHub</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<div class="shell has-toc">
+  <aside class="side" aria-label="All pages">
+    
+    <p class="side-title">Get started</p>
+    <a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a>
+    
+    <p class="side-title">Specification</p>
+    <a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a>
+    
+    <p class="side-title">Vocabulary</p>
+    <a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
+    
+    <p class="side-title">Developers</p>
+    <a href="/schema/">Schema</a><a href="/developers/mcp/" aria-current="page">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a>
+    
+    <p class="side-title">Releases</p>
+    <a href="/releases/">Releases</a><a href="/changelog/">Changelog</a>
+    
+    <p class="side-title">Community</p>
+    <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+    
+  </aside>
+  <main id="main" class="content">
+  
+<article class="doc">
+
+<h1 id="obs-over-mcp">OBS over MCP</h1>
+<p><strong>Draft, optional.</strong> MCP standardises how AI assistants call tools; OBS standardises what a beauty-service
+tool means. The binding adds two tools to an MCP server, with self-contained schemas, for MCP revisions that
+support <code>outputSchema</code> and <code>structuredContent</code> (2025-06-18 or later).</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Input</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>obs_search_services</code></td>
+<td>the <a href="/schema/">search request</a></td>
+<td>the search response: offerings with <code>match_status</code>, or an error</td>
+</tr>
+<tr>
+<td><code>obs_capabilities</code></td>
+<td>nothing</td>
+<td>OBS versions, registry release, levels, facets, currencies, live availability</td>
+</tr>
+</tbody>
+</table>
+<p>The definitions are in <a href="/schema/0.9/mcp-tools.json">mcp-tools.json</a>. The semantics are the
+<a href="/specification/agent/">agent specification</a>'s: the same request gives the same answer over MCP or HTTP.</p>
+<h2 id="a-call">A call</h2>
+<pre><code class="language-json">{&quot;jsonrpc&quot;: &quot;2.0&quot;, &quot;id&quot;: 1, &quot;method&quot;: &quot;tools/call&quot;,
+ &quot;params&quot;: {&quot;name&quot;: &quot;obs_search_services&quot;,
+            &quot;arguments&quot;: {&quot;obs_version&quot;: &quot;0.9&quot;, &quot;service_code&quot;: &quot;01.04.06&quot;,
+                          &quot;facets&quot;: {&quot;extent&quot;: &quot;partial&quot;, &quot;length&quot;: &quot;long&quot;},
+                          &quot;price&quot;: {&quot;max&quot;: 250, &quot;currency&quot;: &quot;USD&quot;, &quot;basis&quot;: &quot;fixed&quot;}}}}
+</code></pre>
+<p>The result's <code>structuredContent</code> is the search response; servers also put it in <code>content</code> as JSON text for
+clients that don't read structured content. Offerings are what menus say, not open appointments: the
+response says <code>"availability": "not_included"</code>.</p>
+<h2 id="testing-a-server">Testing a server</h2>
+<p><code>conformance/run.py --level 4 --mcp</code> checks the tool definitions and that a response validates against the
+output schema. A server that claims the binding publishes that report with its compatibility statement.</p>
+<p>No server offers these tools yet. REVELLE's MCP server is planned as the first, once it passes the tests.</p>
+</article>
+
+  </main>
+  
+  <nav class="toc" aria-label="On this page">
+    <p class="side-title">On this page</p>
+    <a href="#a-call" class="lvl-2">A call</a><a href="#testing-a-server" class="lvl-2">Testing a server</a>
+  </nav>
+  
+</div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">OBS <span>Open Beauty Standard</span></p>
+      <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">REVELLE</a>.</p>
+      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 82767295</p>
+    </div>
+    <nav aria-label="Footer" class="foot-links">
+      <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
+      <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/privacy/">Privacy</a><a href="https://github.com/openbeautystandard">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script src="/static/nav.js"></script>
+
+</body>
+</html>

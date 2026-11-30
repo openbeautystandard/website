@@ -1,0 +1,74 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/03",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "lash artist"
+   },
+   {
+    "@language": "en",
+    "@value": "lash tech"
+   },
+   {
+    "@language": "en",
+    "@value": "lash technician"
+   },
+   {
+    "@language": "en",
+    "@value": "brow artist"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Lashes"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "https://openbeautystandard.org/ns#doneBy": [
+   {
+    "@value": "lash_brow"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "lashes"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "category"
+   }
+  ]
+ }
+]

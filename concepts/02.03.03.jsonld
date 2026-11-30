@@ -1,0 +1,74 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/02.03.03",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "dip"
+   },
+   {
+    "@language": "en",
+    "@value": "dip powder"
+   },
+   {
+    "@language": "en",
+    "@value": "dipping powder"
+   },
+   {
+    "@language": "en",
+    "@value": "sns"
+   },
+   {
+    "@language": "en",
+    "@value": "dipping"
+   },
+   {
+    "@language": "en",
+    "@value": "dip powder nails"
+   },
+   {
+    "@language": "en",
+    "@value": "sns nails"
+   },
+   {
+    "@language": "en",
+    "@value": "dip manicure"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "02.03.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Dip powder"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "nails.enhancements.dip"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

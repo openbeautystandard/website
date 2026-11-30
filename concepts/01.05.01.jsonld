@@ -1,0 +1,78 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.05.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "brazilian blowout"
+   },
+   {
+    "@language": "en",
+    "@value": "keratin"
+   },
+   {
+    "@language": "en",
+    "@value": "smoothing treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "keratin complex"
+   },
+   {
+    "@language": "en",
+    "@value": "cezanne"
+   },
+   {
+    "@language": "en",
+    "@value": "express blowout treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "keratin treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "keratin smoothing"
+   },
+   {
+    "@language": "en",
+    "@value": "keratin & smoothing"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.05.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Keratin & smoothing"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.texture.keratin"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

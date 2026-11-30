@@ -1,0 +1,279 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.07",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "extension"
+   },
+   {
+    "@language": "en",
+    "@value": "tapein"
+   },
+   {
+    "@language": "en",
+    "@value": "handtied"
+   },
+   {
+    "@language": "en",
+    "@value": "k tip"
+   },
+   {
+    "@language": "en",
+    "@value": "ktip"
+   },
+   {
+    "@language": "en",
+    "@value": "itip"
+   },
+   {
+    "@language": "en",
+    "@value": "fusion"
+   },
+   {
+    "@language": "en",
+    "@value": "sewin"
+   },
+   {
+    "@language": "en",
+    "@value": "clip in"
+   },
+   {
+    "@language": "en",
+    "@value": "hair replacement"
+   },
+   {
+    "@language": "en",
+    "@value": "sew ins"
+   },
+   {
+    "@language": "en",
+    "@value": "tape ins"
+   },
+   {
+    "@language": "en",
+    "@value": "weft installation"
+   },
+   {
+    "@language": "en",
+    "@value": "hair tinsel"
+   },
+   {
+    "@language": "en",
+    "@value": "tinsel"
+   },
+   {
+    "@language": "en",
+    "@value": "microlinks"
+   },
+   {
+    "@language": "en",
+    "@value": "mesh integration"
+   },
+   {
+    "@language": "en",
+    "@value": "hair system"
+   },
+   {
+    "@language": "en",
+    "@value": "hairpiece"
+   },
+   {
+    "@language": "en",
+    "@value": "custom hairpieces"
+   },
+   {
+    "@language": "en",
+    "@value": "alternative hair"
+   },
+   {
+    "@language": "en",
+    "@value": "added length"
+   },
+   {
+    "@language": "en",
+    "@value": "adding length"
+   },
+   {
+    "@language": "en",
+    "@value": "bring their own hair"
+   },
+   {
+    "@language": "en",
+    "@value": "bringing their own hair"
+   },
+   {
+    "@language": "en",
+    "@value": "micro point links"
+   },
+   {
+    "@language": "en",
+    "@value": "hair strips"
+   },
+   {
+    "@language": "en",
+    "@value": "weaving"
+   },
+   {
+    "@language": "en",
+    "@value": "hair weaving"
+   },
+   {
+    "@language": "en",
+    "@value": "hair additions"
+   },
+   {
+    "@language": "en",
+    "@value": "hair pieces"
+   },
+   {
+    "@language": "en",
+    "@value": "long-wear installs"
+   },
+   {
+    "@language": "en",
+    "@value": "hair extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "hand-tied extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "extension install"
+   },
+   {
+    "@language": "en",
+    "@value": "extensions & wigs"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.07.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.07.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.07.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.07.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.07.05"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.07.06"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.07.07"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.07"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Extensions & wigs"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/visit"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/length"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.extensions"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ],
+  "https://openbeautystandard.org/ns#notWith": [
+   {
+    "@language": "en",
+    "@value": "gel"
+   },
+   {
+    "@language": "en",
+    "@value": "gel-x"
+   },
+   {
+    "@language": "en",
+    "@value": "acrylic"
+   },
+   {
+    "@language": "en",
+    "@value": "nail"
+   },
+   {
+    "@language": "en",
+    "@value": "nails"
+   },
+   {
+    "@language": "en",
+    "@value": "lash"
+   },
+   {
+    "@language": "en",
+    "@value": "lashes"
+   },
+   {
+    "@language": "en",
+    "@value": "eyelash"
+   },
+   {
+    "@language": "en",
+    "@value": "eyelashes"
+   },
+   {
+    "@language": "en",
+    "@value": "polygel"
+   },
+   {
+    "@language": "en",
+    "@value": "dip"
+   },
+   {
+    "@language": "en",
+    "@value": "dipping"
+   },
+   {
+    "@language": "en",
+    "@value": "powder"
+   },
+   {
+    "@language": "en",
+    "@value": "tips"
+   },
+   {
+    "@language": "en",
+    "@value": "tip"
+   }
+  ]
+ }
+]

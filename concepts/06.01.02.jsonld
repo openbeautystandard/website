@@ -1,0 +1,78 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.01.02",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "acne facial"
+   },
+   {
+    "@language": "en",
+    "@value": "acne treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "clarifying facial"
+   },
+   {
+    "@language": "en",
+    "@value": "teen facial"
+   },
+   {
+    "@language": "en",
+    "@value": "purifying facial"
+   },
+   {
+    "@language": "en",
+    "@value": "acne"
+   },
+   {
+    "@language": "en",
+    "@value": "breakout"
+   },
+   {
+    "@language": "en",
+    "@value": "blemish"
+   },
+   {
+    "@language": "en",
+    "@value": "acne clearing"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.01.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Acne facial"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.facial.acne"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

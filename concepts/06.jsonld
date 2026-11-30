@@ -1,0 +1,96 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "esthetician"
+   },
+   {
+    "@language": "en",
+    "@value": "aesthetician"
+   },
+   {
+    "@language": "en",
+    "@value": "esthetics"
+   },
+   {
+    "@language": "en",
+    "@value": "skin"
+   },
+   {
+    "@language": "en",
+    "@value": "skin & body"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.05"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.06"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.07"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.08"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Skin & body"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "https://openbeautystandard.org/ns#doneBy": [
+   {
+    "@value": "esthetician"
+   },
+   {
+    "@value": "medical"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "category"
+   }
+  ]
+ }
+]

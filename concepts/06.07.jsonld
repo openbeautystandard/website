@@ -1,0 +1,174 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.07",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "body treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "body scrub"
+   },
+   {
+    "@language": "en",
+    "@value": "body polish"
+   },
+   {
+    "@language": "en",
+    "@value": "body wrap"
+   },
+   {
+    "@language": "en",
+    "@value": "salt glow"
+   },
+   {
+    "@language": "en",
+    "@value": "body contouring"
+   },
+   {
+    "@language": "en",
+    "@value": "emsculpt"
+   },
+   {
+    "@language": "en",
+    "@value": "coolsculpting"
+   },
+   {
+    "@language": "en",
+    "@value": "cool sculpting"
+   },
+   {
+    "@language": "en",
+    "@value": "cellulite"
+   },
+   {
+    "@language": "en",
+    "@value": "sculpting"
+   },
+   {
+    "@language": "en",
+    "@value": "body sculpting"
+   },
+   {
+    "@language": "en",
+    "@value": "body contour"
+   },
+   {
+    "@language": "en",
+    "@value": "coolsculpting elite"
+   },
+   {
+    "@language": "en",
+    "@value": "cryolipolysis"
+   },
+   {
+    "@language": "en",
+    "@value": "emsculpt neo"
+   },
+   {
+    "@language": "en",
+    "@value": "ultrasonic cavitation"
+   },
+   {
+    "@language": "en",
+    "@value": "cavitation"
+   },
+   {
+    "@language": "en",
+    "@value": "wood therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "vacuum therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "dry brushing"
+   },
+   {
+    "@language": "en",
+    "@value": "lymphatic therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "bodytite"
+   },
+   {
+    "@language": "en",
+    "@value": "plasmasculpt"
+   },
+   {
+    "@language": "en",
+    "@value": "hifem"
+   },
+   {
+    "@language": "en",
+    "@value": "renasculpt"
+   },
+   {
+    "@language": "en",
+    "@value": "lymph drainage"
+   },
+   {
+    "@language": "en",
+    "@value": "body shaping"
+   },
+   {
+    "@language": "en",
+    "@value": "body exfoliation"
+   },
+   {
+    "@language": "en",
+    "@value": "detox wrap"
+   },
+   {
+    "@language": "en",
+    "@value": "seaweed wrap"
+   },
+   {
+    "@language": "en",
+    "@value": "mud wrap"
+   },
+   {
+    "@language": "en",
+    "@value": "body treatments & contouring"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.07"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Body treatments & contouring"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.body"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

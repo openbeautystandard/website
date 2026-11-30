@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Specification · Open Beauty Standard</title>
+<meta name="description" content="The Open Beauty Standard (OBS) is an open ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
+<link rel="canonical" href="https://openbeautystandard.org/specification/">
+
+<meta property="og:title" content="Specification">
+<meta property="og:description" content="An open ontology for describing, discovering and comparing beauty services.">
+<meta property="og:url" content="https://openbeautystandard.org/specification/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/static/obs.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" aria-hidden="true"><span>Beta</span></div>
+<header class="top">
+  <div class="top-row">
+    <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <nav aria-label="Sections" class="tabs">
+      <a href="/">Documentation</a><a href="/specification/" aria-current="page">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
+    </nav>
+    <a class="gh" href="https://github.com/openbeautystandard">GitHub</a>
+    <details class="menu">
+      <summary aria-label="Menu">Menu</summary>
+      <nav aria-label="All pages, small screens" class="menu-panel">
+        <p class="menu-group">Get started</p><a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><p class="menu-group">Specification</p><a href="/specification/" aria-current="page">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+        <p class="menu-group">Elsewhere</p><a href="https://github.com/openbeautystandard">GitHub</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<div class="shell has-toc">
+  <aside class="side" aria-label="All pages">
+    
+    <p class="side-title">Get started</p>
+    <a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a>
+    
+    <p class="side-title">Specification</p>
+    <a href="/specification/" aria-current="page">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a>
+    
+    <p class="side-title">Vocabulary</p>
+    <a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
+    
+    <p class="side-title">Developers</p>
+    <a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a>
+    
+    <p class="side-title">Releases</p>
+    <a href="/releases/">Releases</a><a href="/changelog/">Changelog</a>
+    
+    <p class="side-title">Community</p>
+    <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+    
+  </aside>
+  <main id="main" class="content">
+  
+<article class="doc">
+<p class="kicker">OBS 0.9.0 · draft</p>
+<h1 id="open-beauty-standard-obs-core-09-public-draft-for-comment">Open Beauty Standard (OBS) Core 0.9, public draft for comment</h1>
+<p><strong>Status: 0.9, a public draft for comment; not approved, not yet published.</strong> 30 November 2026. The path: 0.9
+(this draft, for comment), 0.9.1 (external feedback taken in), 1.0 (stable vocabulary, codes, schemas and
+tests; codes frozen), 1.1 (more coverage and platform mappings), 2.0 (major revisions from real use). Written from REVELLE's ontology files
+(<code>reference/taxonomy/*.yaml</code>, with the code registry <code>codes.yaml</code>) and reference reader
+(<code>app/models/vocabulary.py</code>), ontology version <code>d5836a549d02</code>. Companion parts: <a href="/specification/agent/">agent.md</a> (search
+and the MCP binding), <a href="/conformance/">conformance.md</a> (levels and tests), <code>schema/</code> (OBS Schema). Where this draft and the code disagree, the code is what runs today and
+the disagreement is an issue in <a href="/specification/issues/">ISSUES.md</a>. Nothing here is final until the issues marked
+"before 1.0" are decided and the release is approved.</p>
+<p>OBS is an open industry initiative founded and maintained by REVELLE. The explanatory paper is <em>The
+Language of Beauty</em> (REVELLE Research, Whitepaper 001); this document is the specification it describes.</p>
+<p>The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY are used as in RFC 2119 and RFC 8174, and only
+where they appear in capitals. Examples are informative. All menu examples are invented.</p>
+<h2 id="1-scope">1. Scope</h2>
+<p>OBS describes beauty services as they appear on menus and booking pages: what a line is, what else it
+says, and what its price can be compared with. It also describes what a professional is experienced with
+(expertise), who or what a service is for (occasions) and how a salon works (salon facts).</p>
+<p>OBS defines meaning; it doesn't decide anyone's market. It is modular: a stable <strong>Core</strong>, and <strong>official
+extensions</strong> for domains with their own vocabulary, regulation and pricing, each specified, versioned and
+tested separately. Every extension inherits all of Core (identifiers, facets, schemas, evidence, price
+comparison, the search contract) and adds its own concepts, facets and tests.</p>
+<table>
+<thead>
+<tr>
+<th>Top-level codes</th>
+<th>Module</th>
+<th>Status in this draft</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>01</code>-<code>07</code></td>
+<td><strong>OBS Core</strong>: hair, nails, lashes, brows, hair removal, skin &amp; body, makeup</td>
+<td>defined</td>
+</tr>
+<tr>
+<td><code>08</code>-<code>19</code></td>
+<td><strong>OBS Aesthetics</strong> (official extension): medical aesthetics and med spas. <code>08</code> Injectables is defined; <code>09</code>-<code>19</code> are held for it (advanced aesthetic treatments)</td>
+<td><code>08</code> defined; extension outlined (<a href="/specification/aesthetics/">extensions/aesthetics.md</a>)</td>
+</tr>
+<tr>
+<td><code>20</code>-<code>29</code></td>
+<td><strong>OBS Wellness</strong> (future extension)</td>
+<td>reserved</td>
+</tr>
+<tr>
+<td><code>30</code>-<code>89</code></td>
+<td>future industry categories</td>
+<td>reserved</td>
+</tr>
+<tr>
+<td><code>90</code>-<code>99</code></td>
+<td>special-purpose use</td>
+<td>reserved</td>
+</tr>
+<tr>
+<td></td>
+<td>surgery and unrelated medical treatments</td>
+<td>outside OBS</td>
+</tr>
+</tbody>
+</table>
+<p>These allocations are proposed, not final (issue OBS-30). A service both a salon and a med spa offer keeps
+its Core code whoever provides it: a facial is <code>06.01</code> and laser hair removal is under <code>05</code> in either
+place. Men's, women's, kids' and seniors' services within a defined category are fully in scope (a men's cut
+is a haircut for men). Barbering, massage and permanent makeup aren't defined yet; massage belongs to the
+Wellness range, and where barbering and permanent makeup go is open (OBS-30). A line in an undefined domain
+SHOULD be recorded as <code>reserved_domain</code>, not as unclassified, so it can be read again when the domain is
+defined. The reference reader can't yet tell those apart (OBS-25).</p>
+<p>A hair salon's platform never needs to implement Aesthetics; a med spa's can implement Core and Aesthetics.</p>
+<p>Injectables (OBS Aesthetics) are classified as menu services. Classifying a line as an injectable says nothing about the
+provider's licensure, the treatment's safety or anyone's clinical suitability, and an implementation MUST NOT
+present it as if it did.</p>
+<p><strong>Non-goals.</strong> OBS is not a booking or transport protocol (MCP and others can carry OBS concepts), not a form
+businesses fill in, not a quality or skill rating, and not a database of businesses. It doesn't require any
+REVELLE software or service.</p>
+<h2 id="2-principles">2. Principles</h2>
+<p>OBS's governing rule: <strong>maximum interoperability, minimum prescription.</strong> It is opinionated about meaning,
+strict about identifiers, precise about data exchange, flexible about implementation and neutral about
+business models. OBS defines what a service is and which prices are like for like; how a business reads its
+menu, and which comparisons it chooses to show, are its own decisions.</p>
+<ol>
+<li>Describe, don't prescribe: menus stay as written; OBS is a way of reading them.</li>
+<li>One concept, one identity: a key is permanent and never reused.</li>
+<li>"A kind of" is not "the same as": there is no "similar to" relation.</li>
+<li>A line is more than its service: facets are first-class.</li>
+<li>Compare like with like (section 7).</li>
+<li>Context is part of the text: the heading and the business are read with the line.</li>
+<li>Every claim has evidence (section 8).</li>
+<li>Abstain rather than guess.</li>
+<li>Words change fast, concepts slowly: words are added in minor releases; concepts are reviewed.</li>
+<li>Scope is explicit (section 1).</li>
+<li>Standardise the result, not the method: any way of reading menus conforms if its output does (section 8).</li>
+<li>Neutral about business models: OBS never decides which markets, prices or professionals deserve comparison.</li>
+</ol>
+<h2 id="3-identifiers-keys-and-obs-codes">3. Identifiers: keys and OBS Codes</h2>
+<p>Every service concept has two permanent identifiers, generated from one registry: a <strong>key</strong> (<code>hair.color.balayage</code>)
+and an <strong>OBS Code</strong> (<code>01.04.06</code>). Expertise terms, occasions and salon facts have keys only (<code>exp.hair.curly</code>,
+<code>for.bridal</code>, <code>fact.walk_ins</code>); facet values are written <code>facet:value</code> (<code>visit:fill</code>).</p>
+<p><strong>Why codes.</strong> Names are not exchange identifiers: "Balayage", "balayage" and "Lived-In Balayage" are three
+strings for one concept, and the same word means different things in different trades ("Fill"). A code is
+short, language-neutral and the same in every system, while each business keeps its own words on its menu.</p>
+<h3 id="31-obs-codes">3.1 OBS Codes</h3>
+<ul>
+<li>A code is two ASCII decimal digits per level, dot-separated: <code>01</code> (Hair), <code>01.04</code> (Hair color), <code>01.04.06</code>
+  (Balayage). It MUST be handled as a string, never a number (<code>01</code> is not <code>1</code>).</li>
+<li><code>00</code> is reserved at every level; segments are <code>01</code>-<code>99</code>. A parent is its own shorter code, never padded.
+  A service with no techniques has a two-level code; no level is invented to fill a slot.</li>
+<li>1.0 has at most three levels. The largest branch today has 14 children of 99.</li>
+<li>The registry (<code>codes.yaml</code>) is append-only. A published code MUST NOT be reassigned, reused or removed, and
+  MUST NOT change meaning. A retired concept keeps its row, <code>status: deprecated</code>, and its <code>replaced_by</code> codes
+  (several for a split; a split never silently points at one narrower concept).</li>
+<li>A new concept gets the next number under its parent that has never been used, never one derived from
+  alphabetical order or a list position.</li>
+<li>A code is a <strong>permanent identifier derived from its original classification</strong>, not a guaranteed current
+  path. A code records where a concept was first placed. If a concept is later moved, it keeps its code and the
+  registry records its current parent. Clients MUST use the registry's relationships, not code prefixes, to
+  decide what is under what.</li>
+<li>Every concept's registry entry gives: code, key, label, level, parent, status, release, definition (to be
+  written, issue OBS-19), words, applicable facets and address.</li>
+</ul>
+<h3 id="32-provider-extensions">3.2 Provider extensions</h3>
+<p>A provider names its offerings with its <strong>own ids</strong>: <code>provider_id</code> and <code>offering_id</code> (its SKU or service id,
+however many it has). That, with the OBS code, is all basic conformance needs. Optionally, a provider MAY
+also give a named offering a <strong>provider extension</strong>: a namespace it controls, the canonical code, and a
+two-digit local code (<code>01</code>-<code>99</code>), useful to publish a signature service others can refer to. Extensions are
+never required at any conformance level.</p>
+<pre><code class="language-json">{&quot;service_code&quot;: &quot;01.04.06&quot;,
+ &quot;provider_extension&quot;: {&quot;namespace&quot;: &quot;https://halden-hair.example/obs&quot;, &quot;code&quot;: &quot;01&quot;,
+                        &quot;label&quot;: &quot;Signature Sun-Kissed Balayage&quot;}}
+</code></pre>
+<ul>
+<li>The namespace MUST be an <code>https</code> address on a domain the provider controls. An extension's identity is the
+  triple (namespace, service_code, code); <code>01.04.06.01</code> on its own means nothing and MUST NOT be exchanged as a
+  bare string.</li>
+<li>Within one namespace, a triple MUST name one offering. Two providers MAY use the same local code for
+  different offerings; they are unrelated.</li>
+<li>An extension MUST sit under an active canonical code, never a deprecated one, and never redefines it. A
+  client that doesn't know an extension MUST treat the offering as its canonical code.</li>
+<li>A provider keeps its own SKUs and booking ids separately; the 99 local codes per canonical code are for
+  named offerings, not a limit on a menu.</li>
+<li>An extension never becomes a canonical code without the registry's review (section 12).</li>
+</ul>
+<h3 id="33-addresses-proposed-issue-obs-8">3.3 Addresses (proposed, issue OBS-8)</h3>
+<p>Nothing has been published at these yet.</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Pattern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A service concept</td>
+<td><code>https://openbeautystandard.org/concepts/{code}</code> (<code>.../concepts/01.04.06</code>)</td>
+</tr>
+<tr>
+<td>A facet / a facet value</td>
+<td><code>https://openbeautystandard.org/facet/{facet}</code> / <code>.../facet/{facet}/{value}</code></td>
+</tr>
+<tr>
+<td>Expertise, occasion, salon fact</td>
+<td><code>https://openbeautystandard.org/expertise/{key}</code>, <code>/occasion/{key}</code>, <code>/salon-fact/{key}</code></td>
+</tr>
+<tr>
+<td>OBS's own properties</td>
+<td><code>https://openbeautystandard.org/ns#</code></td>
+</tr>
+<tr>
+<td>Schemas</td>
+<td><code>https://openbeautystandard.org/schema/0.9/{name}.schema.json</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>https://openbeautystandard.org/concept/{key}</code> redirects to the concept's code address.</p>
+<h2 id="4-the-services-tree">4. The services tree</h2>
+<p>Three levels, never more: <strong>category</strong> (8), <strong>service</strong> (43), <strong>technique</strong> (89). A technique is a kind of
+its service, a service of its category (<code>skos:broader</code>). Each concept has a key, an English label, and the
+words menus use for it (<code>skos:altLabel</code>). 1.0 has English labels only; no other language is supported yet.</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Key</th>
+<th>Code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hair</td>
+<td><code>hair</code></td>
+<td><code>01</code></td>
+</tr>
+<tr>
+<td>Nails</td>
+<td><code>nails</code></td>
+<td><code>02</code></td>
+</tr>
+<tr>
+<td>Lashes</td>
+<td><code>lashes</code></td>
+<td><code>03</code></td>
+</tr>
+<tr>
+<td>Brows</td>
+<td><code>brows</code></td>
+<td><code>04</code></td>
+</tr>
+<tr>
+<td>Hair removal</td>
+<td><code>hair_removal</code></td>
+<td><code>05</code></td>
+</tr>
+<tr>
+<td>Skin &amp; body</td>
+<td><code>skin</code></td>
+<td><code>06</code></td>
+</tr>
+<tr>
+<td>Makeup</td>
+<td><code>makeup</code></td>
+<td><code>07</code></td>
+</tr>
+<tr>
+<td>Injectables</td>
+<td><code>injectables</code></td>
+<td><code>08</code></td>
+</tr>
+</tbody>
+</table>
+<p>The full tree is in <code>services.yaml</code> and in every export. Concepts marked <code>read: false</code> (25 makeup terms) are
+for a professional to pick; a reader MUST NOT assign them from menu text.</p>
+<p>Relations between concepts:</p>
+<table>
+<thead>
+<tr>
+<th>Relation</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>broader</code> / <code>narrower</code></td>
+<td>is a kind of. A search for a concept SHOULD include everything narrower.</td>
+</tr>
+<tr>
+<td><code>mayInclude</code></td>
+<td>a line naming both is one line of the first: "Cut &amp; Blowdry" is a haircut. It does <strong>not</strong> mean every haircut includes a blowout (issue OBS-4).</td>
+</tr>
+<tr>
+<td><code>notWith</code></td>
+<td>a phrase that, when present, means the concept is not what the line says ("Brazilian blowout" is not a blowout).</td>
+</tr>
+<tr>
+<td><code>hasFacet</code></td>
+<td>which facets matter for this concept's price comparison (section 6).</td>
+</tr>
+<tr>
+<td><code>doneBy</code></td>
+<td>the professions that do a category's services (informative).</td>
+</tr>
+</tbody>
+</table>
+<p>A code identifies <strong>what service</strong>; facets say <strong>which variant</strong>. Variants are never encoded as codes:
+partial long-hair balayage and full short-hair balayage share <code>01.04.06</code> and are different price groups.</p>
+<p>Siblings are never merged: Balayage and Highlights are both kinds of Hair color, and neither is the other.</p>
+<h2 id="5-expertise-occasions-and-salon-facts">5. Expertise, occasions and salon facts</h2>
+<ul>
+<li><strong>Expertise</strong> (31, <code>exp.*</code>): what someone is good with that isn't a menu line (curly hair, sensitive skin,
+  darker skin tones).</li>
+<li><strong>Occasions</strong> (16, <code>for.*</code>): who or what a service is for (brides, prom, first visit, kids).</li>
+<li><strong>Salon facts</strong> (15, <code>fact.*</code>): how a place works (walk-ins, parking, Spanish spoken). They describe a
+  salon, never a person.</li>
+</ul>
+<p>What someone <strong>offers</strong> (a concept on their menu), what they <strong>have experience with</strong> (expertise, with
+evidence) and what their <strong>work demonstrates</strong> (quality, a look) are different claims. OBS represents the
+first two. It doesn't represent the third, and an implementation MUST NOT present an OBS concept or
+expertise term as a judgement of quality.</p>
+<h2 id="6-facets">6. Facets</h2>
+<p>Nine facets, each with values and a default (<code>facets.yaml</code>):</p>
+<table>
+<thead>
+<tr>
+<th>Facet</th>
+<th>Values</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>line</code> (kind of line)</td>
+<td>service, add_on, combo, package, membership, consultation, product, gift_card, fee, class</td>
+<td>service</td>
+</tr>
+<tr>
+<td><code>visit</code></td>
+<td>full, fill, removal, repair, trial, follow_up</td>
+<td>full (issue OBS-7)</td>
+</tr>
+<tr>
+<td><code>audience</code> (for)</td>
+<td>any, women, men, kids, teens, seniors</td>
+<td>any</td>
+</tr>
+<tr>
+<td><code>client</code></td>
+<td>any, new, returning</td>
+<td>any</td>
+</tr>
+<tr>
+<td><code>extent</code> (how much)</td>
+<td>unstated, full, partial, single</td>
+<td>unstated</td>
+</tr>
+<tr>
+<td><code>length</code></td>
+<td>unstated, short, medium, long, extra_long</td>
+<td>unstated</td>
+</tr>
+<tr>
+<td><code>area</code></td>
+<td>unstated, brows, lip, chin, face, underarms, arms, legs, bikini, brazilian, back, chest, body</td>
+<td>unstated</td>
+</tr>
+<tr>
+<td><code>level</code></td>
+<td>unstated, junior, stylist, senior, master</td>
+<td>unstated</td>
+</tr>
+<tr>
+<td><code>basis</code> (how it's priced)</td>
+<td>fixed, from, range, per_unit, hourly, free, on_request</td>
+<td>fixed</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Stated versus unknown.</strong> In exchange, a facet a line doesn't state is left out, and left out means
+unknown: it MUST NOT be read as the default. An offering states <code>visit: full</code> when the line says "Full Set";
+an offering with no visit is unknown, not a full set. A price whose basis isn't known is <code>"basis":
+"unstated"</code>, never assumed fixed. (The defaults above are the reference reader's internal ones; it can't yet
+tell a stated "full" or "fixed" from an unknown one, issue OBS-7.) A facet value MUST NOT be inferred from
+other lines. A facet value SHOULD be recorded only for a facet the concept has (issue OBS-2:
+the reference reader doesn't yet enforce this).</p>
+<h2 id="7-comparing-prices">7. Comparing prices</h2>
+<p>OBS defines <strong>how</strong> prices are compared, not <strong>which</strong> are worth comparing. Two prices are like for like
+only when they share a <strong>price group</strong>:</p>
+<ul>
+<li>the same concept: exactly one service or technique (a category alone, such as "Chin" with no heading,
+  has no group; a combination of two services has none);</li>
+<li>the same value of each of <code>visit</code>, <code>extent</code>, <code>length</code> and <code>area</code> that the concept has, unknown included:
+  a line that doesn't say its length is grouped only with lines that don't either;</li>
+<li>the same <code>audience</code>, <code>client</code> and <code>level</code>: men's cuts with men's cuts, kids' with kids', a master
+  stylist's price with masters', a new-client offer with new-client offers;</li>
+<li>the same <code>line</code>: services with services, add-ons with add-ons, packages with packages of the same
+  <code>quantity</code> (a package with an unknown quantity has no group); memberships, consultations, products, gift
+  cards, fees and classes have no group in 1.0;</li>
+<li>the same <code>basis</code>: set prices with set prices, starting prices with starting prices, ranges with ranges,
+  per-unit and hourly prices with the same unit. Free and on-request prices have no group;</li>
+<li>the same currency. Prices in different currencies MUST NOT be compared without a stated conversion.</li>
+</ul>
+<p>Written <code>code|facet:value|...</code> in a fixed order: the code; <code>visit</code>, <code>extent</code>, <code>length</code>, <code>area</code> where the
+concept has them; then <code>audience</code>, <code>client</code>, <code>level</code>, <code>line</code>, <code>basis</code>; then <code>quantity</code> or <code>unit</code> where they
+apply. For example <code>01.04.04|extent:partial|length:long|audience:any|client:any|level:unstated|line:service|basis:fixed</code>.
+An implementation MAY use keys in its own storage.</p>
+<p>An implementation that conforms MUST compare a price only within its group and MUST NOT average across
+groups. Which groups it shows is its own decision (informative: REVELLE's own price summaries show adult,
+single-visit, set and starting prices; that is REVELLE's methodology, not OBS).</p>
+<h2 id="8-reading-a-line-and-evidence">8. Reading a line, and evidence</h2>
+<p>Input: the line's text as written, the heading it sits under (if any), the business's kind or the
+professional's profession (if known), and its price type and unit (if known).</p>
+<p>Output (a <strong>reading</strong>): the concept or concepts, the facet values stated, where the concept came from
+(<code>name</code>, <code>section</code> or <code>business</code>), whether the line is out of scope, the price group (or none), and the
+ontology version used.</p>
+<p>OBS standardises the <strong>result</strong>, not the method. A reader may use rules, a model, a person or a mapping
+table; it conforms when its readings agree with the published classification fixtures (<code>conformance/</code>).
+The fixtures pin cases like these:</p>
+<table>
+<thead>
+<tr>
+<th>Line (under its heading)</th>
+<th>Expected reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brazilian Blowout (Smoothing)</td>
+<td>Keratin &amp; smoothing <code>01.05.01</code>, never waxing</td>
+</tr>
+<tr>
+<td>Chin (Waxing)</td>
+<td>Waxing <code>05.01</code>, area: chin</td>
+</tr>
+<tr>
+<td>Chin (no heading)</td>
+<td>category Hair removal only: no service, no price group</td>
+</tr>
+<tr>
+<td>Volume Lash Fill (Lashes)</td>
+<td>Volume lash extensions <code>03.01.03</code>, visit: fill</td>
+</tr>
+<tr>
+<td>Balayage &amp; Haircut (Color)</td>
+<td>two concepts, a combination: <code>01.04.06</code> and <code>01.01</code></td>
+</tr>
+<tr>
+<td>Shampoo, Cut &amp; Blowdry (Hair)</td>
+<td>one haircut <code>01.01</code> (a cut may include its styling)</td>
+</tr>
+<tr>
+<td>Signature Haircut Trio (Packages)</td>
+<td>Haircut <code>01.01</code>, line: package</td>
+</tr>
+<tr>
+<td>Oxygen Glow Ritual (Studio Rituals)</td>
+<td>unknown: no concept</td>
+</tr>
+</tbody>
+</table>
+<p>An unrecognised or ambiguous line MUST be returned as unknown, never as the nearest concept. (The reference
+reader gets there by context, longest-phrase matching and an abstain rule; those are its method, not OBS.)</p>
+<p><strong>Evidence.</strong> A claim that a professional or a salon offers a concept MUST carry where it came from (the
+menu line, the page, the words). A salon's own menu is evidence about the salon; it MUST NOT by itself be
+presented as a named professional's claim. When a professional sets or removes a term on their own page,
+that choice MUST win over what was read, including after a re-read. The evidence record (source address,
+when it was read, explicit or inferred, how strong) is not yet specified (issue OBS-10).</p>
+<h2 id="9-formats">9. Formats</h2>
+<p>Each release is published from the YAML source as SKOS in Turtle and JSON-LD, and as YAML and JSON, with
+SHA-256 checksums and a manifest naming the release, the ontology version and the source commit
+(<code>obs/scripts/build_exports.py</code>). Exports MUST NOT be edited by hand.</p>
+<p><strong>schema.org.</strong> A menu line SHOULD be published as an <code>Offer</code> whose <code>itemOffered</code> is a <code>Service</code> with
+<code>serviceType</code> = the concept's label, <code>additionalType</code> = the concept's address, and <code>category</code> = the facet
+values' addresses (proposed, issue OBS-9). A <code>from</code> price is a <code>minPrice</code>; a per-unit price a
+<code>UnitPriceSpecification</code>. A professional's <code>knowsAbout</code> MAY list the addresses of what they offer.</p>
+<p><strong>Exchange.</strong> Offerings, search requests and responses, and capabilities have JSON Schemas (<code>schema/</code>, OBS
+Schema). Besides the code, facets, price and evidence, an offering MAY state: its duration and processing
+time; what it requires first (a consultation, a patch test, a prior visit); where it is done (in the salon,
+mobile, at the client's home, online); what it explicitly includes (other concepts, such as a toner with
+highlights) and what is charged separately; a price's unit and quantity and any mandatory extra charges; and
+whether a price is promotional. These are exchange fields; the reference reader doesn't extract them from
+menu text yet. The search contract and its optional MCP binding are in the <a href="/specification/agent/">agent specification</a>.</p>
+<h2 id="10-conformance">10. Conformance</h2>
+<p>An implementation declares the Core release and the extensions it implements, each with its release:</p>
+<pre><code class="language-json">{&quot;obs_core&quot;: &quot;0.9.0&quot;, &quot;extensions&quot;: {&quot;aesthetics&quot;: &quot;0.1.0&quot;}}
+</code></pre>
+<p>Conformance is by cumulative level, per module,, defined with its tests in <a href="/conformance/">conformance.md</a>: Level 1
+identification, Level 2 structured services, Level 3 evidence and pricing, Level 4 agent interoperability.
+Conformance doesn't require REVELLE's reader; a reader built with rules or with a model may conform. A
+passing run is a self-test, not a certification.</p>
+<h2 id="11-versions">11. Versions</h2>
+<p>Proposed (semantic versioning): a patch corrects without changing meaning; a minor release adds words or
+concepts compatibly; a major release may remove or change meaning. Because a new word can change a
+reader's output, every release notes changes in classification even when nothing else changes. The
+ontology version (a hash of the files and the reader) is recorded with every stored reading; the reader's
+own version is kept apart and its compatibility stated.</p>
+<h2 id="12-governance-and-licences">12. Governance and licences</h2>
+<p>REVELLE maintains the first releases and appoints the first maintainers, who disclose their affiliation.
+Core is kept deliberately stable. Each official extension has its own maintainers and may invite domain
+bodies and practitioners to shape it; their remit is that extension, not Core.
+Before 1.0, an external review group (working professionals across disciplines, salon owners, booking-software
+engineers, standards and AI-integration specialists) reviews the draft; its feedback, the decisions and what
+stays open are published in the repository. Every concept gets a normative definition before 1.0.
+Proposals are public; changes in meaning are reviewed by beauty professionals as well as engineers and
+decided with a public reason. Licences are proposed in <a href="/license/">../LICENSING.md</a>, subject to legal
+review: Apache 2.0 for this specification and the code, CC BY 4.0 for the vocabulary and documentation.</p>
+</article>
+
+  </main>
+  
+  <nav class="toc" aria-label="On this page">
+    <p class="side-title">On this page</p>
+    <a href="#1-scope" class="lvl-2">1. Scope</a><a href="#2-principles" class="lvl-2">2. Principles</a><a href="#3-identifiers-keys-and-obs-codes" class="lvl-2">3. Identifiers: keys and OBS Codes</a><a href="#31-obs-codes" class="lvl-3">3.1 OBS Codes</a><a href="#32-provider-extensions" class="lvl-3">3.2 Provider extensions</a><a href="#33-addresses-proposed-issue-obs-8" class="lvl-3">3.3 Addresses (proposed, issue OBS-8)</a><a href="#4-the-services-tree" class="lvl-2">4. The services tree</a><a href="#5-expertise-occasions-and-salon-facts" class="lvl-2">5. Expertise, occasions and salon facts</a><a href="#6-facets" class="lvl-2">6. Facets</a><a href="#7-comparing-prices" class="lvl-2">7. Comparing prices</a><a href="#8-reading-a-line-and-evidence" class="lvl-2">8. Reading a line, and evidence</a><a href="#9-formats" class="lvl-2">9. Formats</a><a href="#10-conformance" class="lvl-2">10. Conformance</a><a href="#11-versions" class="lvl-2">11. Versions</a><a href="#12-governance-and-licences" class="lvl-2">12. Governance and licences</a>
+  </nav>
+  
+</div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">OBS <span>Open Beauty Standard</span></p>
+      <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">REVELLE</a>.</p>
+      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 82767295</p>
+    </div>
+    <nav aria-label="Footer" class="foot-links">
+      <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
+      <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/privacy/">Privacy</a><a href="https://github.com/openbeautystandard">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script src="/static/nav.js"></script>
+
+</body>
+</html>

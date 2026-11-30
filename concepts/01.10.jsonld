@@ -1,0 +1,103 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.10",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "wash and go"
+   },
+   {
+    "@language": "en",
+    "@value": "twist out"
+   },
+   {
+    "@language": "en",
+    "@value": "detangle"
+   },
+   {
+    "@language": "en",
+    "@value": "detangling"
+   },
+   {
+    "@language": "en",
+    "@value": "natural hair"
+   },
+   {
+    "@language": "en",
+    "@value": "natural hair care"
+   },
+   {
+    "@language": "en",
+    "@value": "textured hair"
+   },
+   {
+    "@language": "en",
+    "@value": "texture"
+   },
+   {
+    "@language": "en",
+    "@value": "coily"
+   },
+   {
+    "@language": "en",
+    "@value": "curly hair"
+   },
+   {
+    "@language": "en",
+    "@value": "4c"
+   },
+   {
+    "@language": "en",
+    "@value": "finger coils"
+   },
+   {
+    "@language": "en",
+    "@value": "bantu knots"
+   },
+   {
+    "@language": "en",
+    "@value": "miracle knots"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.10.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.10"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Natural hair care"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.natural"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

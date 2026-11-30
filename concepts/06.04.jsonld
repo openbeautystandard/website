@@ -1,0 +1,130 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "led"
+   },
+   {
+    "@language": "en",
+    "@value": "led light"
+   },
+   {
+    "@language": "en",
+    "@value": "led therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "red light"
+   },
+   {
+    "@language": "en",
+    "@value": "light therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "microcurrent"
+   },
+   {
+    "@language": "en",
+    "@value": "high frequency"
+   },
+   {
+    "@language": "en",
+    "@value": "nuface"
+   },
+   {
+    "@language": "en",
+    "@value": "led light therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "red light therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "oxygen infusion"
+   },
+   {
+    "@language": "en",
+    "@value": "galvanic current"
+   },
+   {
+    "@language": "en",
+    "@value": "electroporation"
+   },
+   {
+    "@language": "en",
+    "@value": "ultrasound"
+   },
+   {
+    "@language": "en",
+    "@value": "ultrasonic treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "micro current"
+   },
+   {
+    "@language": "en",
+    "@value": "blue light"
+   },
+   {
+    "@language": "en",
+    "@value": "galvanic"
+   },
+   {
+    "@language": "en",
+    "@value": "phototherapy"
+   },
+   {
+    "@language": "en",
+    "@value": "infrared light"
+   },
+   {
+    "@language": "en",
+    "@value": "led facial"
+   },
+   {
+    "@language": "en",
+    "@value": "led, microcurrent & high frequency"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "LED, microcurrent & high frequency"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.devices"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

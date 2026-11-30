@@ -1,0 +1,1928 @@
+- key: hair
+  label: Hair
+  slug: hair
+  trades:
+  - hair
+  kinds:
+  - salon
+  - hair
+  - solo_studio
+  - beauty_school
+  words:
+  - hair
+  children:
+  - key: hair.cut
+    label: Haircut
+    slug: haircut
+    words:
+    - haircut
+    - hair cut
+    - cut
+    - trim
+    - cut and style
+    - clipper cut
+    - neck trim
+    - layers
+    - shape up
+    - cutting
+    - haircutting
+    - hair cutting
+    - clipper cutting
+    - dry cutting
+    - precision haircutting
+    - shag
+    - mullet
+    - women's haircut
+    - undercut
+    - layering
+    - texturizing
+    - hair trimming
+    - bang trimming
+    - women's cuts
+    - new client womens haircut
+    facets:
+    - audience
+    - length
+    - level
+    - client
+    includes:
+    - hair.styling
+    children:
+    - key: hair.cut.precision
+      label: Precision cut
+      slug: precision-cutting
+      words:
+      - precision cut
+      - razor cut
+      - razor cutting
+      - precision cutting
+    - key: hair.cut.curly
+      label: Curly cut
+      slug: curly-cuts-devacut-rezo
+      words:
+      - curly cut
+      - curl cut
+      - devacut
+      - deva cut
+      - rezo
+      - rezo cut
+      - dry cut
+      - ouidad
+      - curl by curl
+    - key: hair.cut.bob
+      label: Bob & pixie
+      slug: bobs-and-lobs
+      words:
+      - bob
+      - lob
+      - pixie
+      - pixie cut
+      - bobs and lobs
+      - bob & pixie
+    - key: hair.cut.bangs
+      label: Bang trim
+      slug: bangs-and-fringe
+      words:
+      - bang trim
+      - bangs
+      - fringe
+      - bangs and fringe
+    - key: hair.cut.men
+      label: Men's cut
+      slug: men-s-cuts
+      words:
+      - men's haircut
+      - men's cut
+      - gents cut
+      - gentleman's cut
+      - men's detail
+      - fade
+    - key: hair.cut.kids
+      label: Kids' cut
+      slug: kids-cuts
+      words:
+      - kids cut
+      - children's cut
+      - child's haircut
+      - kids haircut
+      - children's haircut
+      - child cut
+  - key: hair.styling
+    label: Blowout & styling
+    slug: blowouts
+    words:
+    - shampoo
+    - shampoo and blow dry
+    - shampoo blow dry
+    - blowout
+    - blow out
+    - blow dry
+    - blowdry
+    - shampoo and style
+    - wash and style
+    - shampoo style
+    - wash style
+    - style
+    - styling
+    - flat iron
+    - curling iron
+    - hair styling
+    - event hair
+    - formal styling
+    - special occasion hair
+    - special occasion styling
+    - event styling
+    - roller set
+    - rod set
+    - ballet bun
+    - sculpted bun
+    - flat ironing
+    - up dos
+    - half up
+    - upstyle
+    - blow drying
+    - wash and set
+    - shampoo and set
+    - diffusing
+    - wash and press
+    - vintage styles
+    - blowout & styling
+    not_with:
+    - brazilian blowout
+    - keratin
+    - smoothing
+    - express blowout treatment
+    facets:
+    - length
+    - level
+    children:
+    - key: hair.styling.updo
+      label: Updo
+      slug: updos
+      words:
+      - updo
+      - up-do
+      - formal style
+      - special occasion style
+      - ponytail
+    - key: hair.styling.curls
+      label: Waves & curls
+      slug: waves-and-curls
+      words:
+      - beach waves
+      - curls
+      - waves
+      - hollywood waves
+      - waves and curls
+  - key: hair.bridal
+    label: Bridal hair
+    slug: bridal
+    words:
+    - bridal
+    - bride
+    - bridesmaid
+    - wedding hair
+    - bridal party
+    - bridal trial
+    - bridal hair
+    - wedding
+    - bridal styling
+    facets:
+    - visit
+    includes:
+    - hair.styling
+  - key: hair.color
+    label: Hair color
+    slug: hair-color
+    words:
+    - hair color
+    - coloring
+    - tint
+    - dye
+    - colorist
+    - retouch
+    - brunette
+    - reds
+    - red hair
+    - redhead
+    - rich reds
+    - vibrant reds
+    - custom reds
+    - going darker
+    - natural tones
+    - unwanted tones
+    - tone and shine
+    not_with:
+    - brow
+    - lash
+    - eyebrow
+    - eyelash
+    - nail
+    - gel
+    - polish
+    - powder
+    facets:
+    - extent
+    - length
+    - level
+    - client
+    children:
+    - key: hair.color.all_over
+      label: All-over color
+      slug: all-over-color
+      words:
+      - all over color
+      - single process
+      - single color
+      - base color
+      - global color
+      - one process
+      - permanent color
+      - demi permanent
+      - semi permanent
+      - color retouch
+      - process color
+      - color
+    - key: hair.color.roots
+      label: Root touch-up
+      slug: root-touch-ups
+      words:
+      - root touch-up
+      - root touch-ups
+      - root retouch
+      - root coverage
+      - root maintenance
+      - regrowth touch-up
+      - root smudging
+      - shadow rooting
+      - color melt
+      - colormelt
+      - root touchup
+      - root color
+      - roots
+      includes:
+      - hair.color.gray
+      - hair.color.all_over
+      - hair.color.gloss
+    - key: hair.color.root_smudge
+      label: Root smudge & shadow root
+      slug: root-smudge
+      words:
+      - root smudge
+      - shadow root
+      - root melt
+      - root shadow
+      - root tap
+      - root smudge & shadow root
+    - key: hair.color.highlights
+      label: Highlights
+      slug: highlights
+      words:
+      - highlight
+      - foil
+      - foiling
+      - babylights
+      - baby lights
+      - teasylights
+      - partial foil
+      - full foil
+      - partial highlight
+      - full highlight
+      - low lights
+      - hi/lo lights
+      - teasy lights
+      - microfoil
+      - peekaboo
+      - dimensional brunettes
+      - brightness and dimension
+      - foil highlights
+      includes:
+      - hair.color.gloss
+    - key: hair.color.lowlights
+      label: Lowlights
+      slug: lowlights
+      words:
+      - lowlight
+    - key: hair.color.balayage
+      label: Balayage
+      slug: balayage
+      words:
+      - ombre
+      - sombre
+      - foilayage
+      - balayage
+      - lived in
+      - hand painted
+      - foilyage
+      - hair painting
+      - hand painting
+      - foilage
+      - foliage
+      - foiliage
+      - paint between
+      - air touch
+      - airtouch
+      - bayalage
+      - pintura
+      - hand painted color
+      - hand-painted highlights
+      not_with:
+      - full set
+      - fill
+      - nail
+      - nails
+      - acrylic
+      - dip
+      - powder
+      - gel
+      - polish
+      - brow
+      - brows
+      includes:
+      - hair.color.gloss
+    - key: hair.color.lived_in
+      label: Lived-in color
+      slug: lived-in-color
+      words:
+      - lived-in color
+      - lived in blonde
+      - low maintenance color
+    - key: hair.color.dimensional
+      label: Dimensional color
+      slug: dimensional-color
+      words:
+      - dimension
+      - dimensional
+      - dimensional color
+      - dimensional blonde
+    - key: hair.color.blonding
+      label: Blonding
+      slug: blonding
+      words:
+      - double process
+      - bleach and tone
+      - lightening
+      - platinum
+      - blonde
+      - blonding
+      - blond
+      - bleach
+      - bleach wash
+      - bleach work
+      - lightener
+      - glazing
+      - base break
+      - lightened looks
+      - bronde
+      includes:
+      - hair.color.gloss
+    - key: hair.color.gray
+      label: Gray coverage & blending
+      slug: gray-blending
+      words:
+      - grey blending
+      - grey coverage
+      - gray blend
+      - silver
+      - gray coverage & blending
+    - key: hair.color.vivid
+      label: Vivid color
+      slug: vivid-color
+      words:
+      - vivid
+      - fashion color
+      - creative color
+      - pastel
+      - fashion shades
+      - vivid color
+    - key: hair.color.correction
+      label: Color correction
+      slug: color-correction
+      words:
+      - color correction
+      - corrective color
+    - key: hair.color.gloss
+      label: Gloss & toner
+      slug: toning-and-gloss
+      words:
+      - gloss
+      - glaze
+      - toner
+      - tone
+      - toning
+      - glossing
+      - toning and gloss
+      - gloss & toner
+    - key: hair.color.clean
+      label: Clean color
+      slug: clean-color
+      words:
+      - clean color
+      - ammonia free color
+      - organic color
+  - key: hair.texture
+    label: Smoothing, perms & relaxers
+    slug: smoothing-perms-relaxers
+    words:
+    - straightening
+    - smoothing
+    - hair straightening
+    - relaxed
+    - permanent waving
+    - chemical texturizing
+    - smoothing, perms & relaxers
+    facets:
+    - length
+    includes:
+    - hair.treatment
+    - hair.styling
+    children:
+    - key: hair.texture.keratin
+      label: Keratin & smoothing
+      slug: keratin-treatment
+      words:
+      - brazilian blowout
+      - keratin
+      - smoothing treatment
+      - keratin complex
+      - cezanne
+      - express blowout treatment
+      - keratin treatment
+      - keratin smoothing
+      - keratin & smoothing
+    - key: hair.texture.japanese
+      label: Japanese straightening
+      slug: japanese-straightening
+      words:
+      - japanese straightening
+    - key: hair.texture.relaxer
+      label: Relaxer
+      slug: relaxers
+      words:
+      - relaxer
+      - texturizer
+    - key: hair.texture.perm
+      label: Perm
+      slug: perms
+      words:
+      - perm
+      - permanent wave
+      - spiral perm
+      - body wave
+  - key: hair.treatment
+    label: Hair treatments
+    slug: hair-treatments
+    words:
+    - hair treatment
+    - deep conditioner
+    - wellaplex
+    - fusio dose
+    - hair elixir
+    - split end
+    - gloss treatment
+    - shine treatment
+    - reconstructor
+    - reconstructing treatment
+    - deep condition
+    - malibu treatment
+    - malibu
+    - clarifying treatment
+    - scalp exfoliation
+    - hair health
+    - hot oil treatment
+    - metal detox
+    - demineralizing treatment
+    - bonding treatment
+    - bond-building treatment
+    - chelating treatment
+    - clarifying wash
+    - repair treatment
+    - keravive
+    - hydrascalp
+    - curl detox
+    - hair detox
+    - clarifying shampoo
+    - hair clarifying
+    - deep oiling
+    children:
+    - key: hair.treatment.conditioning
+      label: Deep conditioning
+      slug: deep-conditioning
+      words:
+      - deep conditioning
+      - conditioning treatment
+      - hair mask
+      - moisture treatment
+      - protein treatment
+      - hydration treatment
+    - key: hair.treatment.bond_repair
+      label: Bond repair
+      slug: bond-repair-olaplex-k18
+      words:
+      - olaplex
+      - k18
+      - bond repair
+      - bond builder
+      - bond building
+    - key: hair.treatment.scalp
+      label: Scalp care & head spa
+      slug: scalp-care
+      words:
+      - head spa
+      - scalp treatment
+      - scalp massage
+      - scalp facial
+      - scalp detox
+      - scalp care
+      - scalp care & head spa
+  - key: hair.extensions
+    label: Extensions & wigs
+    slug: extensions
+    words:
+    - extension
+    - tapein
+    - handtied
+    - k tip
+    - ktip
+    - itip
+    - fusion
+    - sewin
+    - clip in
+    - hair replacement
+    - sew ins
+    - tape ins
+    - weft installation
+    - hair tinsel
+    - tinsel
+    - microlinks
+    - mesh integration
+    - hair system
+    - hairpiece
+    - custom hairpieces
+    - alternative hair
+    - added length
+    - adding length
+    - bring their own hair
+    - bringing their own hair
+    - micro point links
+    - hair strips
+    - weaving
+    - hair weaving
+    - hair additions
+    - hair pieces
+    - long-wear installs
+    - hair extensions
+    - hand-tied extensions
+    - extension install
+    - extensions & wigs
+    not_with:
+    - gel
+    - gel-x
+    - acrylic
+    - nail
+    - nails
+    - lash
+    - lashes
+    - eyelash
+    - eyelashes
+    - polygel
+    - dip
+    - dipping
+    - powder
+    - tips
+    - tip
+    facets:
+    - visit
+    - length
+    children:
+    - key: hair.extensions.tape_in
+      label: Tape-in
+      slug: tape-in
+      words:
+      - tape-in
+    - key: hair.extensions.hand_tied
+      label: Hand-tied & beaded rows
+      slug: hand-tied-and-beaded-rows
+      words:
+      - hand tied
+      - beaded rows
+      - weft
+      - nbr
+      - invisible bead
+      - hand-tied and beaded rows
+    - key: hair.extensions.k_tip
+      label: K-tip & fusion
+      slug: k-tip-and-fusion
+      words:
+      - k-tip and fusion
+    - key: hair.extensions.i_tip
+      label: I-tip
+      slug: i-tip
+      words:
+      - i-tip
+    - key: hair.extensions.sew_in
+      label: Sew-in & weave
+      slug: sew-in-and-weaves
+      words:
+      - sew in
+      - weave
+      - quick weave
+      - closure
+      - frontal
+      - sew-in and weaves
+    - key: hair.extensions.wigs
+      label: Wigs & toppers
+      slug: wigs-and-toppers
+      words:
+      - wig
+      - wig install
+      - unit install
+      - topper
+      - wigs and toppers
+    - key: hair.extensions.clip_in
+      label: Clip-ins
+      slug: clip-ins
+      words:
+      - clip-ins
+  - key: hair.braids
+    label: Braids
+    slug: braiding
+    words:
+    - braid
+    - braider
+    - braided
+    - plait
+    - protective style
+    - protective styling
+    - braiding
+    - knotless braids
+    - feed-in braids
+    facets:
+    - length
+    - extent
+    children:
+    - key: hair.braids.knotless
+      label: Knotless
+      slug: knotless
+      words:
+      - knotless
+    - key: hair.braids.box
+      label: Box braids
+      slug: box-braids
+      words:
+      - box braid
+      - jumbo braid
+      - micro braid
+      - individual braid
+      - single braid
+      - poetic justice
+    - key: hair.braids.cornrows
+      label: Stitch braids & cornrows
+      slug: stitch-braids-cornrows
+      words:
+      - stitch braid
+      - stitch
+      - feed in
+      - feedin
+      - cornrow
+      - straight back
+      - braid down
+      - braided ponytail
+      - corn rows
+      - stitch braids & cornrows
+    - key: hair.braids.styles
+      label: Fulani
+      slug: fulani
+      words:
+      - fulani
+      - tribal braid
+      - lemonade braid
+      - goddess braid
+      - boho
+      - bohemian
+      - ghana braid
+    - key: hair.braids.twists
+      label: Twists & crochet
+      slug: twists-crochet
+      words:
+      - twist
+      - passion twist
+      - senegalese
+      - marley twist
+      - kinky twist
+      - crochet
+      - two strand
+      - twists & crochet
+  - key: hair.locs
+    label: Locs
+    slug: locs
+    words:
+    - loc
+    - retwist
+    - re-twist
+    - starter locs
+    - interlocking
+    - sisterlocks
+    - microlocs
+    - loc maintenance
+    - faux locs
+    - loctician
+    - dreadlock
+    - interlock
+    - dread
+    - dread upkeep
+    - faux locks
+    - interlocs
+    - retightening
+    - palm roll
+    - comb coil
+    includes:
+    - hair.styling
+  - key: hair.natural
+    label: Natural hair care
+    slug: natural-hair-care
+    words:
+    - wash and go
+    - twist out
+    - detangle
+    - detangling
+    - natural hair
+    - natural hair care
+    - textured hair
+    - texture
+    - coily
+    - curly hair
+    - 4c
+    - finger coils
+    - bantu knots
+    - miracle knots
+    children:
+    - key: hair.natural.silk_press
+      label: Silk press
+      slug: silk-press
+      words:
+      - silk press
+      - press and curl
+      - silk out
+- key: nails
+  label: Nails
+  slug: nails
+  trades:
+  - nail
+  kinds:
+  - nail_salon
+  - nail
+  words:
+  - nail
+  - nail tech
+  - nail technician
+  - nail artist
+  - gel services
+  children:
+  - key: nails.manicure
+    label: Manicure
+    slug: manicure
+    words:
+    - manicure
+    - soak off
+    - gel removal
+    - power polish
+    - long-wear polish
+    - dazzle dry
+    - cuticle work
+    - cuticle cleaning
+    - ibx
+    - chipped polish
+    - nail polish
+    - long-lasting polish
+    - chip-resistant polish
+    - dazzle dry polish
+    - minicure
+    facets:
+    - visit
+    children:
+    - key: nails.manicure.classic
+      label: Classic manicure
+      slug: classic-manicure
+      words:
+      - polish change
+      - regular polish
+      - basic manicure
+      - regular manicure
+      - classic manicure
+      - polish manicure
+      - natural nail care
+      - natural nails
+      - natural nail manicure
+      - nail health
+      - cuticle care
+    - key: nails.manicure.gel
+      label: Gel manicure
+      slug: gel-manicures
+      words:
+      - gel polish
+      - gel color
+      - gel manicure
+      - shellac
+      - gel polish change
+      - gel polish manicure
+      - shellac manicure
+    - key: nails.manicure.russian
+      label: Russian manicure
+      slug: russian-manicures
+      words:
+      - russian manicure
+      - e-file manicure
+      - dry manicure
+      - efile manicure
+    - key: nails.manicure.structured
+      label: Structured & builder gel
+      slug: structured-manicure
+      words:
+      - builder gel
+      - structured manicure
+      - structured gel
+      - biab
+      - gel overlay
+      - overlay
+      - structured gel manicure
+      - builder gel overlay
+      - builder in a bottle
+      - structured & builder gel
+  - key: nails.pedicure
+    label: Pedicure
+    slug: pedicures
+    words:
+    - pedicure
+    - foot care
+    - callus treatment
+    - callus removal
+    - callus care
+    - paraffin treatment
+    - sugar scrub
+    - sea salt scrub
+    - sea salt soak
+    - foot scrub
+    - medical pedicure
+    children:
+    - key: nails.pedicure.classic
+      label: Classic pedicure
+      slug: classic-pedicure
+      words:
+      - classic pedicure
+      - basic pedicure
+      - regular pedicure
+    - key: nails.pedicure.gel
+      label: Gel pedicure
+      slug: gel-pedicure
+      words:
+      - gel pedicure
+      - pedicure gel
+      - gel polish pedicure
+      - pedicure with gel
+      - gel toes
+    - key: nails.pedicure.spa
+      label: Spa pedicure
+      slug: spa-pedicure
+      words:
+      - spa pedicure
+      - deluxe pedicure
+      - jelly pedicure
+      - luxury pedicure
+      - signature pedicure
+      - hot stone pedicure
+      - volcano pedicure
+  - key: nails.enhancements
+    label: Nail extensions
+    slug: nail-extensions
+    words:
+    - nail extensions
+    - enhancements
+    - nail enhancement
+    - nail full set
+    - liquid gel
+    - gel powder
+    - powder gel
+    - gel builder
+    - structure gel
+    - tap gel
+    - t.a.p gel
+    - rubber base
+    - ez gel
+    - enhancement removal
+    - gel or enhancements
+    - gel and powder removal
+    - artificial enhancements
+    - lcn gel
+    - gel application
+    - gel enhancements
+    - removing enhancements
+    - crystal gel
+    - nail fills / maintenance
+    - nail fill
+    - nail maintenance
+    - rebalance
+    - broken nail repair
+    - nail fix
+    - acrylic removal
+    - gel removal
+    - soak off
+    facets:
+    - visit
+    - length
+    children:
+    - key: nails.enhancements.acrylic
+      label: Acrylic
+      slug: acrylic-nails
+      words:
+      - acrylic
+      - pink and white
+      - pink white
+      - ombre nails
+      - acrylic nails
+      - acrylic full set
+      - acrylic fill
+      - acrylic set
+    - key: nails.enhancements.gel_x
+      label: Gel-X
+      slug: gel-x-extensions
+      words:
+      - gel-x
+      - gelx
+      - soft gel extensions
+      - apres
+      - soft gel
+      - gel-x extensions
+      - gel-x nails
+      - soft gel tips
+    - key: nails.enhancements.dip
+      label: Dip powder
+      slug: dip-powder
+      words:
+      - dip
+      - dip powder
+      - dipping powder
+      - sns
+      - dipping
+      - dip powder nails
+      - sns nails
+      - dip manicure
+    - key: nails.enhancements.hard_gel
+      label: Hard gel & polygel
+      slug: hard-gel
+      words:
+      - hard gel
+      - polygel
+      - poly gel
+      - gel extensions
+      - sculpted gel
+      - hard gel nails
+      - hard gel extensions
+      - hard gel overlay
+      - hard gel & polygel
+  - key: nails.art
+    label: Nail art
+    slug: nail-art
+    words:
+    - nail art
+    - nail design
+    - french
+    - french tip
+    - chrome
+    - cat eye
+    - rhinestones
+    - 3d art
+    - hand painted design
+    - 3d nail
+    - hand painted nail
+    - french manicure
+    - nail charms
+    - white tip
+    - marble
+    - decals
+    - charms
+    - 3d designs
+    - 3d sculpting
+    - blooming gel
+    - hand-painted nail art
+    - freehand nail art
+    - 3d nail art
+    - charms nail art
+    - sculpted nail art
+    facets:
+    - extent
+- key: lashes
+  label: Lashes
+  slug: lashes
+  trades:
+  - lash_brow
+  kinds:
+  - lash_brow
+  words:
+  - lash artist
+  - lash tech
+  - lash technician
+  - brow artist
+  children:
+  - key: lashes.extensions
+    label: Lash extensions
+    slug: lash-extensions
+    words:
+    - lash extensions
+    - eyelash extensions
+    - lash full set
+    - lash set
+    - lash fill
+    - lash refill
+    - lash removal
+    - lash
+    - eyelash
+    - eyelash fill
+    - lash extension removal
+    - eyelash extension removal
+    facets:
+    - visit
+    children:
+    - key: lashes.extensions.classic
+      label: Classic
+      slug: classic-lash-extensions
+      words:
+      - classic lashes
+      - classic full set
+      - classic set
+      - classic fill
+      - classic lash extensions
+      - classic lash set
+      - classic
+    - key: lashes.extensions.hybrid
+      label: Hybrid
+      slug: hybrid-lash-extensions
+      words:
+      - hybrid
+      - hybrid lashes
+      - hybrid set
+      - hybrid fill
+      - hybrid lash extensions
+      - hybrid lash set
+      - hybrid full set
+    - key: lashes.extensions.volume
+      label: Volume
+      slug: volume-lash-extensions
+      words:
+      - volume lashes
+      - volume set
+      - volume fill
+      - russian volume
+      - wispy
+      - wet set
+      - anime lashes
+      - volume
+      - volume lash extensions
+      - volume lash set
+      - volume full set
+    - key: lashes.extensions.mega_volume
+      label: Mega volume
+      slug: mega-volume-lashes
+      words:
+      - mega volume lashes
+      - mega volume
+      - mega volume lash extensions
+      - mega volume set
+  - key: lashes.lift
+    label: Lash lift
+    slug: lash-lifts
+    words:
+    - lash lift
+    - lash perm
+    - eyelash lift
+    - keratin lash lift
+    - korean lash lift
+    - korean lash
+    - lash lifting
+    - lift and tint
+    - lash lift & tint
+    - lash lift tint
+    - lash lift with tint
+    includes:
+    - lashes.tint
+  - key: lashes.tint
+    label: Lash tint
+    slug: lash-tinting
+    words:
+    - lash tint
+    - eyelash tint
+    - lash tinting
+    - eyelash tinting
+- key: brows
+  label: Brows
+  slug: brows
+  trades:
+  - lash_brow
+  - esthetician
+  kinds:
+  - lash_brow
+  words: []
+  children:
+  - key: brows.shaping
+    label: Brow shaping
+    slug: brow-shaping
+    words:
+    - brow shaping
+    - eyebrow shaping
+    - brow design
+    - brow mapping
+    - brow clean up
+    - brow cleanup
+    - brows
+    - eyebrows
+    - tweezing
+    - brow shape
+    - brow sculpting
+    - brow service
+    children:
+    - key: brows.shaping.wax
+      label: Brow wax
+      slug: brow-waxing
+      words:
+      - brow wax
+      - eyebrow wax
+      - brow waxing
+      - eyebrow waxing
+    - key: brows.shaping.thread
+      label: Brow threading
+      slug: brow-threading
+      words:
+      - brow threading
+      - eyebrow threading
+      - brow thread
+      - eyebrow thread
+  - key: brows.tint
+    label: Brow tint & henna
+    slug: brow-tinting
+    words:
+    - brow tint
+    - eyebrow tint
+    - brow tinting
+    - brow henna
+    - henna brows
+    - eyebrow tinting
+    - brow color
+    - henna brow tint
+    - brow tint & henna
+  - key: brows.lamination
+    label: Brow lamination
+    slug: brow-lamination
+    words:
+    - brow lamination
+    - eyebrow lamination
+    - brow lift
+    - laminated brows
+    includes:
+    - brows.shaping
+    - brows.tint
+- key: hair_removal
+  label: Hair removal
+  slug: hair-removal
+  trades:
+  - esthetician
+  kinds:
+  - spa
+  - esthetician
+  words:
+  - hair removal
+  - bikini
+  - thermolysis
+  facets:
+  - area
+  - audience
+  children:
+  - key: hair_removal.wax
+    label: Waxing
+    slug: waxing
+    words:
+    - wax
+    - waxing
+    - brazilian wax
+    - bikini wax
+    - body wax
+    - wax services
+    - brazilian waxing
+    - body waxing
+    - leg wax
+    - underarm wax
+    - facial waxing
+    - lip wax
+  - key: hair_removal.sugar
+    label: Sugaring
+    slug: sugaring
+    words:
+    - sugaring
+    - sugar wax
+    - sugar waxing
+    - body sugaring
+    - brazilian sugaring
+  - key: hair_removal.thread
+    label: Threading
+    slug: threading
+    words:
+    - threading
+    - thread
+    - face threading
+    - facial threading
+    - lip threading
+    - upper lip threading
+  - key: hair_removal.laser
+    label: Laser hair removal
+    slug: laser-hair-removal
+    words:
+    - laser hair removal
+    - lhr
+    - laser hair reduction
+  - key: hair_removal.electrolysis
+    label: Electrolysis
+    slug: electrolysis
+    words:
+    - electrolysis
+    - electrolysis hair removal
+- key: skin
+  label: Skin & body
+  slug: skin-body
+  trades:
+  - esthetician
+  - medical
+  kinds:
+  - spa
+  - medspa
+  - esthetician
+  words:
+  - esthetician
+  - aesthetician
+  - esthetics
+  - skin
+  - skin & body
+  children:
+  - key: skin.facial
+    label: Facial
+    slug: facials
+    words:
+    - facial
+    - signature facial
+    - custom facial
+    - customized facial
+    - european facial
+    - express facial
+    - glow facial
+    - oxygen facial
+    - mini facial
+    - gua sha
+    - lymphatic drainage
+    - enzyme exfoliation
+    - enzyme treatment
+    - exfoliation
+    - double cleanse
+    - hydrojelly mask
+    - collagen mask
+    - dermablading
+    - skin care
+    - skincare
+    - hydrofacial
+    - glo2facial
+    - oxygen treatment
+    - oxygen therapy
+    - oxygen rx
+    - enzyme therapy
+    - deep cleansing
+    - double cleansing
+    - deep cleanse
+    - nano infusion
+    - nanoinfusion
+    - nano needling
+    - nanoneedling
+    - dermaflash
+    - diamond dermabrasion
+    - jade rolling
+    - vajacial
+    - dermabrasion
+    - ultrasonic scrubber
+    - ultrasonic scrubbing
+    - ultrasonic blade
+    - ultrasonic cleanse
+    - ice globes
+    - cold globes
+    - hydro glow
+    - face mapping
+    - classic facial
+    not_with:
+    - wax
+    - waxing
+    - facial wax
+    - facial waxing
+    - facial hair
+    - photo facial
+    facets:
+    - audience
+    includes:
+    - skin.devices
+    - skin.facial.extractions
+    - skin.facial.dermaplaning
+    children:
+    - key: skin.facial.hydrafacial
+      label: HydraFacial
+      slug: hydrafacials
+      words:
+      - hydrafacial
+      - hydra facial
+      - hydradermabrasion
+      - hydrodermabrasion
+      - diamond glow
+      - diamondglow
+      - aquafacial
+    - key: skin.facial.acne
+      label: Acne facial
+      slug: acne-treatments
+      words:
+      - acne facial
+      - acne treatment
+      - clarifying facial
+      - teen facial
+      - purifying facial
+      - acne
+      - breakout
+      - blemish
+      - acne clearing
+    - key: skin.facial.anti_aging
+      label: Anti-aging facial
+      slug: anti-aging-treatments
+      words:
+      - anti-aging facial
+      - age defying facial
+      - rejuvenating facial
+      - lifting facial
+      - anti-aging treatments
+      - anti aging
+      - antiaging facial
+    - key: skin.facial.brightening
+      label: Brightening facial
+      slug: hyperpigmentation-treatments
+      words:
+      - brightening facial
+      - vitamin c facial
+      - pigmentation facial
+      - hyperpigmentation treatments
+      - hyperpigmentation
+      - pigmentation treatment
+      - melasma treatment
+      - dark spot treatment
+    - key: skin.facial.back
+      label: Back facial
+      slug: back-facials
+      words:
+      - back facial
+      - backcial
+      - back treatment
+    - key: skin.facial.dermaplaning
+      label: Dermaplaning
+      slug: dermaplaning
+      words:
+      - dermaplaning
+      - dermaplane
+      - derma planing
+      - dermaplaning facial
+    - key: skin.facial.microderm
+      label: Microdermabrasion
+      slug: microdermabrasion
+      words:
+      - microdermabrasion
+      - microderm
+      - diamond microdermabrasion
+    - key: skin.facial.extractions
+      label: Extractions
+      slug: extractions
+      words:
+      - extractions
+      - extraction facial
+      - blackhead extraction
+      - deep pore cleansing
+  - key: skin.peel
+    label: Chemical peel
+    slug: chemical-peels
+    words:
+    - peel
+    - chemical peel
+    - vi peel
+    - glycolic peel
+    - lactic peel
+    - jessner
+    - tca peel
+    - perfect derma peel
+    - enzyme peel
+    - biorepeel
+    - glycolic acid
+    - salicylic acid
+    - lactic acid
+    - kojic acid
+    - micropeel
+    - exfoliating acids
+    - propeel
+    - jessner peel
+    facets:
+    - extent
+  - key: skin.microneedling
+    label: Microneedling
+    slug: microneedling
+    words:
+    - microneedling
+    - micro needling
+    - skinpen
+    - collagen induction
+    - rf microneedling
+    - morpheus8
+    - potenza
+    - vivace
+    - microchanneling
+    - procell
+    - exosome therapy
+    - pdrn
+    - platelet-rich fibrin
+    - prfm
+    - microchannel
+    - dermapen
+    - microinfusion
+    - collagen induction therapy
+    facets:
+    - area
+  - key: skin.devices
+    label: LED, microcurrent & high frequency
+    slug: led-light-therapy
+    words:
+    - led
+    - led light
+    - led therapy
+    - red light
+    - light therapy
+    - microcurrent
+    - high frequency
+    - nuface
+    - led light therapy
+    - red light therapy
+    - oxygen infusion
+    - galvanic current
+    - electroporation
+    - ultrasound
+    - ultrasonic treatment
+    - micro current
+    - blue light
+    - galvanic
+    - phototherapy
+    - infrared light
+    - led facial
+    - led, microcurrent & high frequency
+  - key: skin.tightening
+    label: Skin tightening
+    slug: skin-tightening
+    words:
+    - skin tightening
+    - radiofrequency
+    - radio frequency
+    - rf skin
+    - ultherapy
+    - hifu
+    - sofwave
+    - thermage
+    - exilis
+    - emface
+    - vivace rf
+    - plasma pen
+    - plasma iq
+    - fibroblast
+    - pdo thread lift
+    - non-surgical lift
+    - silhouette instalift
+    - endymed
+    - xerf
+    - dual-frequency rf
+    - pdo smooth threads
+    - radiofrequency facial
+    - rf skin tightening
+    - tightening facial
+  - key: skin.laser
+    label: Laser & light
+    slug: laser-light
+    words:
+    - ipl
+    - photofacial
+    - photo facial
+    - bbl
+    - broadband light
+    - laser facial
+    - laser resurfacing
+    - co2
+    - fraxel
+    - moxi
+    - halo
+    - clear and brilliant
+    - clear + brilliant
+    - laser genesis
+    - pico
+    - picosure
+    - laser treatment
+    - laser skin
+    - laser
+    - microlaserpeel
+    - intense pulsed light
+    - profractional
+    - dpl
+    - plasma resurfacing
+    - laser & light
+    facets:
+    - area
+  - key: skin.body
+    label: Body treatments & contouring
+    slug: body-treatments
+    words:
+    - body treatment
+    - body scrub
+    - body polish
+    - body wrap
+    - salt glow
+    - body contouring
+    - emsculpt
+    - coolsculpting
+    - cool sculpting
+    - cellulite
+    - sculpting
+    - body sculpting
+    - body contour
+    - coolsculpting elite
+    - cryolipolysis
+    - emsculpt neo
+    - ultrasonic cavitation
+    - cavitation
+    - wood therapy
+    - vacuum therapy
+    - dry brushing
+    - lymphatic therapy
+    - bodytite
+    - plasmasculpt
+    - hifem
+    - renasculpt
+    - lymph drainage
+    - body shaping
+    - body exfoliation
+    - detox wrap
+    - seaweed wrap
+    - mud wrap
+    - body treatments & contouring
+  - key: skin.tanning
+    label: Spray tan
+    slug: spray-tanning
+    words:
+    - spray tan
+    - spray tanning
+    - airbrush tan
+    - sunless tan
+    - sunless tanning
+    - tan
+    - tanning
+    - sun-free tan
+    - sunless bronzing
+    - sun-free bronzing
+    - custom spray tan
+    - airbrush tanning
+    - airbrush spray tan
+    - mobile spray tanning
+    - mobile spray tan
+    - mobile tanning
+    - in-home spray tan
+    not_with:
+    - de tan
+    - detan
+    - de-tan
+    - tan removal
+- key: makeup
+  label: Makeup
+  slug: makeup
+  trades:
+  - makeup
+  kinds:
+  - makeup
+  words:
+  - mua
+  - makeup artist
+  - traditional foundation
+  - matte finish
+  children:
+  - key: makeup.application
+    label: Makeup application
+    slug: everyday-makeup
+    words:
+    - makeup
+    - make up
+    - makeup application
+    - glam
+    - everyday makeup
+    facets:
+    - visit
+    children:
+    - key: makeup.application.airbrush
+      label: Airbrush makeup
+      slug: airbrush-makeup
+      words:
+      - airbrush makeup
+      - airbrush foundation
+    - key: makeup.application.hd
+      label: HD & camera-ready
+      slug: hd-camera-ready-makeup
+      read: false
+      words:
+      - hd / camera-ready makeup
+      - hd makeup
+      - camera-ready makeup
+      - hd & camera-ready
+    - key: makeup.application.sfx
+      label: Special effects
+      slug: special-effects-sfx-makeup
+      read: false
+      words:
+      - special effects makeup
+      - sfx makeup
+      - special effects
+    - key: makeup.application.corrective
+      label: Corrective & camouflage
+      slug: corrective-camouflage-makeup
+      read: false
+      words:
+      - corrective / camouflage makeup
+      - corrective makeup
+      - camouflage makeup
+      - complexion & color matching
+      - color matching
+      - shade matching
+      - mature skin makeup
+      - corrective & camouflage
+  - key: makeup.bridal
+    label: Bridal makeup
+    slug: bridal-makeup
+    words:
+    - bridal makeup
+    - bride makeup
+    - wedding makeup
+    - bridesmaid makeup
+    - bridal party makeup
+    - bridal trial makeup
+    - bridal makeup trial
+    - wedding day makeup
+    facets:
+    - visit
+  - key: makeup.lesson
+    label: Makeup lesson
+    slug: makeup-lessons
+    words:
+    - makeup lesson
+    - makeup class
+  - key: makeup.look
+    label: Makeup look
+    slug: natural-no-makeup-makeup
+    read: false
+    words:
+    - makeup look
+    children:
+    - key: makeup.look.natural
+      label: Natural
+      slug: makeup-look-natural
+      read: false
+      words:
+      - natural / no-makeup makeup
+      - natural makeup
+      - no-makeup makeup
+      - natural
+    - key: makeup.look.soft_glam
+      label: Soft glam
+      slug: soft-glam
+      read: false
+      words:
+      - soft glam
+    - key: makeup.look.full_glam
+      label: Full glam
+      slug: full-glam
+      read: false
+      words:
+      - full glam
+      - classic glam
+    - key: makeup.look.dewy
+      label: Dewy & glowy
+      slug: dewy-glowy-makeup
+      read: false
+      words:
+      - dewy / glowy makeup
+      - dewy makeup
+      - glowy makeup
+      - dewy & glowy
+    - key: makeup.look.matte
+      label: Matte
+      slug: matte-makeup
+      read: false
+      words:
+      - matte makeup
+      - matte
+    - key: makeup.look.bold
+      label: Bold & creative
+      slug: bold-colorful-makeup
+      read: false
+      words:
+      - bold / colorful makeup
+      - bold makeup
+      - colorful makeup
+      - creative / avant-garde makeup
+      - creative makeup
+      - avant-garde makeup
+      - bold & creative
+- key: injectables
+  label: Injectables
+  slug: injectables
+  trades:
+  - medical
+  kinds:
+  - medspa
+  - injector
+  words:
+  - injectable
+  - cosmetic injections
+  - aesthetic injections
+  - injections
+  - injector
+  - mesotherapy
+  - aesthetic medicine
+  - medical aesthetics
+  - aesthetic nursing
+  - cosmetic medicine
+  - injection services
+  - injection treatments
+  - nurse injection
+  - injection specialist
+  - injection techniques
+  children:
+  - key: injectables.neuromodulator
+    label: Botox & wrinkle relaxers
+    slug: botox
+    words:
+    - forehead lines
+    - frown lines
+    - glabella
+    - glabellar lines
+    - crow's feet
+    - bunny lines
+    - gummy smile
+    - chin dimpling
+    - masseter
+    - jaw slimming
+    - trap tox
+    - traptox
+    - hyperhidrosis treatment
+    - botox
+    - neurotoxin
+    - neuromodulator
+    - tox
+    - wrinkle relaxer
+    - baby botox
+    - masseter treatment
+    - letybo
+    - botox & wrinkle relaxers
+    facets:
+    - area
+    - basis
+    children:
+    - key: injectables.neuromodulator.dysport
+      label: Dysport
+      slug: dysport
+      words:
+      - dysport
+    - key: injectables.neuromodulator.xeomin
+      label: Xeomin
+      slug: xeomin
+      words:
+      - xeomin
+    - key: injectables.neuromodulator.jeuveau
+      label: Jeuveau
+      slug: jeuveau
+      words:
+      - jeuveau
+      - newtox
+    - key: injectables.neuromodulator.daxxify
+      label: Daxxify
+      slug: daxxify
+      words:
+      - daxxify
+    - key: injectables.neuromodulator.lip_flip
+      label: Lip flip
+      slug: lip-flip
+      words:
+      - lip flip
+      - botox lip flip
+  - key: injectables.filler
+    label: Fillers
+    slug: dermal-fillers
+    words:
+    - lip plump
+    - mini lip plump
+    - facial balancing
+    - filler
+    - dermal filler
+    - juvederm
+    - restylane
+    - rha
+    - versa
+    - volbella
+    - voluma
+    - vollure
+    - lip enhancement
+    - lip fullness
+    - bellafill
+    - hylenex
+    - thin lips
+    - poly-l-lactic acid
+    - calcium hydroxylapatite
+    - fuller-looking lips
+    - liquid facelift
+    facets:
+    - area
+    - basis
+    children:
+    - key: injectables.filler.lips
+      label: Lip filler
+      slug: lip-fillers
+      words:
+      - lip fillers
+      - lip augmentation
+      - lip injections
+    - key: injectables.filler.cheeks
+      label: Cheek filler
+      slug: cheek-fillers
+      words:
+      - cheek fillers
+      - cheek augmentation
+    - key: injectables.filler.chin
+      label: Chin filler
+      slug: chin-fillers
+      words:
+      - chin fillers
+      - chin augmentation
+    - key: injectables.filler.jawline
+      label: Jawline filler
+      slug: jawline-fillers
+      words:
+      - jawline fillers
+      - jawline contouring
+      - jaw filler
+    - key: injectables.filler.under_eye
+      label: Under-eye filler
+      slug: under-eye-fillers
+      words:
+      - under-eye fillers
+      - tear trough filler
+  - key: injectables.biostimulator
+    label: Biostimulators
+    slug: biostimulators
+    words:
+    - biostimulator
+    - collagen stimulator
+    children:
+    - key: injectables.biostimulator.sculptra
+      label: Sculptra
+      slug: sculptra
+      words:
+      - sculptra
+    - key: injectables.biostimulator.radiesse
+      label: Radiesse
+      slug: radiesse
+      words:
+      - radiesse
+  - key: injectables.skin_booster
+    label: Skin boosters & PRP
+    slug: skin-boosters
+    words:
+    - prp
+    - prf
+    - platelet rich plasma
+    - vampire facial
+    - skinvive
+    - profhilo
+    - exosomes
+    - polynucleotides
+    - skin boosters
+    - prp injections
+    - prp facial
+    - skin boosters & prp
+  - key: injectables.kybella
+    label: Kybella
+    slug: kybella
+    words:
+    - kybella
+    - deoxycholic acid
+    - double chin injection
+  - key: injectables.threads
+    label: Thread lift
+    slug: thread-lift
+    words:
+    - pdo threads
+    - thread lift

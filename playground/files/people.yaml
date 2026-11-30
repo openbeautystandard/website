@@ -1,0 +1,1045 @@
+expertise:
+- key: exp.hair.curly
+  label: Curly hair
+  group: hair
+  words:
+  - curly hair
+  - curly
+  - curls
+  - wavy hair
+  - curl specialist
+  - curl
+  - devacut
+  - ringlet
+  - wavy
+  - curly cuts
+  - rezo cut
+  - coily
+  - textured hair
+  - natural hair
+  - natural curls
+  - kinky
+  - type 4
+  - 4c
+- key: exp.hair.coily
+  label: Coily & textured hair
+  group: hair
+  words:
+  - coily
+  - kinky
+  - afro-textured
+  - afro textured
+  - textured hair
+  - type 4
+  - 4a
+  - 4b
+  - 4c
+  - afro
+  - textured
+  - natural hair
+  - coily hair
+  - coils
+  - kinky hair
+  - afro-textured hair
+  - afro textured hair
+  - afro hair
+  - 4c hair
+  - type 4 hair
+  - ethnic hair
+  - black hair
+  - african american hair
+  - textured hair care
+  - textured curls
+- key: exp.hair.fine
+  label: Fine or thin hair
+  group: hair
+  words:
+  - fine hair
+  - thin hair
+  - flat hair
+  - thinning hair
+  - fine or thin hair
+  - fine or thinning hair
+  - hair volume
+  - limp hair
+  - added volume
+  - lack of volume
+  - thin, fine
+- key: exp.hair.thick
+  label: Long or thick hair
+  group: hair
+  words:
+  - thick hair
+  - coarse hair
+  - dense hair
+  - long hair
+  - long or thick hair
+  - very long hair
+- key: exp.hair.short
+  label: Short hair
+  group: hair
+  words:
+  - short hair
+  - short styles
+  - short modern styles
+  - pixie cuts
+  - short cuts
+  - short hairstyles
+- key: exp.hair.gray
+  label: Gray hair
+  group: hair
+  words:
+  - gray hair
+  - grey hair
+  - silver hair
+  - going gray
+  - going grey
+- key: exp.hair.relaxed
+  label: Relaxed hair
+  group: hair
+  words:
+  - relaxed hair
+  - chemically straightened
+  - relaxer
+  - relaxed
+  - relaxers
+  - silk press
+- key: exp.hair.color_care
+  label: Colored & lightened hair
+  group: hair
+  words:
+  - color treated
+  - colour treated
+  - lightened hair
+  - bleached hair
+  - color correction
+  - olaplex
+  - k18
+  - bond repair
+  - blonding
+- key: exp.hair.locs
+  label: Locs
+  group: hair
+  words:
+  - locs
+  - loc'd hair
+  - loc
+  - retwist
+  - loctician
+- key: exp.hair.damage
+  label: Damage & breakage
+  group: hair
+  words:
+  - damaged hair
+  - breakage
+  - split ends
+  - dull hair
+  - hard water
+  - hair damage
+  - brittle hair
+  - over-processed
+  - overprocessed
+  - heat damage
+  - chemical damage
+  - bond repair
+  - hair repair
+  - dry, damaged
+  - damaged
+  - hair strengthening
+  - dry ends
+  - weakened hair
+  - loss of moisture
+  - shine
+  - lack of shine
+  - hair condition
+  - radiant hair
+  - healthy hair
+  - lifeless hair
+  - vibrant hair
+  - chlorine
+  - mineral buildup
+  - swimmer's hair
+  - well water
+  - impurities
+  - chlorinated
+  - swimmers
+- key: exp.hair.frizz
+  label: Frizz
+  group: hair
+  words:
+  - frizz
+  - frizzy
+  - curl definition
+  - unruly
+  - smoothing
+  - flyaways
+  - straightening
+  - hair straightening
+  - detangling
+  - tangled
+  - matted
+  - tangles
+  - straight hair
+  - straightened hair
+  - curl pattern
+  - undefined curls
+  - definition
+  - curl health
+  - curl restoration
+  - curl rebuilding
+  - curl care
+  - wave care
+- key: exp.hair.thinning
+  label: Thinning & hair loss
+  group: hair
+  words:
+  - thinning hair
+  - hair loss
+  - alopecia
+  - hair thinning
+  - hair restoration
+  - thinning
+  - thin hair
+  - shedding
+  - hair growth
+  - hair regrowth
+  - receding
+  - edge loss
+  - trichotillomania
+  - balding
+  - widening part
+  - trichology
+  - hair density
+  - low-density
+  - hairline density
+  - hairline thinning
+  - fragile hairlines
+  - delicate hairlines
+  - uneven density
+- key: exp.hair.scalp
+  label: Scalp & dandruff
+  group: hair
+  words:
+  - dandruff
+  - dry scalp
+  - itchy scalp
+  - oily scalp
+  - scalp
+  - buildup
+  - build-up
+  - flaky scalp
+  - oily hair
+- key: exp.skin.sensitive
+  label: Sensitive skin
+  group: skin
+  words:
+  - sensitive skin
+  - irritated skin
+  - reactive skin
+  - sensitive
+  - sensitivities
+  - allergies
+  - allergy
+  - fragrance-free
+  - acne-prone
+  - acne prone
+  - acne-prone skin
+  - patch test
+  - patch testing
+  - tender-headed
+  - tender headed
+  - hypoallergenic
+  - hema-free
+  - sensitivity
+  - irritation
+  - irritated
+  - eczema
+  - psoriasis
+  - dermatitis
+  - barrier repair
+  - skin barrier
+  - folliculitis
+  - itchiness
+  - barrier strength
+- key: exp.skin.acne
+  label: Acne & breakouts
+  group: skin
+  words:
+  - acne
+  - breakouts
+  - acne-prone
+  - blemishes
+  - breakout
+  - blemish
+  - congested
+  - congestion
+  - blackheads
+  - clogged pores
+  - acne prone
+  - mascne
+- key: exp.skin.scars
+  label: Acne scars & scarring
+  group: skin
+  words:
+  - acne scars
+  - scarring
+  - scars
+  - acne scar
+  - acne scarring
+  - scar
+- key: exp.skin.aging
+  label: Fine lines & wrinkles
+  group: skin
+  words:
+  - fine lines
+  - wrinkles
+  - mature skin
+  - aging skin
+  - anti-aging
+  - wrinkle
+  - crow's feet
+  - crows feet
+  - forehead lines
+  - frown lines
+  - signs of aging
+  - anti aging
+  - aging
+  - lip lines
+  - smile lines
+  - expression lines
+  - nasolabial folds
+  - marionette lines
+  - bunny lines
+  - neck bands
+  - neck lines
+  - gummy smile
+  - chin dimpling
+  - laugh lines
+  - smoker's lines
+  - glabellar
+  - forehead creases
+  - dynamic lines
+  - creases
+  - necklace lines
+  - superficial lines
+  - wrinkled
+- key: exp.skin.pigment
+  label: Dark spots & uneven tone
+  group: skin
+  words:
+  - dark spots
+  - hyperpigmentation
+  - melasma
+  - sun damage
+  - uneven tone
+  - age spots
+  - pigmentation
+  - sun spots
+  - sunspots
+  - uneven skin tone
+  - discoloration
+  - brown spots
+  - dark marks
+  - uneven complexion
+  - freckles
+  - unwanted pigment
+  - sun exposure
+  - photodamage
+  - discolored spots
+  - pigment correction
+  - pigmented
+- key: exp.skin.redness
+  label: Redness & rosacea
+  group: skin
+  words:
+  - rosacea
+  - redness
+  - flushing
+- key: exp.skin.dryness
+  label: Dryness & dullness
+  group: skin
+  words:
+  - dry skin
+  - dehydrated skin
+  - dull skin
+  - dullness
+  - dryness
+  - dehydrated
+  - dehydration
+  - dull
+  - hydration
+  - flaky skin
+  - brightening
+  - dry hair
+  - flaking
+  - dry patches
+  - healthy glow
+  - dewy glow
+  - everyday glow
+- key: exp.skin.texture
+  label: Pores & texture
+  group: skin
+  words:
+  - large pores
+  - enlarged pores
+  - texture
+  - rough skin
+  - pores
+  - skin texture
+  - uneven texture
+  - pore size
+  - milia
+  - excess oil
+  - oil control
+  - oily skin
+  - deep pore cleansing
+  - keratosis pilaris
+- key: exp.skin.firmness
+  label: Sagging & firmness
+  group: skin
+  words:
+  - sagging
+  - loose skin
+  - laxity
+  - jowls
+- key: exp.skin.under_eye
+  label: Under-eye area
+  group: skin
+  words:
+  - dark circles
+  - under eye
+  - puffy eyes
+  - eye bags
+  - puffiness
+  - under-eye
+  - eye area
+  - hollows
+  - tear trough
+  - tear troughs
+  - undereye
+- key: exp.skin.melanin
+  label: Darker skin tones
+  group: skin
+  words:
+  - melanin rich
+  - melanin-rich
+  - skin of color
+  - darker skin tones
+  - all skin tones
+- key: exp.skin.ingrown
+  label: Ingrown hairs
+  group: skin
+  words:
+  - ingrown hairs
+  - ingrowns
+  - razor bumps
+  - ingrown
+  - ingrown hair
+- key: exp.skin.body
+  label: Stretch marks & cellulite
+  group: skin
+  words:
+  - stretch marks
+  - cellulite
+- key: exp.skin.sweating
+  label: Excess sweating
+  group: skin
+  words:
+  - hyperhidrosis
+  - excessive sweating
+  - sweating
+- key: exp.skin.growths
+  label: Skin tags & small growths
+  group: skin
+  words:
+  - skin tags
+  - milia
+  - cherry angioma
+  - skin tag
+  - moles
+  - warts
+  - lesions
+  - sebaceous hyperplasia
+- key: exp.nails.weak
+  label: Damaged or weak nails
+  group: nails
+  words:
+  - weak nails
+  - brittle nails
+  - damaged nails
+  - nail health
+  - nail repair
+  - broken nail
+  - broken nails
+  - nail biting
+  - nail biters
+  - nail strength
+  - peeling nails
+  - cuticle care
+  - toenail reconstruction
+  - rough cuticles
+  - cuticles
+  - hangnails
+  - toenails
+  - toenail repair
+- key: exp.nails.feet
+  label: Calluses & rough feet
+  group: nails
+  words:
+  - callus
+  - calluses
+  - cracked heels
+  - rough feet
+  - dry feet
+  - dead skin
+  - rough heels
+  - callused feet
+  - dry hands
+  - rough hands
+  - cracked feet
+  - calloused feet
+  - tired feet
+  - heel care
+- key: exp.brows.sparse
+  label: Sparse brows & lashes
+  group: brows
+  words:
+  - sparse brows
+  - thin brows
+  - sparse lashes
+  - short lashes
+  - sparse
+  - overplucked
+  - over-plucked
+  - lash length
+  - lash fullness
+  - lash volume
+  - brow fullness
+  - uneven brows
+  - brow shape
+  - thin lashes
+  - lash length and volume
+  - lash length and fullness
+occasions:
+- key: for.bridal
+  label: Brides & wedding parties
+  words:
+  - bridal
+  - bride
+  - brides
+  - wedding
+  - bridesmaids
+  - bridal party
+  - wedding party
+  - wedding guest
+  - weddings
+  - bridesmaid
+  - elopement
+  - groom
+  - grooms
+  - groomsmen
+  - bridal party makeup
+  - wedding guest makeup
+- key: for.event
+  label: Special occasions
+  words:
+  - special occasion
+  - special event
+  - event
+  - events
+  - formal
+  - gala
+  - homecoming
+  - quinceanera
+  - quinceañera
+  - special occasions
+  - special events
+  - prom
+  - formals
+  - photo shoot
+  - photoshoot
+  - graduation
+  - photo shoots
+  - photoshoots
+  - headshots
+  - engagement photos
+  - boudoir
+  - shoots
+  - quinceañeras
+  - pageant
+  - night-out
+  - vacation
+  - engagement sessions
+  - cultural occasions
+  - celebrations
+  - productions
+  - media sessions
+  - event and prom styling
+  - special event makeup
+  - prom & formal makeup
+  - prom makeup
+  - formal makeup
+- key: for.prom
+  label: Prom
+  words:
+  - prom
+- key: for.photo
+  label: Photo shoots & editorial
+  words:
+  - photoshoot
+  - photo shoot
+  - editorial
+  - headshots
+  - film
+  - tv
+  - stage
+  - runway
+  - fashion week
+  - commercial
+  - editorial and photo shoots
+  - photoshoot makeup
+  - photo shoot makeup
+  - editorial makeup
+  - film & tv makeup
+  - film makeup
+  - tv makeup
+  - stage & performance makeup
+  - stage makeup
+  - performance makeup
+- key: for.everyday
+  label: Everyday & low-maintenance
+  words:
+  - low maintenance
+  - low-maintenance
+  - wash and wear
+  - everyday
+  - easy to style
+  - lived-in
+  - lived in
+  - natural-looking
+  - natural looking
+  - grow-out
+  - wash-and-go
+  - wash and go
+  - everyday wear
+  - everyday look
+  - wash-and-wear
+  - mascara-like
+  - no-wash
+  - everyday makeup
+- key: for.first_visit
+  label: First visit
+  words:
+  - first visit
+  - new clients welcome
+  - first timers
+  - first-time
+  - first time
+  - new client
+  - new clients
+  - new guest
+  - new guests
+  - first facial
+  - first appointment
+  - first wax
+  - newcomers
+  - beginners
+  - first salon visit
+  - first spa visit
+  - first med spa visit
+  - new-to-spa
+  - new to spa
+  - switching from another
+  - unsure where to start
+- key: for.kids
+  label: Kids
+  words:
+  - kids
+  - children
+  - child
+  - toddlers
+  - children's
+  - childrens
+  - kids'
+  - kid
+  - toddler
+  - little ones
+  - boys
+  - girls
+  - junior clients
+  - younger guests
+  - younger clients
+  - 12 and under
+  - 13 and under
+  - youth
+- key: for.teens
+  label: Teens
+  words:
+  - teens
+  - teenagers
+  - teen
+  - teenager
+  - tween
+  - tweens
+- key: for.families
+  label: Families
+  words:
+  - families
+  - family
+  - mommy and me
+  - parent and child
+  - mommy
+  - moms
+  - mom
+  - mothers
+  - mother
+  - parent
+  - parents
+  - mother-daughter
+  - dads
+- key: for.men
+  label: Men
+  words:
+  - men
+  - gentlemen
+  - men's grooming
+  - men's
+  - mens
+  - beard
+  - beards
+  - gentleman
+  - guys
+  - grooms
+  - groomsmen
+  - male clients
+- key: for.seniors
+  label: Seniors
+  words:
+  - seniors
+  - older clients
+  - mature clients
+  - senior
+  - 60 and up
+  - care facility
+- key: for.students
+  label: Students
+  words:
+  - students
+  - student discount
+  - student
+  - instructor supervision
+- key: for.pregnancy
+  label: Pregnancy
+  words:
+  - pregnancy
+  - pregnant
+  - prenatal
+  - maternity
+  - expecting mothers
+  - expecting
+  - postpartum
+  - pregnancy-safe
+  - expectant
+- key: for.all_genders
+  label: All genders welcome
+  words:
+  - gender neutral
+  - gender-neutral
+  - all genders
+  - lgbtq
+  - lgbtq+
+  - queer friendly
+  - inclusive pricing
+  - lgbt
+  - queer
+  - gender-affirming
+  - gender affirming
+  - inclusive
+  - nonbinary
+  - non-binary
+  - lgbtqia
+  - lgbtqia-friendly
+  - non-judgmental
+  - any gender
+  - transgender
+  - gender identities
+  - masculine styles
+- key: for.relaxation
+  label: Relaxation
+  words:
+  - relaxation
+  - relaxing
+  - pampering
+  - self-care
+  - unwind
+  - relax
+  - self care
+  - pamper
+  - quiet
+  - spa day
+  - stress relief
+  - spa days
+  - spa visits
+  - little conversation
+  - minimal conversation
+- key: for.quick
+  label: Quick visits
+  words:
+  - quick
+  - express
+  - lunchtime
+  - no downtime
+  - little downtime
+  - busy schedules
+  - lunch break
+  - busy professionals
+  - busy weekday
+  - quick visits
+  - quick appointments
+  - quick services
+  - quick touch-ups
+  - express visits
+  - express services
+  - quick express
+  - short on time
+  - no-downtime
+  - minimal downtime
+  - little or no downtime
+  - non-surgical
+  - nonsurgical
+  - non-invasive
+  - noninvasive
+  - minimally invasive
+  - low-downtime
+salon_facts:
+- key: fact.walk_ins
+  label: Walk-ins & same-day
+  words:
+  - walk-ins
+  - walk ins
+  - walk-in
+  - same day
+  - same-day
+  - walk in
+  - walkins
+  - last-minute
+  - last minute
+  - stop in
+- key: fact.groups
+  label: Groups & parties
+  words:
+  - groups
+  - parties
+  - group bookings
+  - spa party
+  - girls night
+  - group
+  - party
+  - girls' night
+  - birthday
+  - birthdays
+  - bachelorette
+  - couples
+  - booking with a friend
+  - girls' nights
+  - team appreciation
+  - team outings
+  - corporate
+- key: fact.gift_cards
+  label: Gift cards
+  words:
+  - gift cards
+  - gift card
+  - gift certificates
+  - gift
+  - gifts
+  - gift certificate
+- key: fact.consultation
+  label: Consultation first
+  words:
+  - free consultation
+  - complimentary consultation
+  - consultation first
+  - consultation
+  - consultations
+  - consult
+  - discovery call
+  - quote from a photo
+- key: fact.memberships
+  label: Memberships & regulars
+  words:
+  - membership
+  - memberships
+  - loyalty program
+  - rewards
+  - member
+  - members
+  - monthly
+  - regular
+  - regulars
+  - maintenance
+  - series
+  - package
+  - packages
+  - standing appointment
+  - standing appointments
+  - loyalty
+  - loyal clients
+  - ongoing
+  - multi-session
+  - year-round
+  - long-standing
+- key: fact.clean_products
+  label: Clean & vegan products
+  words:
+  - vegan
+  - clean beauty
+  - non-toxic
+  - organic products
+  - cruelty free
+  - ammonia free
+  - organic
+  - nontoxic
+  - cruelty-free
+  - eco-friendly
+  - natural products
+  - holistic
+  - clean products
+  - clean hair products
+  - plant-based
+  - natural product
+- key: fact.private
+  label: Private rooms & suites
+  words:
+  - private room
+  - private suite
+  - private studio
+  - one-on-one
+  - private
+  - one on one
+  - privacy
+- key: fact.hours
+  label: Evenings & weekends
+  words:
+  - evenings
+  - weekends
+  - late hours
+  - open sunday
+  - evening
+  - weekend
+  - after work
+  - after-work
+  - sunday
+  - sundays
+  - late appointments
+  - saturday
+  - saturdays
+- key: fact.online_booking
+  label: Online booking
+  words:
+  - online booking
+  - book online
+  - booking online
+  - online
+  - book remotely
+  - text messaging
+- key: fact.accessible
+  label: Accessibility
+  words:
+  - wheelchair accessible
+  - accessible
+  - ada
+  - wheelchair
+  - accessibility
+  - sensory-friendly
+  - sensory friendly
+  - sensory
+  - mobility
+  - step-free
+  - service animals
+  - cannot reach
+  - special needs
+  - neurodivergent
+  - nervous
+  - anxious clients
+- key: fact.payment_plans
+  label: Payment plans
+  words:
+  - payment plans
+  - financing
+  - cherry
+  - carecredit
+  - affirm
+  - payment plan
+  - pay over time
+  - spread out payments
+  - installments
+  - spread payment
+  - spread payments
+  - spread out payment
+  - buy now, pay later
+  - hsa
+  - fsa
+  - finance
+  - flexible payment
+  - payment over time
+- key: fact.budget
+  label: Budget-friendly
+  words:
+  - affordable
+  - budget
+  - budget-friendly
+  - low cost
+  - discount
+  - budget-minded
+  - budget-conscious
+  - comparing prices
+  - combo deals
+  - reduced pricing
+  - lower-cost
+  - lower cost
+  - apprentice rates
+  - lower prices
+  - introductory
+  - deals
+- key: fact.spanish
+  label: Spanish spoken
+  words:
+  - spanish
+  - se habla español
+  - bilingual
+  - spanish-speaking
+  - spanish speaking
+  - habla español
+- key: fact.on_location
+  label: On-location & house calls
+  words:
+  - on location
+  - on-location
+  - house calls
+  - mobile
+  - in-home
+  - travel to you
+  - onsite
+  - house call
+  - homebound
+  - mobile service
+  - at their own location
+  - travel fees
+  - home visit
+  - mobile visit
+  - workplace visit
+  - cannot travel
+  - without transportation
+  - cannot visit
+  - mobile spray tanning
+  - mobile spray tan
+  - mobile spray tans
+  - mobile tanning
+  - in-home spray tan
+  - in home spray tan
+- key: fact.parking
+  label: Parking
+  words:
+  - parking
+  - free parking

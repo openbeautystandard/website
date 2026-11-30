@@ -1,0 +1,83 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "hair"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.05"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.06"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.07"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.08"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.09"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.10"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Hair"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "https://openbeautystandard.org/ns#doneBy": [
+   {
+    "@value": "hair"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "category"
+   }
+  ]
+ }
+]

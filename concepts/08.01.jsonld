@@ -1,0 +1,155 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/08.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "forehead lines"
+   },
+   {
+    "@language": "en",
+    "@value": "frown lines"
+   },
+   {
+    "@language": "en",
+    "@value": "glabella"
+   },
+   {
+    "@language": "en",
+    "@value": "glabellar lines"
+   },
+   {
+    "@language": "en",
+    "@value": "crow's feet"
+   },
+   {
+    "@language": "en",
+    "@value": "bunny lines"
+   },
+   {
+    "@language": "en",
+    "@value": "gummy smile"
+   },
+   {
+    "@language": "en",
+    "@value": "chin dimpling"
+   },
+   {
+    "@language": "en",
+    "@value": "masseter"
+   },
+   {
+    "@language": "en",
+    "@value": "jaw slimming"
+   },
+   {
+    "@language": "en",
+    "@value": "trap tox"
+   },
+   {
+    "@language": "en",
+    "@value": "traptox"
+   },
+   {
+    "@language": "en",
+    "@value": "hyperhidrosis treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "botox"
+   },
+   {
+    "@language": "en",
+    "@value": "neurotoxin"
+   },
+   {
+    "@language": "en",
+    "@value": "neuromodulator"
+   },
+   {
+    "@language": "en",
+    "@value": "tox"
+   },
+   {
+    "@language": "en",
+    "@value": "wrinkle relaxer"
+   },
+   {
+    "@language": "en",
+    "@value": "baby botox"
+   },
+   {
+    "@language": "en",
+    "@value": "masseter treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "letybo"
+   },
+   {
+    "@language": "en",
+    "@value": "botox & wrinkle relaxers"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/08"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.01.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.01.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.01.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.01.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/08.01.05"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "08.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Botox & wrinkle relaxers"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/area"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/basis"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "injectables.neuromodulator"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

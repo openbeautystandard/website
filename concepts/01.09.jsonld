@@ -1,0 +1,123 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.09",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "loc"
+   },
+   {
+    "@language": "en",
+    "@value": "retwist"
+   },
+   {
+    "@language": "en",
+    "@value": "re-twist"
+   },
+   {
+    "@language": "en",
+    "@value": "starter locs"
+   },
+   {
+    "@language": "en",
+    "@value": "interlocking"
+   },
+   {
+    "@language": "en",
+    "@value": "sisterlocks"
+   },
+   {
+    "@language": "en",
+    "@value": "microlocs"
+   },
+   {
+    "@language": "en",
+    "@value": "loc maintenance"
+   },
+   {
+    "@language": "en",
+    "@value": "faux locs"
+   },
+   {
+    "@language": "en",
+    "@value": "loctician"
+   },
+   {
+    "@language": "en",
+    "@value": "dreadlock"
+   },
+   {
+    "@language": "en",
+    "@value": "interlock"
+   },
+   {
+    "@language": "en",
+    "@value": "dread"
+   },
+   {
+    "@language": "en",
+    "@value": "dread upkeep"
+   },
+   {
+    "@language": "en",
+    "@value": "faux locks"
+   },
+   {
+    "@language": "en",
+    "@value": "interlocs"
+   },
+   {
+    "@language": "en",
+    "@value": "retightening"
+   },
+   {
+    "@language": "en",
+    "@value": "palm roll"
+   },
+   {
+    "@language": "en",
+    "@value": "comb coil"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.09"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Locs"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.locs"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ],
+  "https://openbeautystandard.org/ns#mayInclude": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.02"
+   }
+  ]
+ }
+]

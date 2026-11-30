@@ -1,0 +1,78 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/04.02",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "brow tint"
+   },
+   {
+    "@language": "en",
+    "@value": "eyebrow tint"
+   },
+   {
+    "@language": "en",
+    "@value": "brow tinting"
+   },
+   {
+    "@language": "en",
+    "@value": "brow henna"
+   },
+   {
+    "@language": "en",
+    "@value": "henna brows"
+   },
+   {
+    "@language": "en",
+    "@value": "eyebrow tinting"
+   },
+   {
+    "@language": "en",
+    "@value": "brow color"
+   },
+   {
+    "@language": "en",
+    "@value": "henna brow tint"
+   },
+   {
+    "@language": "en",
+    "@value": "brow tint & henna"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "04.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Brow tint & henna"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "brows.tint"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBS Aesthetics · Open Beauty Standard</title>
+<meta name="description" content="The Open Beauty Standard (OBS) is an open ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
+<link rel="canonical" href="https://openbeautystandard.org/specification/aesthetics/">
+
+<meta property="og:title" content="OBS Aesthetics">
+<meta property="og:description" content="An open ontology for describing, discovering and comparing beauty services.">
+<meta property="og:url" content="https://openbeautystandard.org/specification/aesthetics/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/static/obs.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" aria-hidden="true"><span>Beta</span></div>
+<header class="top">
+  <div class="top-row">
+    <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <nav aria-label="Sections" class="tabs">
+      <a href="/">Documentation</a><a href="/specification/" aria-current="page">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
+    </nav>
+    <a class="gh" href="https://github.com/openbeautystandard">GitHub</a>
+    <details class="menu">
+      <summary aria-label="Menu">Menu</summary>
+      <nav aria-label="All pages, small screens" class="menu-panel">
+        <p class="menu-group">Get started</p><a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><p class="menu-group">Specification</p><a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/" aria-current="page">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+        <p class="menu-group">Elsewhere</p><a href="https://github.com/openbeautystandard">GitHub</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<div class="shell has-toc">
+  <aside class="side" aria-label="All pages">
+    
+    <p class="side-title">Get started</p>
+    <a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a>
+    
+    <p class="side-title">Specification</p>
+    <a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/" aria-current="page">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a>
+    
+    <p class="side-title">Vocabulary</p>
+    <a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
+    
+    <p class="side-title">Developers</p>
+    <a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a>
+    
+    <p class="side-title">Releases</p>
+    <a href="/releases/">Releases</a><a href="/changelog/">Changelog</a>
+    
+    <p class="side-title">Community</p>
+    <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+    
+  </aside>
+  <main id="main" class="content">
+  
+<article class="doc">
+<p class="kicker">Official extension · outline</p>
+<h1 id="obs-aesthetics-01-outline">OBS Aesthetics 0.1, outline</h1>
+<p><strong>Status: outline, 30 November 2026. An official extension of the Open Beauty Standard, versioned separately
+from OBS Core.</strong> It inherits all of Core: identifiers and codes, facets, schemas, evidence, the price
+comparison rule, the search contract and the conformance levels. It adds the concepts, facets and tests that
+medical aesthetics needs, so that Core stays small and stable for salons that never offer them.</p>
+<h2 id="what-it-covers">What it covers</h2>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Codes</th>
+<th>In this outline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Injectables: neuromodulators, fillers, biostimulators, skin boosters, Kybella, thread lifts</td>
+<td><code>08</code></td>
+<td>defined (Core 0.9's Injectables, 19 concepts)</td>
+</tr>
+<tr>
+<td>Laser and energy-based treatments</td>
+<td><code>09</code>-<code>19</code> (to allocate)</td>
+<td>not yet defined</td>
+</tr>
+<tr>
+<td>Body contouring</td>
+<td><code>09</code>-<code>19</code></td>
+<td>not yet defined</td>
+</tr>
+<tr>
+<td>Advanced skin resurfacing</td>
+<td><code>09</code>-<code>19</code></td>
+<td>not yet defined</td>
+</tr>
+<tr>
+<td>Non-surgical hair restoration</td>
+<td><code>09</code>-<code>19</code></td>
+<td>not yet defined</td>
+</tr>
+</tbody>
+</table>
+<p>Services a salon and a med spa both offer keep their Core codes in either place: facials (<code>06.01</code>), hair
+removal including laser (<code>05</code>), peels and microneedling (<code>06.02</code>, <code>06.03</code>). Whether Core's laser &amp; light
+(<code>06.06</code>), skin tightening (<code>06.05</code>) and body treatments (<code>06.07</code>) are better defined here is open (OBS-30);
+if they move, they keep their codes, and only the module they belong to changes.</p>
+<h2 id="what-it-will-add-to-specify">What it will add (to specify)</h2>
+<ul>
+<li><strong>Pricing units and quantities</strong>: per unit, per syringe, per area, per session, per vial; package and
+  series quantities (Core's <code>price.unit</code> and <code>price.quantity</code>, with the extension's own unit list).</li>
+<li><strong>Requirements</strong>: consultation, medical history, patch or test spot, prior treatment intervals.</li>
+<li><strong>Credentials and regulation</strong>: who may perform a treatment (the professional's credential, a supervising
+  physician), recorded as evidence about the provider. Classification never asserts licensure, safety or
+  clinical suitability.</li>
+<li><strong>Its own conformance tests</strong>, run with Core's: classification fixtures for aesthetic menus, price groups
+  with units, and search cases.</li>
+</ul>
+<h2 id="declaring-it">Declaring it</h2>
+<pre><code class="language-json">{&quot;obs_core&quot;: &quot;0.9.0&quot;, &quot;extensions&quot;: {&quot;aesthetics&quot;: &quot;0.1.0&quot;}}
+</code></pre>
+<p>A platform that doesn't declare Aesthetics may ignore codes <code>08</code>-<code>19</code>; one that does must meet Core and the
+extension at the levels it claims.</p>
+<h2 id="governance">Governance</h2>
+<p>The extension has its own maintainers and review group, and may invite medical-aesthetics bodies and
+practitioners to shape it. Their remit is this extension, not Core.</p>
+</article>
+
+  </main>
+  
+  <nav class="toc" aria-label="On this page">
+    <p class="side-title">On this page</p>
+    <a href="#what-it-covers" class="lvl-2">What it covers</a><a href="#what-it-will-add-to-specify" class="lvl-2">What it will add (to specify)</a><a href="#declaring-it" class="lvl-2">Declaring it</a><a href="#governance" class="lvl-2">Governance</a>
+  </nav>
+  
+</div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">OBS <span>Open Beauty Standard</span></p>
+      <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">REVELLE</a>.</p>
+      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 82767295</p>
+    </div>
+    <nav aria-label="Footer" class="foot-links">
+      <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
+      <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/privacy/">Privacy</a><a href="https://github.com/openbeautystandard">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script src="/static/nav.js"></script>
+
+</body>
+</html>

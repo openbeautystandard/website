@@ -1,0 +1,81 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/02",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "nail"
+   },
+   {
+    "@language": "en",
+    "@value": "nail tech"
+   },
+   {
+    "@language": "en",
+    "@value": "nail technician"
+   },
+   {
+    "@language": "en",
+    "@value": "nail artist"
+   },
+   {
+    "@language": "en",
+    "@value": "gel services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/02.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Nails"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "https://openbeautystandard.org/ns#doneBy": [
+   {
+    "@value": "nail"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "nails"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "category"
+   }
+  ]
+ }
+]

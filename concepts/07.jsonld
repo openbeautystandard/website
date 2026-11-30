@@ -1,0 +1,77 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/07",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "mua"
+   },
+   {
+    "@language": "en",
+    "@value": "makeup artist"
+   },
+   {
+    "@language": "en",
+    "@value": "traditional foundation"
+   },
+   {
+    "@language": "en",
+    "@value": "matte finish"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/07.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "07"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Makeup"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "https://openbeautystandard.org/ns#doneBy": [
+   {
+    "@value": "makeup"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "makeup"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "category"
+   }
+  ]
+ }
+]

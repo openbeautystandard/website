@@ -1,0 +1,119 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.02",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "peel"
+   },
+   {
+    "@language": "en",
+    "@value": "chemical peel"
+   },
+   {
+    "@language": "en",
+    "@value": "vi peel"
+   },
+   {
+    "@language": "en",
+    "@value": "glycolic peel"
+   },
+   {
+    "@language": "en",
+    "@value": "lactic peel"
+   },
+   {
+    "@language": "en",
+    "@value": "jessner"
+   },
+   {
+    "@language": "en",
+    "@value": "tca peel"
+   },
+   {
+    "@language": "en",
+    "@value": "perfect derma peel"
+   },
+   {
+    "@language": "en",
+    "@value": "enzyme peel"
+   },
+   {
+    "@language": "en",
+    "@value": "biorepeel"
+   },
+   {
+    "@language": "en",
+    "@value": "glycolic acid"
+   },
+   {
+    "@language": "en",
+    "@value": "salicylic acid"
+   },
+   {
+    "@language": "en",
+    "@value": "lactic acid"
+   },
+   {
+    "@language": "en",
+    "@value": "kojic acid"
+   },
+   {
+    "@language": "en",
+    "@value": "micropeel"
+   },
+   {
+    "@language": "en",
+    "@value": "exfoliating acids"
+   },
+   {
+    "@language": "en",
+    "@value": "propeel"
+   },
+   {
+    "@language": "en",
+    "@value": "jessner peel"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Chemical peel"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/extent"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.peel"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

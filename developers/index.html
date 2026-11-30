@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Developers · Open Beauty Standard</title>
+<meta name="description" content="The Open Beauty Standard (OBS) is an open ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
+<link rel="canonical" href="https://openbeautystandard.org/developers/">
+
+<meta property="og:title" content="Developers">
+<meta property="og:description" content="An open ontology for describing, discovering and comparing beauty services.">
+<meta property="og:url" content="https://openbeautystandard.org/developers/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/static/obs.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" aria-hidden="true"><span>Beta</span></div>
+<header class="top">
+  <div class="top-row">
+    <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <nav aria-label="Sections" class="tabs">
+      <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/" aria-current="page">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
+    </nav>
+    <a class="gh" href="https://github.com/openbeautystandard">GitHub</a>
+    <details class="menu">
+      <summary aria-label="Menu">Menu</summary>
+      <nav aria-label="All pages, small screens" class="menu-panel">
+        <p class="menu-group">Get started</p><a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/" aria-current="page">Quickstart</a><p class="menu-group">Specification</p><a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+        <p class="menu-group">Elsewhere</p><a href="https://github.com/openbeautystandard">GitHub</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<div class="shell has-toc">
+  <aside class="side" aria-label="All pages">
+    
+    <p class="side-title">Get started</p>
+    <a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/" aria-current="page">Quickstart</a>
+    
+    <p class="side-title">Specification</p>
+    <a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a>
+    
+    <p class="side-title">Vocabulary</p>
+    <a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
+    
+    <p class="side-title">Developers</p>
+    <a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a>
+    
+    <p class="side-title">Releases</p>
+    <a href="/releases/">Releases</a><a href="/changelog/">Changelog</a>
+    
+    <p class="side-title">Community</p>
+    <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+    
+  </aside>
+  <main id="main" class="content">
+  
+<article class="doc">
+
+<h1 id="developers">Developers</h1>
+<p>OBS gives every beauty service concept a permanent key and address, and says which prices can be compared.
+This page is for anyone mapping their own data to it, publishing it, or reading menus with it.</p>
+<h2 id="start-here">Start here</h2>
+<ol>
+<li><strong>Download the release</strong> from <a href="/downloads/">Downloads</a>: <code>obs.json</code> for code, <code>obs.ttl</code> or <code>obs.jsonld</code>
+   for RDF tools. Check the SHA-256 sums against <code>SHA256SUMS</code>.</li>
+<li><strong>Name services by key</strong>, keeping your own names: store <code>hair.color.balayage</code> beside "Lived-In
+   Balayage". Your menu stays yours.</li>
+<li><strong>Group prices by price group</strong> before comparing them: the concept plus the facets it has
+   (<code>hair.color.highlights|extent:partial|length:long</code>). Never average across groups.</li>
+<li><strong>Keep the evidence</strong>: where each claim came from (the menu line, the page, the words).</li>
+</ol>
+<h2 id="the-shape-of-obsjson">The shape of <code>obs.json</code></h2>
+<pre><code class="language-json">{&quot;obs&quot;: &quot;0.9.0&quot;, &quot;ontology&quot;: &quot;…&quot;, &quot;licence&quot;: &quot;CC-BY-4.0&quot;,
+ &quot;services&quot;: [{&quot;key&quot;: &quot;hair.color.highlights&quot;, &quot;label&quot;: &quot;Highlights&quot;, &quot;level&quot;: &quot;technique&quot;,
+               &quot;broader&quot;: &quot;hair.color&quot;, &quot;words&quot;: [&quot;…&quot;]}],
+ &quot;facets&quot;: {&quot;extent&quot;: {&quot;label&quot;: &quot;How much&quot;, &quot;default&quot;: &quot;unstated&quot;, &quot;values&quot;: {&quot;partial&quot;: {&quot;label&quot;: &quot;Partial&quot;, &quot;words&quot;: [&quot;…&quot;]}}}},
+ &quot;expertise&quot;: [], &quot;occasions&quot;: [], &quot;salon_facts&quot;: [], &quot;out_of_scope&quot;: []}
+</code></pre>
+<p>A concept's <code>facets</code> lists the facets its price groups use; <code>includes</code> (published as <code>mayInclude</code>) lists
+services a line of it may name without becoming a combination.</p>
+<h2 id="publishing-on-the-web">Publishing on the web</h2>
+<p>A menu line as schema.org, with the concept's address in <code>additionalType</code> and its facet values in
+<code>category</code> (a proposal; see the <a href="/specification/issues/">issue list</a>, OBS-9):</p>
+<pre><code class="language-json">{&quot;@context&quot;: &quot;https://schema.org&quot;,
+ &quot;@type&quot;: &quot;Offer&quot;,
+ &quot;itemOffered&quot;: {&quot;@type&quot;: &quot;Service&quot;,
+   &quot;name&quot;: &quot;The Sunlit Edit — Partial Highlights, Long Hair&quot;,
+   &quot;serviceType&quot;: &quot;Highlights&quot;,
+   &quot;additionalType&quot;: &quot;https://openbeautystandard.org/concept/hair.color.highlights&quot;,
+   &quot;category&quot;: [&quot;https://openbeautystandard.org/facet/extent/partial&quot;,
+                &quot;https://openbeautystandard.org/facet/length/long&quot;]},
+ &quot;priceSpecification&quot;: {&quot;@type&quot;: &quot;PriceSpecification&quot;, &quot;minPrice&quot;: 185, &quot;priceCurrency&quot;: &quot;USD&quot;}}
+</code></pre>
+<h2 id="ai-tools">AI tools</h2>
+<p>OBS isn't a protocol. A tool served over MCP, or any other way, can answer in OBS terms: return concept
+keys, price groups and the evidence for each claim, and accept a concept key as a query.</p>
+<h2 id="reading-menus">Reading menus</h2>
+<p>The reference reader is deterministic: the same line, heading and price always give the same reading, and
+a line it can't place gets no concept. Try it in the <a href="/playground/">Playground</a>. Its fixtures (an invented
+salon's menu with expected readings) are in the repository; a reader of your own conforms when it passes
+them. The reader's source will be published with the repository.</p>
+<h2 id="versions">Versions</h2>
+<p>A key never changes and is never reused. A minor release adds words and concepts; adding a word can change
+a reader's output, so release notes list changes in classification. Pin the release you read
+(<code>obs</code> and <code>ontology</code> in <code>obs.json</code>).</p>
+</article>
+
+  </main>
+  
+  <nav class="toc" aria-label="On this page">
+    <p class="side-title">On this page</p>
+    <a href="#start-here" class="lvl-2">Start here</a><a href="#the-shape-of-obsjson" class="lvl-2">The shape of obs.json</a><a href="#publishing-on-the-web" class="lvl-2">Publishing on the web</a><a href="#ai-tools" class="lvl-2">AI tools</a><a href="#reading-menus" class="lvl-2">Reading menus</a><a href="#versions" class="lvl-2">Versions</a>
+  </nav>
+  
+</div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">OBS <span>Open Beauty Standard</span></p>
+      <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">REVELLE</a>.</p>
+      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 82767295</p>
+    </div>
+    <nav aria-label="Footer" class="foot-links">
+      <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
+      <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/privacy/">Privacy</a><a href="https://github.com/openbeautystandard">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script src="/static/nav.js"></script>
+
+</body>
+</html>

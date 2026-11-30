@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facets · Open Beauty Standard</title>
+<meta name="description" content="The Open Beauty Standard (OBS) is an open ontology for describing, discovering and comparing beauty services across menus, software and AI agents.">
+<link rel="canonical" href="https://openbeautystandard.org/facets/">
+
+<meta property="og:title" content="Facets">
+<meta property="og:description" content="An open ontology for describing, discovering and comparing beauty services.">
+<meta property="og:url" content="https://openbeautystandard.org/facets/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/static/obs.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon" aria-hidden="true"><span>Beta</span></div>
+<header class="top">
+  <div class="top-row">
+    <a class="mark" href="/" aria-label="Open Beauty Standard, home"><span class="mark-obs">OBS</span><span class="mark-name">Open Beauty Standard</span></a>
+    <a class="version" href="/releases/" title="Release 0.9.0: public draft for comment">v0.9.0 <span>beta</span></a>
+    <nav aria-label="Sections" class="tabs">
+      <a href="/">Documentation</a><a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/developers/">Developers</a><a href="/playground/">Playground</a><a href="/whitepaper/">Whitepaper</a>
+    </nav>
+    <a class="gh" href="https://github.com/openbeautystandard">GitHub</a>
+    <details class="menu">
+      <summary aria-label="Menu">Menu</summary>
+      <nav aria-label="All pages, small screens" class="menu-panel">
+        <p class="menu-group">Get started</p><a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a><p class="menu-group">Specification</p><a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a><p class="menu-group">Vocabulary</p><a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/" aria-current="page">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a><p class="menu-group">Developers</p><a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a><p class="menu-group">Releases</p><a href="/releases/">Releases</a><a href="/changelog/">Changelog</a><p class="menu-group">Community</p><a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+        <p class="menu-group">Elsewhere</p><a href="https://github.com/openbeautystandard">GitHub</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<div class="shell">
+  <aside class="side" aria-label="All pages">
+    
+    <p class="side-title">Get started</p>
+    <a href="/">Introduction</a><a href="/whitepaper/">Whitepaper: The Language of Beauty</a><a href="/developers/">Quickstart</a>
+    
+    <p class="side-title">Specification</p>
+    <a href="/specification/">OBS Core</a><a href="/specification/agent/">Agent interoperability</a><a href="/conformance/">Conformance</a><a href="/specification/aesthetics/">OBS Aesthetics (extension)</a><a href="/specification/issues/">Open issues</a>
+    
+    <p class="side-title">Vocabulary</p>
+    <a href="/codes/">Codes</a><a href="/vocabulary/">Services</a><a href="/facets/" aria-current="page">Facets</a><a href="/expertise/">Expertise</a><a href="/occasions/">Occasions</a><a href="/salon-facts/">Salon facts</a>
+    
+    <p class="side-title">Developers</p>
+    <a href="/schema/">Schema</a><a href="/developers/mcp/">MCP binding</a><a href="/playground/">Playground</a><a href="/downloads/">Downloads</a>
+    
+    <p class="side-title">Releases</p>
+    <a href="/releases/">Releases</a><a href="/changelog/">Changelog</a>
+    
+    <p class="side-title">Community</p>
+    <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/trademark/">Trademark</a><a href="/privacy/">Privacy</a>
+    
+  </aside>
+  <main id="main" class="content">
+  
+<h1>Facets</h1>
+<p class="lead">What a menu line says besides its service. A concept lists the facets that decide which of its prices can be compared; a value a line doesn&#39;t state is recorded as unstated, never guessed.</p>
+
+
+<section id="line">
+  <h2>Kind of line <code>line</code></h2>
+  <p>Only `service` lines are one visit&#39;s price; every other kind is kept, shown on the menu, never compared.</p>
+  <table>
+    <thead><tr><th scope="col">Value</th><th scope="col">Label</th><th scope="col">Words menus use</th></tr></thead>
+    <tbody><tr><td><code>line:service</code> <span class="tag">default</span></td><td>Service</td><td></td></tr><tr><td><code>line:add_on</code></td><td>Add-on</td><td>add on, add-on, addon, add ons, add-ons, upgrade, enhancement add, boost, booster add</td></tr><tr><td><code>line:combo</code></td><td>Combination</td><td></td></tr><tr><td><code>line:package</code></td><td>Package or series</td><td>package, packages, series, bundle, trio, trios, pre-paid, prepaid, punch card, sessions of, pack of, 3 pack, 3pk, 4 pack, 5 pack, 6 pack, 3 pk, 4 pk, 6 pk, pk</td></tr><tr><td><code>line:membership</code></td><td>Membership</td><td>membership, memberships, monthly membership, member pricing, subscription</td></tr><tr><td><code>line:consultation</code></td><td>Consultation</td><td>consultation, consult, consults, consultations, assessment, evaluation, skin analysis</td></tr><tr><td><code>line:product</code></td><td>Product sold</td><td>serum, serums, towels, pads, kit, kits, shampoo bottle, conditioner bottle, product, products, retail, take home</td></tr><tr><td><code>line:gift_card</code></td><td>Gift card</td><td>gift card, gift cards, gift certificate, e-gift</td></tr><tr><td><code>line:fee</code></td><td>Fee or deposit</td><td>deposit, fee, cancellation, no show, no-show, travel fee, late fee, booking fee</td></tr><tr><td><code>line:class</code></td><td>Class or training</td><td>class, course, training, certification, workshop, education, academy</td></tr></tbody>
+  </table>
+</section>
+
+<section id="visit">
+  <h2>Visit <code>visit</code></h2>
+  
+  <table>
+    <thead><tr><th scope="col">Value</th><th scope="col">Label</th><th scope="col">Words menus use</th></tr></thead>
+    <tbody><tr><td><code>visit:full</code> <span class="tag">default</span></td><td>Full service</td><td>full set, new set, full application, install, installation</td></tr><tr><td><code>visit:fill</code></td><td>Fill or maintenance</td><td>fill, fills, refill, refills, fill-in, rebalance, maintenance, touch up, touch-up, touchup, retouch, retwist, move up, move-up, tighten, tightening</td></tr><tr><td><code>visit:removal</code></td><td>Removal</td><td>removal, remove, soak off, soak-off, take down, takedown, take off, take-out</td></tr><tr><td><code>visit:repair</code></td><td>Repair</td><td>repair, fix, nail fix, broken nail, single nail</td></tr><tr><td><code>visit:trial</code></td><td>Trial</td><td>trial, preview, test run</td></tr><tr><td><code>visit:follow_up</code></td><td>Follow-up</td><td>follow up, follow-up, touch up visit, two week touch up</td></tr></tbody>
+  </table>
+</section>
+
+<section id="audience">
+  <h2>For <code>audience</code></h2>
+  <p>A line for women says so rarely; `any` and `women` are compared together, `men` and `kids` apart.</p>
+  <table>
+    <thead><tr><th scope="col">Value</th><th scope="col">Label</th><th scope="col">Words menus use</th></tr></thead>
+    <tbody><tr><td><code>audience:any</code> <span class="tag">default</span></td><td>Anyone</td><td></td></tr><tr><td><code>audience:women</code></td><td>Women</td><td>women, women&#39;s, womens, ladies, female, ladies&#39;</td></tr><tr><td><code>audience:men</code></td><td>Men</td><td>men, men&#39;s, mens, male, gents, gent&#39;s, gentlemen, guys, beard</td></tr><tr><td><code>audience:kids</code></td><td>Kids</td><td>kids, kid, kid&#39;s, child, child&#39;s, children, children&#39;s, boys, girls, toddler, little ones, junior, under 12, under 10, 12 and under, 10 and under</td></tr><tr><td><code>audience:teens</code></td><td>Teens</td><td>teen, teens, teenager, student, students, prom</td></tr><tr><td><code>audience:seniors</code></td><td>Seniors</td><td>senior, seniors, senior citizen, 65 and over, 65 and up, 65 plus, 60 and over, 62 and over</td></tr></tbody>
+  </table>
+</section>
+
+<section id="client">
+  <h2>Client <code>client</code></h2>
+  
+  <table>
+    <thead><tr><th scope="col">Value</th><th scope="col">Label</th><th scope="col">Words menus use</th></tr></thead>
+    <tbody><tr><td><code>client:any</code> <span class="tag">default</span></td><td>Anyone</td><td></td></tr><tr><td><code>client:new</code></td><td>New client</td><td>new client, new clients, new guest, new guests, first visit, first time, first-time, intro, introductory</td></tr><tr><td><code>client:returning</code></td><td>Returning client</td><td>returning client, returning guest, existing client, current client, regular client</td></tr></tbody>
+  </table>
+</section>
+
+<section id="extent">
+  <h2>How much <code>extent</code></h2>
+  
+  <table>
+    <thead><tr><th scope="col">Value</th><th scope="col">Label</th><th scope="col">Words menus use</th></tr></thead>
+    <tbody><tr><td><code>extent:unstated</code> <span class="tag">default</span></td><td></td><td></td></tr><tr><td><code>extent:full</code></td><td>Full</td><td>full, full head, whole head, complete</td></tr><tr><td><code>extent:partial</code></td><td>Partial</td><td>partial, half head, half, mini, quarter, face frame, face-frame, face framing, money piece, t-section, t section, peekaboo, accent</td></tr><tr><td><code>extent:single</code></td><td>Single</td><td>single, one, per foil, per row, each</td></tr></tbody>
+  </table>
+</section>
+
+<section id="length">
+  <h2>Hair or nail length <code>length</code></h2>
+  
+  <table>
+    <thead><tr><th scope="col">Value</th><th scope="col">Label</th><th scope="col">Words menus use</th></tr></thead>
+    <tbody><tr><td><code>length:unstated</code> <span class="tag">default</span></td><td></td><td></td></tr><tr><td><code>length:short</code></td><td>Short</td><td>short, short hair, chin length, above shoulder, ear length</td></tr><tr><td><code>length:medium</code></td><td>Medium</td><td>medium, medium length, shoulder length, mid length, mid-length</td></tr><tr><td><code>length:long</code></td><td>Long</td><td>long, long hair, below shoulder, past shoulder, bra strap, mid back</td></tr><tr><td><code>length:extra_long</code></td><td>Extra long</td><td>extra long, xl, xxl, extra-long, waist length, butt length, very long, thick and long</td></tr></tbody>
+  </table>
+</section>
+
+<section id="area">
+  <h2>Area <code>area</code></h2>
+  <p>For waxing, laser, microneedling, injectables and body treatments. A line naming only an area (&#34;Chin&#34;, &#34;Full Legs&#34;) takes its service from its menu section.</p>
+  <table>
+    <thead><tr><th scope="col">Value</th><th scope="col">Label</th><th scope="col">Words menus use</th></tr></thead>
+    <tbody><tr><td><code>area:unstated</code> <span class="tag">default</span></td><td></td><td></td></tr><tr><td><code>area:brows</code></td><td>Brows</td><td>brow, brows, eyebrow, eyebrows</td></tr><tr><td><code>area:lip</code></td><td>Lip</td><td>lip, lips, upper lip, lower lip</td></tr><tr><td><code>area:chin</code></td><td>Chin</td><td>chin, chin and neck, chin &amp; neck</td></tr><tr><td><code>area:face</code></td><td>Full face</td><td>full face, face, sideburns, side burns, cheeks, cheek, nose, ears, ear, forehead, hairline, jawline, jaw, neck, face and neck, face &amp; neck, nostrils</td></tr><tr><td><code>area:underarms</code></td><td>Underarms</td><td>underarm, underarms, under arm, under arms, armpit, armpits</td></tr><tr><td><code>area:arms</code></td><td>Arms</td><td>arm, arms, full arm, full arms, half arm, half arms, forearm, forearms, hands, hand, fingers, shoulders, shoulder</td></tr><tr><td><code>area:legs</code></td><td>Legs</td><td>leg, legs, full leg, full legs, half leg, half legs, lower leg, lower legs, upper leg, upper legs, thigh, thighs, inner thigh, toes, toe, feet, foot, knees</td></tr><tr><td><code>area:bikini</code></td><td>Bikini</td><td>bikini, bikini line, extended bikini, full bikini</td></tr><tr><td><code>area:brazilian</code></td><td>Brazilian</td><td>brazilian, brazillian, butt strip, buttocks, butt, glutes</td></tr><tr><td><code>area:back</code></td><td>Back</td><td>back, full back, lower back, upper back, mid back</td></tr><tr><td><code>area:chest</code></td><td>Chest and stomach</td><td>chest, chest strip, stomach, stomach strip, abdomen, belly, happy trail, nipples, nipple, areola</td></tr><tr><td><code>area:body</code></td><td>Full body</td><td>full body, body</td></tr></tbody>
+  </table>
+</section>
+
+<section id="level">
+  <h2>Professional&#39;s level <code>level</code></h2>
+  <p>Salons price the same service by who does it: an apprentice&#39;s cut is not compared with a master&#39;s.</p>
+  <table>
+    <thead><tr><th scope="col">Value</th><th scope="col">Label</th><th scope="col">Words menus use</th></tr></thead>
+    <tbody><tr><td><code>level:unstated</code> <span class="tag">default</span></td><td></td><td></td></tr><tr><td><code>level:junior</code></td><td>New talent</td><td>apprentice, junior, new talent, associate, emerging, level 1, level i, entry level</td></tr><tr><td><code>level:stylist</code></td><td>Stylist</td><td>stylist level, level 2, level ii, designer</td></tr><tr><td><code>level:senior</code></td><td>Senior</td><td>senior stylist, senior designer, senior artist, senior colorist, senior level, level 3, level iii, advanced stylist</td></tr><tr><td><code>level:master</code></td><td>Master</td><td>master, master stylist, director, artistic director, educator, owner, creative director, level 4, level iv, level 5</td></tr></tbody>
+  </table>
+</section>
+
+<section id="basis">
+  <h2>Price is <code>basis</code></h2>
+  <p>From the line&#39;s price_type and price_unit (read off the menu), else these words. Only fixed, from and range are a visit&#39;s price.</p>
+  <table>
+    <thead><tr><th scope="col">Value</th><th scope="col">Label</th><th scope="col">Words menus use</th></tr></thead>
+    <tbody><tr><td><code>basis:fixed</code> <span class="tag">default</span></td><td>A set price</td><td></td></tr><tr><td><code>basis:from</code></td><td>From</td><td></td></tr><tr><td><code>basis:range</code></td><td>A range</td><td></td></tr><tr><td><code>basis:per_unit</code></td><td>Per unit</td><td>per unit, units, unit, per syringe, syringe, syringes, per area, per vial, vial, per ml, per row, per braid</td></tr><tr><td><code>basis:hourly</code></td><td>By the hour</td><td>per hour, hourly, an hour, /hr, /hour, hour rate</td></tr><tr><td><code>basis:free</code></td><td>Free</td><td>free, complimentary, no charge</td></tr><tr><td><code>basis:on_request</code></td><td>On request</td><td>price on consultation, priced at consultation, call for pricing, varies, by quote, quote</td></tr></tbody>
+  </table>
+</section>
+
+
+
+  </main>
+  
+</div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-mark">OBS <span>Open Beauty Standard</span></p>
+      <p class="quiet">An open industry initiative founded and maintained by <a href="https://hellorevelle.com/">REVELLE</a>.</p>
+      <p class="quiet small">OBS 0.9.0 · public draft for comment · ontology d5836a549d02 · built from 82767295</p>
+    </div>
+    <nav aria-label="Footer" class="foot-links">
+      <a href="/specification/">Specification</a><a href="/codes/">Codes</a><a href="/whitepaper/">Whitepaper</a><a href="/downloads/">Downloads</a>
+      <a href="/governance/">Governance</a><a href="/contribute/">Contribute</a><a href="/license/">Licences</a><a href="/privacy/">Privacy</a><a href="https://github.com/openbeautystandard">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script src="/static/nav.js"></script>
+
+</body>
+</html>

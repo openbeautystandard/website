@@ -1,0 +1,86 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/03.01.03",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "volume lashes"
+   },
+   {
+    "@language": "en",
+    "@value": "volume set"
+   },
+   {
+    "@language": "en",
+    "@value": "volume fill"
+   },
+   {
+    "@language": "en",
+    "@value": "russian volume"
+   },
+   {
+    "@language": "en",
+    "@value": "wispy"
+   },
+   {
+    "@language": "en",
+    "@value": "wet set"
+   },
+   {
+    "@language": "en",
+    "@value": "anime lashes"
+   },
+   {
+    "@language": "en",
+    "@value": "volume"
+   },
+   {
+    "@language": "en",
+    "@value": "volume lash extensions"
+   },
+   {
+    "@language": "en",
+    "@value": "volume lash set"
+   },
+   {
+    "@language": "en",
+    "@value": "volume full set"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/03.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "03.01.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Volume"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "lashes.extensions.volume"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ]
+ }
+]

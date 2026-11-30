@@ -1,0 +1,298 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/06.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "facial"
+   },
+   {
+    "@language": "en",
+    "@value": "signature facial"
+   },
+   {
+    "@language": "en",
+    "@value": "custom facial"
+   },
+   {
+    "@language": "en",
+    "@value": "customized facial"
+   },
+   {
+    "@language": "en",
+    "@value": "european facial"
+   },
+   {
+    "@language": "en",
+    "@value": "express facial"
+   },
+   {
+    "@language": "en",
+    "@value": "glow facial"
+   },
+   {
+    "@language": "en",
+    "@value": "oxygen facial"
+   },
+   {
+    "@language": "en",
+    "@value": "mini facial"
+   },
+   {
+    "@language": "en",
+    "@value": "gua sha"
+   },
+   {
+    "@language": "en",
+    "@value": "lymphatic drainage"
+   },
+   {
+    "@language": "en",
+    "@value": "enzyme exfoliation"
+   },
+   {
+    "@language": "en",
+    "@value": "enzyme treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "exfoliation"
+   },
+   {
+    "@language": "en",
+    "@value": "double cleanse"
+   },
+   {
+    "@language": "en",
+    "@value": "hydrojelly mask"
+   },
+   {
+    "@language": "en",
+    "@value": "collagen mask"
+   },
+   {
+    "@language": "en",
+    "@value": "dermablading"
+   },
+   {
+    "@language": "en",
+    "@value": "skin care"
+   },
+   {
+    "@language": "en",
+    "@value": "skincare"
+   },
+   {
+    "@language": "en",
+    "@value": "hydrofacial"
+   },
+   {
+    "@language": "en",
+    "@value": "glo2facial"
+   },
+   {
+    "@language": "en",
+    "@value": "oxygen treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "oxygen therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "oxygen rx"
+   },
+   {
+    "@language": "en",
+    "@value": "enzyme therapy"
+   },
+   {
+    "@language": "en",
+    "@value": "deep cleansing"
+   },
+   {
+    "@language": "en",
+    "@value": "double cleansing"
+   },
+   {
+    "@language": "en",
+    "@value": "deep cleanse"
+   },
+   {
+    "@language": "en",
+    "@value": "nano infusion"
+   },
+   {
+    "@language": "en",
+    "@value": "nanoinfusion"
+   },
+   {
+    "@language": "en",
+    "@value": "nano needling"
+   },
+   {
+    "@language": "en",
+    "@value": "nanoneedling"
+   },
+   {
+    "@language": "en",
+    "@value": "dermaflash"
+   },
+   {
+    "@language": "en",
+    "@value": "diamond dermabrasion"
+   },
+   {
+    "@language": "en",
+    "@value": "jade rolling"
+   },
+   {
+    "@language": "en",
+    "@value": "vajacial"
+   },
+   {
+    "@language": "en",
+    "@value": "dermabrasion"
+   },
+   {
+    "@language": "en",
+    "@value": "ultrasonic scrubber"
+   },
+   {
+    "@language": "en",
+    "@value": "ultrasonic scrubbing"
+   },
+   {
+    "@language": "en",
+    "@value": "ultrasonic blade"
+   },
+   {
+    "@language": "en",
+    "@value": "ultrasonic cleanse"
+   },
+   {
+    "@language": "en",
+    "@value": "ice globes"
+   },
+   {
+    "@language": "en",
+    "@value": "cold globes"
+   },
+   {
+    "@language": "en",
+    "@value": "hydro glow"
+   },
+   {
+    "@language": "en",
+    "@value": "face mapping"
+   },
+   {
+    "@language": "en",
+    "@value": "classic facial"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01.05"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01.06"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01.07"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01.08"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "06.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Facial"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/audience"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "skin.facial"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ],
+  "https://openbeautystandard.org/ns#mayInclude": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01.08"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/06.01.06"
+   }
+  ],
+  "https://openbeautystandard.org/ns#notWith": [
+   {
+    "@language": "en",
+    "@value": "wax"
+   },
+   {
+    "@language": "en",
+    "@value": "waxing"
+   },
+   {
+    "@language": "en",
+    "@value": "facial wax"
+   },
+   {
+    "@language": "en",
+    "@value": "facial waxing"
+   },
+   {
+    "@language": "en",
+    "@value": "facial hair"
+   },
+   {
+    "@language": "en",
+    "@value": "photo facial"
+   }
+  ]
+ }
+]

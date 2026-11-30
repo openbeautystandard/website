@@ -1,0 +1,202 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.04",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "hair color"
+   },
+   {
+    "@language": "en",
+    "@value": "coloring"
+   },
+   {
+    "@language": "en",
+    "@value": "tint"
+   },
+   {
+    "@language": "en",
+    "@value": "dye"
+   },
+   {
+    "@language": "en",
+    "@value": "colorist"
+   },
+   {
+    "@language": "en",
+    "@value": "retouch"
+   },
+   {
+    "@language": "en",
+    "@value": "brunette"
+   },
+   {
+    "@language": "en",
+    "@value": "reds"
+   },
+   {
+    "@language": "en",
+    "@value": "red hair"
+   },
+   {
+    "@language": "en",
+    "@value": "redhead"
+   },
+   {
+    "@language": "en",
+    "@value": "rich reds"
+   },
+   {
+    "@language": "en",
+    "@value": "vibrant reds"
+   },
+   {
+    "@language": "en",
+    "@value": "custom reds"
+   },
+   {
+    "@language": "en",
+    "@value": "going darker"
+   },
+   {
+    "@language": "en",
+    "@value": "natural tones"
+   },
+   {
+    "@language": "en",
+    "@value": "unwanted tones"
+   },
+   {
+    "@language": "en",
+    "@value": "tone and shine"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.03"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.04"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.05"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.06"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.07"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.08"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.09"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.10"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.11"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.12"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.13"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.14"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Hair color"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/extent"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/length"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/level"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/client"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.color"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ],
+  "https://openbeautystandard.org/ns#notWith": [
+   {
+    "@language": "en",
+    "@value": "brow"
+   },
+   {
+    "@language": "en",
+    "@value": "lash"
+   },
+   {
+    "@language": "en",
+    "@value": "eyebrow"
+   },
+   {
+    "@language": "en",
+    "@value": "eyelash"
+   },
+   {
+    "@language": "en",
+    "@value": "nail"
+   },
+   {
+    "@language": "en",
+    "@value": "gel"
+   },
+   {
+    "@language": "en",
+    "@value": "polish"
+   },
+   {
+    "@language": "en",
+    "@value": "powder"
+   }
+  ]
+ }
+]

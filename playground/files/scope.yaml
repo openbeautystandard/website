@@ -1,0 +1,559 @@
+out_of_scope:
+- abdominoplasty
+- acoustic wave
+- acupressure
+- acupuncture
+- adhd
+- alpha lipoic acid
+- amino acids
+- anesthesia
+- animal communication
+- anxiety
+- areola
+- arm lift
+- aromatherapy
+- arthritis
+- aura
+- b-complex
+- b12
+- barber
+- barbering
+- bhrt
+- bioidentical
+- biotin
+- bladder
+- blepharoplasty
+- body lift
+- bodywork
+- brazilian butt lift
+- breast augmentation
+- breast lift
+- breast reconstruction
+- breast reduction
+- brow lift surgery
+- brow tattoo
+- buccal fat removal
+- cancer
+- cancer treatment
+- carpal tunnel
+- chakra
+- chin implant
+- chiropractic
+- chromotherapy
+- chronic
+- circulation
+- clinical
+- clipper work
+- colds
+- combo brows
+- compression therapy
+- cosmetic tattooing
+- counseling
+- craniosacral
+- cryo
+- cryotherapy
+- cupping
+- deep tissue
+- dental
+- depression
+- dermatologist
+- dermatology
+- detox
+- detoxification
+- diagnostic
+- diagnostics
+- digestive
+- disc
+- discs
+- disease
+- disorder
+- disorders
+- ear candling
+- ear piercing
+- edema
+- emsella
+- endometriosis
+- energy balancing
+- energy healing
+- energy work
+- erectile
+- eyelid surgery
+- eyeliner tattoo
+- face lift
+- facelift
+- facelifts
+- fade
+- fades
+- fat transfer
+- fatigue
+- fibromyalgia
+- fitness
+- float therapy
+- flu
+- foot detoxing
+- frozen shoulder
+- fue
+- functional medicine
+- fungus
+- fut
+- glp-1
+- glutathione
+- graft
+- grief
+- gut health
+- gynecomastia
+- hair transplant
+- halotherapy
+- hammam
+- hangover
+- headache
+- headaches
+- healing
+- healing touch
+- health
+- herbal
+- hormonal
+- hormone
+- horses
+- hot lather
+- hot stone
+- hot stone therapy
+- hot stones
+- hot towel shave
+- hypnotherapy
+- illness
+- immune
+- immunity
+- implants
+- incontinence
+- infections
+- inflammation
+- infrared sauna
+- injuries
+- injury
+- insomnia
+- integrative medicine
+- ionic
+- iv drip
+- iv hydration
+- iv infusion
+- iv infusions
+- iv therapy
+- joint
+- l-carnitine
+- lab testing
+- labiaplasty
+- lice
+- line-ups
+- lip blush
+- lip blushing
+- lip lift
+- lipo
+- liposuction
+- lomi lomi
+- longevity
+- low energy
+- low testosterone
+- lyme
+- lymphatic
+- magnesium
+- massage
+- medical
+- medication
+- medicine
+- meditation
+- mediumship
+- menopause
+- mental health
+- mental wellness
+- metabolic
+- metabolism
+- micro blading
+- microblading
+- micropigmentation
+- microshading
+- migraine
+- migraines
+- mommy makeover
+- moxibustion
+- muscle
+- muscles
+- myofascial
+- nad
+- nad+
+- nano brows
+- nano hairstrokes
+- nano shading
+- nausea
+- neck lift
+- nerve blocks
+- neuromuscular
+- notary
+- nutrition
+- nutritional
+- o-shot
+- ocd
+- ombre brow
+- ombre brows
+- oracle
+- orthodontics
+- otoplasty
+- p-shot
+- pain
+- pains
+- palsy
+- patient
+- patients
+- pcos
+- pellet
+- pellets
+- pelvic
+- pemf
+- peptide therapy
+- perimenopause
+- periods
+- permanent cosmetics
+- permanent eyeliner
+- permanent jewelry
+- permanent makeup
+- personal training
+- phlebotomy
+- piercing
+- pilates
+- plastic surgery
+- pms
+- pmu
+- postural
+- posture
+- powder brow
+- powder brows
+- pregnancy massage
+- preventive medicine
+- primary care
+- psychiatric
+- psychiatry
+- ptsd
+- quiffs
+- raindrop therapy
+- readings
+- recovery
+- reflexology
+- regenerative medicine
+- rehabilitation
+- rehabilitative
+- reiki
+- rhinoplasty
+- salt room
+- sauna
+- scalp micropigmentation
+- sciatica
+- sclerotherapy
+- scoliosis
+- semaglutide
+- sermorelin
+- sexual
+- shiatsu
+- sinus
+- sleep
+- sound bath
+- sound healing
+- sports medicine
+- sprains
+- straight razor
+- strain
+- stress
+- stretching
+- surgery
+- surgical
+- swimming
+- tapers
+- tattoo
+- tattooing
+- tattoos
+- taurine
+- teeth
+- teeth whitening
+- telehealth
+- tendon
+- tension
+- testosterone
+- therapy sessions
+- thigh lift
+- thyroid
+- tirzepatide
+- tmj
+- tooth
+- tooth gem
+- tooth gems
+- tooth whitening
+- trigger point
+- tui na
+- tummy tuck
+- vaginal rejuvenation
+- vibration plate
+- vichy shower
+- weight
+- weight control
+- weight loss
+- weight management
+- wellness
+- whiplash
+- wound care
+- yoga
+context_words:
+- laser
+- style
+- tint
+- color
+- colour
+- classic
+- gel
+- wax
+- waxing
+- treatment
+- style
+- styling
+- cut
+- trim
+- lift
+- peel
+- mask
+- polish
+- basic
+- deluxe
+- signature
+- express
+- tan
+- thread
+- threading
+- extensions
+- removal
+- set
+- design
+- designs
+- french
+- chrome
+- hybrid
+- volume
+- dip
+- led
+- tone
+- toner
+- gloss
+- lamination
+- perm
+- shaping
+- brow
+- brows
+- lip
+- face
+- facial
+- bridal
+- prp
+says_nothing:
+- appointment
+- appointments
+- appointment-based
+- booking
+- booked
+- book ahead
+- returning clients
+- existing clients
+- new and returning clients
+- clients of all ages
+- all ages
+- all hair types
+- salon ownership
+- salon management
+- client relationships
+- long-term client relationships
+- client education
+- education
+- current trends
+- medical direction
+- customized looks
+- customized treatment plans
+- personalized treatment plans
+- treatment plan
+- hair services
+- hair design
+- natural-looking results
+- women
+- adults
+- independent hairstylists
+- several services in one visit
+- specific stylist
+- specific technician
+- by phone
+- guidance on home care
+- quick appointments
+- add-on treatments
+- independent professional
+- independent professionals
+- independent stylists
+- independent barbers
+- independent beauty
+- suite
+- suites
+- chair rental
+- booth rental
+- studio space
+- lash artists
+- spa professionals
+- beauty professionals
+- aspiring cosmetologists
+- twin cities
+- minnesota
+- minneapolis
+- st. paul
+- east metro
+- choose their own stylist
+- matched
+- several services
+- one place
+- one visit
+- one building
+- full-service
+- new look
+- makeover
+- makeovers
+- transformations
+- touch-ups
+- home care
+- at-home routine
+- at home
+- take home
+- card on file
+- deposits
+- cash
+- ages
+- aged
+- and older
+- and up
+- any age
+- personalized
+- customized
+- individualized
+- custom
+- tailored
+- specific
+- treatment planning
+- treatment plans
+- treatment program
+- returning guests
+- repeat clients
+- referral
+- waitlist
+- refresh
+- refreshes
+- rejuvenation
+- combined treatments
+- owner
+- co-founder
+- founder
+- ownership
+- co-ownership
+- coaching
+- mentoring
+- mentorship
+- training
+- apprenticeship
+- teaching
+- educating
+- leadership
+- management
+- director
+- team lead
+- customer service
+- attention to detail
+- client confidence
+- client connection
+- client connections
+- client comfort
+- product recommendations
+- product knowledge
+- retail
+- artistry
+- creative direction
+- master stylist
+- lash technician
+- editorial
+- avant-garde
+- cosmetology
+- aesthetics
+- registered nursing
+- nursing background
+- medical assisting
+- natural looks
+- natural styles
+- natural beauty
+- personal style
+- advanced techniques
+- advanced treatments
+- hot towel
+- hot towels
+- warm towel
+- steam
+- steaming
+- vitamin c
+- hyaluronic acid
+- essential oils
+- essential oil
+- zinc
+- peptides
+- autoclave
+- numbing cream
+- soak
+- soaking
+- buffing
+- liner protection
+- state licensure
+- business professionals
+- photos or ideas
+- mask
+- masks
+- masque
+- scrub
+- wrap
+- serum
+- foot soak
+- collagen socks
+- collagen gloves
+- aesthetic treatments
+- aesthetic care
+- med spa treatments
+- esthetic procedures
+- esthetic services
+- esthetic techniques
+- haircare
+- hair care
+- looks
+- styles
+- shampoo
+- shampoo and conditioning
+- moisturizing
+- topical numbing
+- sectioning
+- long-term stylist
+- long term
+- own stylist
+- particular artist
+- local clients
+- out-of-town
+- clients in
+- hair goals
+- front desk
+- add-on
+- add-ons
+- bundling
+- military
+- first responders
+- veterans
+- design
+- designs
+- client care
+- community
+- techniques
+- products
+- brands
+- brand ambassador

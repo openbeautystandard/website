@@ -1,0 +1,169 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.04.06",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "ombre"
+   },
+   {
+    "@language": "en",
+    "@value": "sombre"
+   },
+   {
+    "@language": "en",
+    "@value": "foilayage"
+   },
+   {
+    "@language": "en",
+    "@value": "balayage"
+   },
+   {
+    "@language": "en",
+    "@value": "lived in"
+   },
+   {
+    "@language": "en",
+    "@value": "hand painted"
+   },
+   {
+    "@language": "en",
+    "@value": "foilyage"
+   },
+   {
+    "@language": "en",
+    "@value": "hair painting"
+   },
+   {
+    "@language": "en",
+    "@value": "hand painting"
+   },
+   {
+    "@language": "en",
+    "@value": "foilage"
+   },
+   {
+    "@language": "en",
+    "@value": "foliage"
+   },
+   {
+    "@language": "en",
+    "@value": "foiliage"
+   },
+   {
+    "@language": "en",
+    "@value": "paint between"
+   },
+   {
+    "@language": "en",
+    "@value": "air touch"
+   },
+   {
+    "@language": "en",
+    "@value": "airtouch"
+   },
+   {
+    "@language": "en",
+    "@value": "bayalage"
+   },
+   {
+    "@language": "en",
+    "@value": "pintura"
+   },
+   {
+    "@language": "en",
+    "@value": "hand painted color"
+   },
+   {
+    "@language": "en",
+    "@value": "hand-painted highlights"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.04.06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Balayage"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.color.balayage"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "technique"
+   }
+  ],
+  "https://openbeautystandard.org/ns#mayInclude": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.04.13"
+   }
+  ],
+  "https://openbeautystandard.org/ns#notWith": [
+   {
+    "@language": "en",
+    "@value": "full set"
+   },
+   {
+    "@language": "en",
+    "@value": "fill"
+   },
+   {
+    "@language": "en",
+    "@value": "nail"
+   },
+   {
+    "@language": "en",
+    "@value": "nails"
+   },
+   {
+    "@language": "en",
+    "@value": "acrylic"
+   },
+   {
+    "@language": "en",
+    "@value": "dip"
+   },
+   {
+    "@language": "en",
+    "@value": "powder"
+   },
+   {
+    "@language": "en",
+    "@value": "gel"
+   },
+   {
+    "@language": "en",
+    "@value": "polish"
+   },
+   {
+    "@language": "en",
+    "@value": "brow"
+   },
+   {
+    "@language": "en",
+    "@value": "brows"
+   }
+  ]
+ }
+]

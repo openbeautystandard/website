@@ -1,0 +1,98 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/04.01",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "brow shaping"
+   },
+   {
+    "@language": "en",
+    "@value": "eyebrow shaping"
+   },
+   {
+    "@language": "en",
+    "@value": "brow design"
+   },
+   {
+    "@language": "en",
+    "@value": "brow mapping"
+   },
+   {
+    "@language": "en",
+    "@value": "brow clean up"
+   },
+   {
+    "@language": "en",
+    "@value": "brow cleanup"
+   },
+   {
+    "@language": "en",
+    "@value": "brows"
+   },
+   {
+    "@language": "en",
+    "@value": "eyebrows"
+   },
+   {
+    "@language": "en",
+    "@value": "tweezing"
+   },
+   {
+    "@language": "en",
+    "@value": "brow shape"
+   },
+   {
+    "@language": "en",
+    "@value": "brow sculpting"
+   },
+   {
+    "@language": "en",
+    "@value": "brow service"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/04"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/04.01.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/04.01.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "04.01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Brow shaping"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "brows.shaping"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

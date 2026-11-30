@@ -1,0 +1,177 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.06",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "hair treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "deep conditioner"
+   },
+   {
+    "@language": "en",
+    "@value": "wellaplex"
+   },
+   {
+    "@language": "en",
+    "@value": "fusio dose"
+   },
+   {
+    "@language": "en",
+    "@value": "hair elixir"
+   },
+   {
+    "@language": "en",
+    "@value": "split end"
+   },
+   {
+    "@language": "en",
+    "@value": "gloss treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "shine treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "reconstructor"
+   },
+   {
+    "@language": "en",
+    "@value": "reconstructing treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "deep condition"
+   },
+   {
+    "@language": "en",
+    "@value": "malibu treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "malibu"
+   },
+   {
+    "@language": "en",
+    "@value": "clarifying treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "scalp exfoliation"
+   },
+   {
+    "@language": "en",
+    "@value": "hair health"
+   },
+   {
+    "@language": "en",
+    "@value": "hot oil treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "metal detox"
+   },
+   {
+    "@language": "en",
+    "@value": "demineralizing treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "bonding treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "bond-building treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "chelating treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "clarifying wash"
+   },
+   {
+    "@language": "en",
+    "@value": "repair treatment"
+   },
+   {
+    "@language": "en",
+    "@value": "keravive"
+   },
+   {
+    "@language": "en",
+    "@value": "hydrascalp"
+   },
+   {
+    "@language": "en",
+    "@value": "curl detox"
+   },
+   {
+    "@language": "en",
+    "@value": "hair detox"
+   },
+   {
+    "@language": "en",
+    "@value": "clarifying shampoo"
+   },
+   {
+    "@language": "en",
+    "@value": "hair clarifying"
+   },
+   {
+    "@language": "en",
+    "@value": "deep oiling"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.06.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.06.02"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.06.03"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.06"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Hair treatments"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.treatment"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ]
+ }
+]

@@ -1,0 +1,220 @@
+[
+ {
+  "@id": "https://openbeautystandard.org/concepts/01.02",
+  "@type": [
+   "http://www.w3.org/2004/02/skos/core#Concept"
+  ],
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
+   {
+    "@language": "en",
+    "@value": "shampoo"
+   },
+   {
+    "@language": "en",
+    "@value": "shampoo and blow dry"
+   },
+   {
+    "@language": "en",
+    "@value": "shampoo blow dry"
+   },
+   {
+    "@language": "en",
+    "@value": "blowout"
+   },
+   {
+    "@language": "en",
+    "@value": "blow out"
+   },
+   {
+    "@language": "en",
+    "@value": "blow dry"
+   },
+   {
+    "@language": "en",
+    "@value": "blowdry"
+   },
+   {
+    "@language": "en",
+    "@value": "shampoo and style"
+   },
+   {
+    "@language": "en",
+    "@value": "wash and style"
+   },
+   {
+    "@language": "en",
+    "@value": "shampoo style"
+   },
+   {
+    "@language": "en",
+    "@value": "wash style"
+   },
+   {
+    "@language": "en",
+    "@value": "style"
+   },
+   {
+    "@language": "en",
+    "@value": "styling"
+   },
+   {
+    "@language": "en",
+    "@value": "flat iron"
+   },
+   {
+    "@language": "en",
+    "@value": "curling iron"
+   },
+   {
+    "@language": "en",
+    "@value": "hair styling"
+   },
+   {
+    "@language": "en",
+    "@value": "event hair"
+   },
+   {
+    "@language": "en",
+    "@value": "formal styling"
+   },
+   {
+    "@language": "en",
+    "@value": "special occasion hair"
+   },
+   {
+    "@language": "en",
+    "@value": "special occasion styling"
+   },
+   {
+    "@language": "en",
+    "@value": "event styling"
+   },
+   {
+    "@language": "en",
+    "@value": "roller set"
+   },
+   {
+    "@language": "en",
+    "@value": "rod set"
+   },
+   {
+    "@language": "en",
+    "@value": "ballet bun"
+   },
+   {
+    "@language": "en",
+    "@value": "sculpted bun"
+   },
+   {
+    "@language": "en",
+    "@value": "flat ironing"
+   },
+   {
+    "@language": "en",
+    "@value": "up dos"
+   },
+   {
+    "@language": "en",
+    "@value": "half up"
+   },
+   {
+    "@language": "en",
+    "@value": "upstyle"
+   },
+   {
+    "@language": "en",
+    "@value": "blow drying"
+   },
+   {
+    "@language": "en",
+    "@value": "wash and set"
+   },
+   {
+    "@language": "en",
+    "@value": "shampoo and set"
+   },
+   {
+    "@language": "en",
+    "@value": "diffusing"
+   },
+   {
+    "@language": "en",
+    "@value": "wash and press"
+   },
+   {
+    "@language": "en",
+    "@value": "vintage styles"
+   },
+   {
+    "@language": "en",
+    "@value": "blowout & styling"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#broader": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#inScheme": [
+   {
+    "@id": "https://openbeautystandard.org/scheme/services"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#narrower": [
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.02.01"
+   },
+   {
+    "@id": "https://openbeautystandard.org/concepts/01.02.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#notation": [
+   {
+    "@type": "https://openbeautystandard.org/ns#Code",
+    "@value": "01.02"
+   }
+  ],
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
+   {
+    "@language": "en",
+    "@value": "Blowout & styling"
+   }
+  ],
+  "https://openbeautystandard.org/ns#hasFacet": [
+   {
+    "@id": "https://openbeautystandard.org/facet/length"
+   },
+   {
+    "@id": "https://openbeautystandard.org/facet/level"
+   }
+  ],
+  "https://openbeautystandard.org/ns#key": [
+   {
+    "@value": "hair.styling"
+   }
+  ],
+  "https://openbeautystandard.org/ns#level": [
+   {
+    "@value": "service"
+   }
+  ],
+  "https://openbeautystandard.org/ns#notWith": [
+   {
+    "@language": "en",
+    "@value": "brazilian blowout"
+   },
+   {
+    "@language": "en",
+    "@value": "keratin"
+   },
+   {
+    "@language": "en",
+    "@value": "smoothing"
+   },
+   {
+    "@language": "en",
+    "@value": "express blowout treatment"
+   }
+  ]
+ }
+]
